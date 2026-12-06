@@ -5,8 +5,9 @@ Built so far:
   margin_yoy_bps        (margin_t - margin_t-4) x 100
   price_masking_spread  comp_ticket_pct - comp_traffic_pct
 
-Still to come in Phase 3: real_ticket_growth_pct (needs CPI from FRED),
-peer_share_delta_pct (needs peers) and badges.
+  real_ticket_growth_pct comp_ticket_pct - group CPI YoY for the calendar quarter
+
+Still to come in Phase 3: peer_share_delta_pct (needs peers) and badges.
 
 Rules (design principles):
 - Only values with status verified / derived / approved_manual are used.
@@ -19,6 +20,7 @@ from __future__ import annotations
 from datetime import date
 
 from turnout.compute.calendar import align, year_ago
+from turnout.compute.cpi import group_cpi
 from turnout.universe import Chain
 
 USABLE = {"verified", "derived", "approved_manual"}
@@ -99,8 +101,11 @@ def _yoy(now: dict, then: dict | None) -> tuple[dict, dict, list[str]]:
     return values, reasons, notes
 
 
-def build_history(chain: Chain, results: list[dict]) -> dict:
-    """All quarters for one chain, oldest first, with calendar labels and derived signals."""
+def build_history(chain: Chain, results: list[dict], cpi: dict | None = None) -> dict:
+    """All quarters for one chain, oldest first, with calendar labels and derived signals.
+
+    `cpi` is {series_id: {"YYYY-MM": index level}} from data/macro/cpi.json (None = not loaded).
+    """
     results = [r for r in results if "fields" in r and r.get("period_end")]
     by_end = {date.fromisoformat(r["period_end"]): r for r in results}
     cal = align(list(by_end))
@@ -149,6 +154,17 @@ def build_history(chain: Chain, results: list[dict]) -> dict:
         else:
             spread = round(ticket - traffic, 1)
 
+        deflator = group_cpi(cpi, chain.group, label) if cpi else None
+        if ticket is None:
+            real_ticket = None
+            reasons["real_ticket_growth_pct"] = "ticket missing"
+        elif deflator is None:
+            real_ticket = None
+            reasons["real_ticket_growth_pct"] = (f"CPI not available for {label}" if cpi
+                                                 else "CPI not loaded (run fetch-cpi)")
+        else:
+            real_ticket = round(ticket - deflator["cpi_yoy_pct"], 1)
+
         quarters.append({
             "calendar_quarter": label,
             "period_end_date": end.isoformat(),
@@ -157,7 +173,8 @@ def build_history(chain: Chain, results: list[dict]) -> dict:
             "days": info["days"],
             "year_ago_period_end": then["period_end"].isoformat() if then else None,
             "metrics": metrics,
-            "derived": {**yoy, "price_masking_spread": spread},
+            "derived": {**yoy, "price_masking_spread": spread, "real_ticket_growth_pct": real_ticket},
+            "cpi": deflator,
             "not_computed": dict(sorted(reasons.items())),
             "notes": notes,
             "flags": flags,

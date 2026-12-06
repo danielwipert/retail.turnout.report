@@ -1,8 +1,9 @@
 name: compute signals
 
 # Phase 3: puts every extracted quarter on the calendar and works out the
-# derived signals (store growth, margin change, price-masking spread).
-# Pure arithmetic on data/extracted -> data/history. No API keys needed.
+# derived signals (store growth, margin change, price-masking spread, real ticket).
+# Also refreshes CPI from FRED (needs the FRED_API_KEY secret; skipped without it).
+# Pure arithmetic on data/extracted + data/macro -> data/history.
 # Runs by itself after "extract numbers" or "apply review" finishes,
 # or click Run workflow.
 on:
@@ -22,6 +23,8 @@ jobs:
   compute:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,6 +33,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e .
+
+      - name: Update CPI from FRED
+        run: |
+          if [ -n "$FRED_API_KEY" ]; then
+            python -m turnout fetch-cpi
+          else
+            echo "FRED_API_KEY secret not set: using the saved CPI file (if any)."
+          fi
 
       - name: Compute
         run: python -m turnout compute | tee compute.md
@@ -41,7 +52,7 @@ jobs:
         run: |
           git config user.name "turnout-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/history
+          git add data/history data/macro
           if ! git diff --cached --quiet; then
             git commit -m "Derived signals"
             git pull --rebase -q && git push

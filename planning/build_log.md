@@ -120,3 +120,25 @@ Other chains get notes as they're onboarded in Phase 5.
 **First results (3 test chains):** TXRH 2026-Q3 margin +30 bps matches the press release ("increased 30 basis points"). TXRH store growth for 2026-Q3 is blank until review issue #7 (store count) is answered.
 
 **Next in Phase 3:** CPI from FRED → `real_ticket_growth_pct` (needs `FRED_API_KEY` and decision O-1), peer medians, badges, `data/quarters/{YYYY-Qn}.json`.
+
+---
+
+## Phase 3, step 2: CPI and real ticket growth · 2026-12-06
+
+**Decision O-1 (2026-12-06): A.** Mass, Club & Value deflator = 50/50 average of CPI-U Food at Home (`CUUR0000SAF11`) and Commodities less food & energy (`CUUR0000SACL1E`), as the spec's default. Why: honest about what these stores sell, same for every chain in the group, and every number can be checked by hand. A chain that looks clearly off can later get its own sales-mix weights.
+
+**Delivered**
+- `turnout/sources/fred.py`: FRED client behind a `FredSource` Protocol (key from `FRED_API_KEY`; error messages never include the key).
+- `turnout/compute/cpi.py`: monthly YoY from NSA index levels, quarterly = average of the 3 months (spec 6.1), group deflators.
+- `real_ticket_growth_pct = comp_ticket_pct − group CPI YoY` for the quarter's calendar quarter (spec 4.2). Each quarter in `data/history/` now carries a `cpi` block showing the series, weights and quarterly values used.
+- CLI `fetch-cpi` → `data/macro/cpi.json` (raw monthly index levels from Jan 2022, committed so every deflator can be re-checked). The **compute signals** workflow runs it first when the `FRED_API_KEY` secret exists, and otherwise uses the saved file.
+- 9 new tests.
+
+**Refinements to the spec**
+
+| # | Spec said | Built as | Why |
+|---|---|---|---|
+| B-15 | Quarterly CPI = average of 3 monthly YoY % | Same; if any of the 3 months isn't published yet, the quarter's CPI is null (no partial average) | Missing input → no number. The newest quarter fills in once BLS publishes its last month. |
+| B-16 | (silent on rounding) | Each series' quarterly YoY is rounded to 2 decimals, the blend is built from those, and `real_ticket_growth_pct` is rounded to 1 decimal like the ticket it comes from | Anyone can rebuild the blend from the numbers shown. |
+
+**Not built yet:** sector context lines (spec 6.2, display only). They'll come with the site.
