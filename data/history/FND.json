@@ -1,0 +1,513 @@
+{
+  "ticker": "FND",
+  "company_name": "Floor & Decor",
+  "cik": "0001507079",
+  "group": "home_specialty",
+  "segment": "Comparable store sales",
+  "tier": "core",
+  "quarters": [
+    {
+      "calendar_quarter": "2024-Q4",
+      "period_end_date": "2024-12-26",
+      "period_start_date": "2024-09-27",
+      "start_basis": "assumed_13_weeks",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": -0.8,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 251,
+        "margin_pct": 43.5,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": null
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "price_masking_spread": "traffic missing"
+      },
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -0.8,
+          "quote": "Comparable store sales decreased 0.8%.",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 251,
+          "quote": "We opened 10 new warehouse stores, ending the quarter with 251 warehouse stores and five design studios.",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.5,
+          "quote": "Gross profit | 481,321 | 43.5 | % | 442,142 | 42.2 | % | 8.9 | %",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q1",
+      "period_end_date": "2025-03-27",
+      "period_start_date": "2024-12-27",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": -1.8,
+        "comp_traffic_pct": -3.8,
+        "comp_ticket_pct": 2.1,
+        "ending_units": 254,
+        "margin_pct": 43.8,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 5.9
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -1.8,
+          "quote": "Comparable store sales decreased 1.8%.",
+          "source": "press_release",
+          "accession": "0001507079-25-000094",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -3.8,
+          "quote": "Comparable transactions | (3.8) | % | (7.7) | %",
+          "source": "periodic",
+          "accession": "0001507079-25-000095",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 2.1,
+          "quote": "Comparable average ticket | 2.1 | % | (4.2) | %",
+          "source": "periodic",
+          "accession": "0001507079-25-000095",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 254,
+          "quote": "Number of warehouse-format stores | 254 | 225",
+          "source": "periodic",
+          "accession": "0001507079-25-000095",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.8,
+          "quote": "The increase in gross profit was primarily driven by the 5.8% increase in net sales and an increase in gross margin to 43.8%, up approximately 100 basis points from 42.8% in the same period a year ago primarily driven by a decrease in supply chain costs.",
+          "source": "periodic",
+          "accession": "0001507079-25-000095",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q2",
+      "period_end_date": "2025-06-26",
+      "period_start_date": "2025-03-28",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": 0.4,
+        "comp_traffic_pct": -3.3,
+        "comp_ticket_pct": 3.8,
+        "ending_units": 257,
+        "margin_pct": 43.9,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 7.1
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 0.4,
+          "quote": "Comparable store sales increased 0.4%.",
+          "source": "press_release",
+          "accession": "0001628280-25-037011",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -3.3,
+          "quote": "Comparable transactions | (3.3) | % | (4.9) | % | (3.5) | % | (6.3) | %",
+          "source": "periodic",
+          "accession": "0001628280-25-037017",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 3.8,
+          "quote": "Comparable average ticket | 3.8 | % | (4.3) | % | 3.0 | % | (4.3) | %",
+          "source": "periodic",
+          "accession": "0001628280-25-037017",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 257,
+          "quote": "We opened three new warehouse stores, ending the quarter with 257 warehouse stores and five design studios.",
+          "source": "press_release",
+          "accession": "0001628280-25-037011",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.9,
+          "quote": "The increase in gross profit was primarily driven by the 7.1% increase in net sales and an increase in gross margin to 43.9%, up approximately 60 basis points from 43.3% in the corresponding prior year period.",
+          "source": "periodic",
+          "accession": "0001628280-25-037017",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q3",
+      "period_end_date": "2025-09-25",
+      "period_start_date": "2025-06-27",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": -1.2,
+        "comp_traffic_pct": -3.0,
+        "comp_ticket_pct": 1.8,
+        "ending_units": 262,
+        "margin_pct": 43.4,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 4.8
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -1.2,
+          "quote": "Comparable store sales decreased 1.2%.",
+          "source": "press_release",
+          "accession": "0001628280-25-047536",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -3.0,
+          "quote": "Comparable transactions | (3.0) | % | (4.1) | % | (3.3) | % | (5.6) | %",
+          "source": "periodic",
+          "accession": "0001628280-25-047547",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.8,
+          "quote": "Comparable average ticket | 1.8 | % | (2.4) | % | 2.6 | % | (3.7) | %",
+          "source": "periodic",
+          "accession": "0001628280-25-047547",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 262,
+          "quote": "We opened five new warehouse stores and a new distribution center, ending the quarter with 262 warehouse stores, five design studios, and five distribution centers.",
+          "source": "press_release",
+          "accession": "0001628280-25-047536",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.4,
+          "quote": "The increase in gross profit was primarily driven by the 5.5% increase in net sales, partially offset by a decrease in gross margin to 43.4%, down approximately 10 basis points from 43.5% in the corresponding prior year period.",
+          "source": "periodic",
+          "accession": "0001628280-25-047547",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q4",
+      "period_end_date": "2025-12-25",
+      "period_start_date": "2025-09-26",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": "2024-12-26",
+      "metrics": {
+        "comp_sales_pct": -4.8,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 270,
+        "margin_pct": 43.5,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 7.6,
+        "margin_yoy_bps": 0,
+        "price_masking_spread": null
+      },
+      "not_computed": {
+        "price_masking_spread": "traffic missing"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -4.8,
+          "quote": "Comparable store sales decreased 4.8%.",
+          "source": "press_release",
+          "accession": "0001628280-26-009760",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 270,
+          "quote": "We opened eight new warehouse stores, ending the quarter with 270 warehouse stores, five design studios, and five distribution centers.",
+          "source": "press_release",
+          "accession": "0001628280-26-009760",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.5,
+          "quote": "Gross profit | 491,096 | 43.5 | 481,321 | 43.5 | 2.0 | %",
+          "source": "press_release",
+          "accession": "0001628280-26-009760",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q1",
+      "period_end_date": "2026-03-26",
+      "period_start_date": "2025-12-26",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": "2025-03-27",
+      "metrics": {
+        "comp_sales_pct": -3.7,
+        "comp_traffic_pct": -5.5,
+        "comp_ticket_pct": 1.9,
+        "ending_units": 276,
+        "margin_pct": 44.0,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 8.7,
+        "margin_yoy_bps": 20,
+        "price_masking_spread": 7.4
+      },
+      "not_computed": {},
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -3.7,
+          "quote": "Comparable store sales decreased 3.7%.",
+          "source": "press_release",
+          "accession": "0001628280-26-028899",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -5.5,
+          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.9,
+          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 276,
+          "quote": "We opened six new warehouse stores, ending the quarter with 276 warehouse stores, five design studios, and five distribution centers.",
+          "source": "press_release",
+          "accession": "0001628280-26-028899",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 44.0,
+          "quote": "The decrease in gross profit was primarily driven by the 0.7% decrease in net sales, partially offset by an increase in gross margin to 44.0%, up approximately 20 basis points from 43.8% in the corresponding prior year period.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q2",
+      "period_end_date": "2026-06-25",
+      "period_start_date": "2026-03-27",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": "2025-06-26",
+      "metrics": {
+        "comp_sales_pct": -2.1,
+        "comp_traffic_pct": -2.9,
+        "comp_ticket_pct": 0.8,
+        "ending_units": 281,
+        "margin_pct": 43.7,
+        "ticket_is_derived": false,
+        "margin_basis": "adjusted",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 9.3,
+        "margin_yoy_bps": -20,
+        "price_masking_spread": 3.7
+      },
+      "not_computed": {},
+      "notes": [
+        "margin basis differs: adjusted now vs gaap a year ago"
+      ],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -2.1,
+          "quote": "Comparable store sales decreased 2.1%.",
+          "source": "press_release",
+          "accession": "0001628280-26-051055",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -2.9,
+          "quote": "The comparable store sales decline during the period of 2.1%, or $24.4 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 0.8% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-051069",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 0.8,
+          "quote": "The comparable store sales decline during the period of 2.1%, or $24.4 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 0.8% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-051069",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 281,
+          "quote": "We opened five new warehouse stores, ending the quarter with 281 warehouse stores and five design studios.",
+          "source": "press_release",
+          "accession": "0001628280-26-051055",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.7,
+          "quote": "Adjusted gross margin* of 43.7% decreased 20 basis points from 43.9% in the second quarter of fiscal 2025.",
+          "source": "press_release",
+          "accession": "0001628280-26-051055",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q3",
+      "period_end_date": "2026-09-24",
+      "period_start_date": "2026-06-26",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": "2025-09-25",
+      "metrics": {
+        "comp_sales_pct": -1.4,
+        "comp_traffic_pct": -2.9,
+        "comp_ticket_pct": 1.6,
+        "ending_units": 282,
+        "margin_pct": 43.7,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 7.6,
+        "margin_yoy_bps": 30,
+        "price_masking_spread": 4.5
+      },
+      "not_computed": {},
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -1.4,
+          "quote": "Comparable store sales decreased 1.4%.",
+          "source": "press_release",
+          "accession": "0001628280-26-068242",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -2.9,
+          "quote": "The comparable store sales decline during the period of 1.4%, or $15.2 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 1.6% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-068259",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.6,
+          "quote": "The comparable store sales decline during the period of 1.4%, or $15.2 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 1.6% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-068259",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 282,
+          "quote": "We opened one new warehouse store, ending the quarter with 282 warehouse stores and five design studios.",
+          "source": "press_release",
+          "accession": "0001628280-26-068242",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.7,
+          "quote": "Gross margin (GAAP): | 43.7 % | 43.4 % | 45.4 % | 43.7 %",
+          "source": "press_release",
+          "accession": "0001628280-26-068242",
+          "status": "verified"
+        }
+      }
+    }
+  ]
+}
