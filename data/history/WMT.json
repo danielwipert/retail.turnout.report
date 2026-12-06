@@ -27,13 +27,27 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": -1.0,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": 2.4
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": -0.25,
+        "calendar_quarter": "2024-Q3",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.07
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": -1.57
+          }
+        ]
+      },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "no year-ago quarter"
       },
       "notes": [],
       "flags": [
@@ -92,13 +106,27 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": -1.0,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": 1.4
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": 0.39,
+        "calendar_quarter": "2024-Q4",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.49
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": -0.71
+          }
+        ]
+      },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "no year-ago quarter"
       },
       "notes": [],
       "flags": [],
@@ -162,13 +190,27 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": 1.2,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": 1.8
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": 0.98,
+        "calendar_quarter": "2025-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.09
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": -0.12
+          }
+        ]
+      },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "no year-ago quarter"
       },
       "notes": [],
       "flags": [],
@@ -232,13 +274,27 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": 1.6,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": 1.8
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": 1.29,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.2
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 0.37
+          }
+        ]
+      },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "no year-ago quarter"
       },
       "notes": [],
       "flags": [],
@@ -295,12 +351,26 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": 0,
         "price_masking_spread": 0.9,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": 0.7
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": 1.96,
+        "calendar_quarter": "2025-Q3",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.51
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.42
+          }
+        ]
+      },
       "not_computed": {
-        "net_unit_growth_pct": "store count missing this quarter",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "store count missing this quarter"
       },
       "notes": [],
       "flags": [],
@@ -361,7 +431,7 @@
       },
       "cpi": null,
       "not_computed": {
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "real_ticket_growth_pct": "CPI not available for 2025-Q4"
       },
       "notes": [],
       "flags": [],
@@ -425,12 +495,25 @@
         "net_unit_growth_pct": 0.2,
         "margin_yoy_bps": 10,
         "price_masking_spread": -1.9,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": -0.5
       },
-      "cpi": null,
-      "not_computed": {
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      "cpi": {
+        "cpi_yoy_pct": 1.62,
+        "calendar_quarter": "2026-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.14
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.1
+          }
+        ]
       },
+      "not_computed": {},
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -493,12 +576,26 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": 90,
         "price_masking_spread": -0.4,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": -0.8
       },
-      "cpi": null,
+      "cpi": {
+        "cpi_yoy_pct": 1.9,
+        "calendar_quarter": "2026-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.79
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.0
+          }
+        ]
+      },
       "not_computed": {
-        "net_unit_growth_pct": "store count missing a year ago",
-        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+        "net_unit_growth_pct": "store count missing a year ago"
       },
       "notes": [],
       "flags": [],
