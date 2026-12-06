@@ -100,7 +100,7 @@ def test_yoy_signals_and_spread():
     assert q["derived"]["net_unit_growth_pct"] == round((114 - 106) / 106 * 100, 1)
     assert q["derived"]["margin_yoy_bps"] == 40  # 15.7 - 15.3
     assert q["derived"]["price_masking_spread"] == 2.9
-    assert q["not_computed"] == {}
+    assert q["not_computed"] == {"real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"}
     assert q["metrics"]["margin_type"] == "restaurant_level"
     assert q["provenance"]["comp_sales_pct"]["accession"] == "8K-ACC"
 

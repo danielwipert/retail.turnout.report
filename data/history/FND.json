@@ -26,12 +26,15 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": null
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
-        "price_masking_spread": "traffic missing"
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
       },
       "notes": [],
       "flags": [
@@ -82,11 +85,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": 5.9
+        "price_masking_spread": 5.9,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -149,11 +155,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": 7.1
+        "price_masking_spread": 7.1,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -216,11 +225,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": 4.8
+        "price_masking_spread": 4.8,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -283,10 +295,13 @@
       "derived": {
         "net_unit_growth_pct": 7.6,
         "margin_yoy_bps": 0,
-        "price_masking_spread": null
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
-        "price_masking_spread": "traffic missing"
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
       },
       "notes": [],
       "flags": [],
@@ -335,9 +350,13 @@
       "derived": {
         "net_unit_growth_pct": 8.7,
         "margin_yoy_bps": 20,
-        "price_masking_spread": 7.4
+        "price_masking_spread": 7.4,
+        "real_ticket_growth_pct": null
       },
-      "not_computed": {},
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -399,9 +418,13 @@
       "derived": {
         "net_unit_growth_pct": 9.3,
         "margin_yoy_bps": -20,
-        "price_masking_spread": 3.7
+        "price_masking_spread": 3.7,
+        "real_ticket_growth_pct": null
       },
-      "not_computed": {},
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      },
       "notes": [
         "margin basis differs: adjusted now vs gaap a year ago"
       ],
@@ -465,9 +488,13 @@
       "derived": {
         "net_unit_growth_pct": 7.6,
         "margin_yoy_bps": 30,
-        "price_masking_spread": 4.5
+        "price_masking_spread": 4.5,
+        "real_ticket_growth_pct": null
       },
-      "not_computed": {},
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},

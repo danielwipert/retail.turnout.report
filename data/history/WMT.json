@@ -26,11 +26,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": -1.0
+        "price_masking_spread": -1.0,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [
@@ -88,11 +91,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": -1.0
+        "price_masking_spread": -1.0,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -155,11 +161,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": 1.2
+        "price_masking_spread": 1.2,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -222,11 +231,14 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
-        "price_masking_spread": 1.6
+        "price_masking_spread": 1.6,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -282,10 +294,13 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": 0,
-        "price_masking_spread": 0.9
+        "price_masking_spread": 0.9,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
-        "net_unit_growth_pct": "store count missing this quarter"
+        "net_unit_growth_pct": "store count missing this quarter",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],
@@ -341,9 +356,13 @@
       "derived": {
         "net_unit_growth_pct": 0.1,
         "margin_yoy_bps": 10,
-        "price_masking_spread": -0.6
+        "price_masking_spread": -0.6,
+        "real_ticket_growth_pct": null
       },
-      "not_computed": {},
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -405,9 +424,13 @@
       "derived": {
         "net_unit_growth_pct": 0.2,
         "margin_yoy_bps": 10,
-        "price_masking_spread": -1.9
+        "price_masking_spread": -1.9,
+        "real_ticket_growth_pct": null
       },
-      "not_computed": {},
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -469,10 +492,13 @@
       "derived": {
         "net_unit_growth_pct": null,
         "margin_yoy_bps": 90,
-        "price_masking_spread": -0.4
+        "price_masking_spread": -0.4,
+        "real_ticket_growth_pct": null
       },
+      "cpi": null,
       "not_computed": {
-        "net_unit_growth_pct": "store count missing a year ago"
+        "net_unit_growth_pct": "store count missing a year ago",
+        "real_ticket_growth_pct": "CPI not loaded (run fetch-cpi)"
       },
       "notes": [],
       "flags": [],

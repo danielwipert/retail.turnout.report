@@ -4,6 +4,7 @@ Commands
   resolve-ciks   Look up each chain's SEC CIK number and save it to data/universe.json
   fetch          Download and cache filings (default: the 3 Phase 1 test chains)
   status         Show what's cached and any quarters that need a human look
+  fetch-cpi      Download CPI series from FRED -> data/macro/cpi.json
   compute        Calendar quarters + derived signals -> data/history/{TICKER}.json
 """
 
@@ -258,6 +259,36 @@ def _fmt(value, suffix: str = "") -> str:
     return "–" if value is None else f"{value:+g}{suffix}" if suffix else f"{value:g}"
 
 
+CPI_PATH = DATA_DIR / "macro" / "cpi.json"
+CPI_START = "2022-01-01"  # enough for YoY on every backfilled quarter
+
+
+def cmd_fetch_cpi(args: argparse.Namespace) -> int:
+    from turnout.compute.cpi import SERIES
+    from turnout.sources.fred import FredHttp
+
+    fred = FredHttp()
+    out = {"_about": "Monthly CPI-U index levels (not seasonally adjusted) from FRED. "
+                     "Used for real_ticket_growth_pct (spec 6.1). Rebuilt by `fetch-cpi`.",
+           "series": {}}
+    for series_id, title in SERIES.items():
+        monthly = fred.monthly(series_id, CPI_START)
+        if not monthly:
+            print(f"{series_id}: FRED returned no data")
+            return 1
+        out["series"][series_id] = {"title": title, "latest_month": max(monthly), "monthly": monthly}
+        print(f"{series_id}  {title}: {len(monthly)} months, latest {max(monthly)}")
+    CPI_PATH.parent.mkdir(parents=True, exist_ok=True)
+    CPI_PATH.write_text(json.dumps(out, indent=2) + "\n")
+    return 0
+
+
+def _load_cpi() -> dict | None:
+    if not CPI_PATH.exists():
+        return None
+    return {sid: s["monthly"] for sid, s in json.loads(CPI_PATH.read_text())["series"].items()}
+
+
 def cmd_compute(args: argparse.Namespace) -> int:
     """Phase 3: calendar mapping and derived signals. Pure arithmetic, no network."""
     from turnout.compute.derive import build_history
@@ -269,7 +300,10 @@ def cmd_compute(args: argparse.Namespace) -> int:
     out_dir = DATA_DIR / "history"
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    cpi = _load_cpi()
     lines = ["## Derived signals", ""]
+    if cpi is None:
+        lines += ["CPI not loaded yet, so real ticket growth is blank. Add the FRED_API_KEY secret.", ""]
     for ticker in tickers:
         if ticker not in chains:
             print(f"{ticker}: not in data/universe.json, skipping")
@@ -278,13 +312,13 @@ def cmd_compute(args: argparse.Namespace) -> int:
         if not results:
             print(f"{ticker}: nothing extracted yet, skipping")
             continue
-        history = build_history(chains[ticker], results)
+        history = build_history(chains[ticker], results, cpi)
         (out_dir / f"{ticker}.json").write_text(json.dumps(history, indent=2) + "\n")
 
         lines += [f"### {ticker} ({history['company_name']})", "",
                   "| Calendar qtr | Period end | Comp | Traffic | Ticket | Stores | Store growth "
-                  "| Margin | Margin YoY | Price-masking spread | Notes |",
-                  "|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Margin | Margin YoY | Price-masking spread | CPI | Real ticket | Notes |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for q in reversed(history["quarters"]):
             m, d = q["metrics"], q["derived"]
             notes = q["flags"] + q["notes"] + [
@@ -295,6 +329,8 @@ def cmd_compute(args: argparse.Namespace) -> int:
                 f"| {_fmt(m['comp_traffic_pct'], '%')} | {_fmt(m['comp_ticket_pct'], '%')} "
                 f"| {_fmt(m['ending_units'])} | {_fmt(d['net_unit_growth_pct'], '%')} "
                 f"| {_fmt(m['margin_pct'])}% | {margin_yoy} | {_fmt(d['price_masking_spread'])} "
+                f"| {_fmt(q['cpi']['cpi_yoy_pct'] if q['cpi'] else None, '%')} "
+                f"| {_fmt(d['real_ticket_growth_pct'], '%')} "
                 f"| {'; '.join(notes)} |".replace("| –% |", "| – |"))
         lines.append("")
     lines.append("`–` = not computed (an input is missing, flagged, or there's no year-ago quarter yet).")
@@ -316,6 +352,8 @@ def build_parser() -> argparse.ArgumentParser:
     fetch.set_defaults(func=cmd_fetch)
 
     sub.add_parser("status", help="Show cached filings").set_defaults(func=cmd_status)
+
+    sub.add_parser("fetch-cpi", help="Download CPI series from FRED").set_defaults(func=cmd_fetch_cpi)
 
     comp = sub.add_parser("compute", help="Calendar quarters + derived signals (no network)")
     comp.add_argument("--tickers", nargs="+", help="Tickers (default: every chain with extracted data)")
