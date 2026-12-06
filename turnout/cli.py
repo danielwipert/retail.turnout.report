@@ -4,6 +4,7 @@ Commands
   resolve-ciks   Look up each chain's SEC CIK number and save it to data/universe.json
   fetch          Download and cache filings (default: the 3 Phase 1 test chains)
   status         Show what's cached and any quarters that need a human look
+  compute        Calendar quarters + derived signals -> data/history/{TICKER}.json
 """
 
 from __future__ import annotations
@@ -253,6 +254,54 @@ def cmd_inspect(args: argparse.Namespace) -> int:
     return 0
 
 
+def _fmt(value, suffix: str = "") -> str:
+    return "–" if value is None else f"{value:+g}{suffix}" if suffix else f"{value:g}"
+
+
+def cmd_compute(args: argparse.Namespace) -> int:
+    """Phase 3: calendar mapping and derived signals. Pure arithmetic, no network."""
+    from turnout.compute.derive import build_history
+
+    extracted = DATA_DIR / "extracted"
+    have = sorted(p.name for p in extracted.iterdir() if p.is_dir()) if extracted.exists() else []
+    chains = {c.ticker: c for c in load_universe()}
+    tickers = [t.upper() for t in args.tickers] if args.tickers else have
+    out_dir = DATA_DIR / "history"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    lines = ["## Derived signals", ""]
+    for ticker in tickers:
+        if ticker not in chains:
+            print(f"{ticker}: not in data/universe.json, skipping")
+            continue
+        results = [json.loads(p.read_text()) for p in sorted((extracted / ticker).glob("*.json"))]
+        if not results:
+            print(f"{ticker}: nothing extracted yet, skipping")
+            continue
+        history = build_history(chains[ticker], results)
+        (out_dir / f"{ticker}.json").write_text(json.dumps(history, indent=2) + "\n")
+
+        lines += [f"### {ticker} ({history['company_name']})", "",
+                  "| Calendar qtr | Period end | Comp | Traffic | Ticket | Stores | Store growth "
+                  "| Margin | Margin YoY | Price-masking spread | Notes |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
+        for q in reversed(history["quarters"]):
+            m, d = q["metrics"], q["derived"]
+            notes = q["flags"] + q["notes"] + [
+                f"{k} not used ({v['status']})" for k, v in q["excluded_inputs"].items()]
+            margin_yoy = "–" if d["margin_yoy_bps"] is None else f"{d['margin_yoy_bps']:+d} bps"
+            lines.append(
+                f"| {q['calendar_quarter']} | {q['period_end_date']} | {_fmt(m['comp_sales_pct'], '%')} "
+                f"| {_fmt(m['comp_traffic_pct'], '%')} | {_fmt(m['comp_ticket_pct'], '%')} "
+                f"| {_fmt(m['ending_units'])} | {_fmt(d['net_unit_growth_pct'], '%')} "
+                f"| {_fmt(m['margin_pct'])}% | {margin_yoy} | {_fmt(d['price_masking_spread'])} "
+                f"| {'; '.join(notes)} |".replace("| –% |", "| – |"))
+        lines.append("")
+    lines.append("`–` = not computed (an input is missing, flagged, or there's no year-ago quarter yet).")
+    print("\n".join(lines))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="python -m turnout", description="The Turnout Report pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -267,6 +316,10 @@ def build_parser() -> argparse.ArgumentParser:
     fetch.set_defaults(func=cmd_fetch)
 
     sub.add_parser("status", help="Show cached filings").set_defaults(func=cmd_status)
+
+    comp = sub.add_parser("compute", help="Calendar quarters + derived signals (no network)")
+    comp.add_argument("--tickers", nargs="+", help="Tickers (default: every chain with extracted data)")
+    comp.set_defaults(func=cmd_compute)
 
     st = sub.add_parser("storage", help="Sync data/raw with Cloudflare R2")
     st.add_argument("action", choices=["pull", "push"])

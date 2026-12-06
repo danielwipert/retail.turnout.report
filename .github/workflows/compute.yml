@@ -1,0 +1,48 @@
+name: compute signals
+
+# Phase 3: puts every extracted quarter on the calendar and works out the
+# derived signals (store growth, margin change, price-masking spread).
+# Pure arithmetic on data/extracted -> data/history. No API keys needed.
+# Runs by itself after "extract numbers" or "apply review" finishes,
+# or click Run workflow.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["extract numbers", "apply review"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+
+      - name: Compute
+        run: python -m turnout compute | tee compute.md
+
+      - name: Show results in the run summary
+        run: cat compute.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit results
+        run: |
+          git config user.name "turnout-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/history
+          if ! git diff --cached --quiet; then
+            git commit -m "Derived signals"
+            git pull --rebase -q && git push
+          fi

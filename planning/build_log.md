@@ -92,3 +92,31 @@ Other chains get notes as they're onboarded in Phase 5.
 - Open question for Dan: FND Q2 2026 GAAP gross margin is 48.2% because of a one-time tariff refund (adjusted: 43.7%).
 
 **Decision P2-5 (2026-11-17): margin basis.** When a company reports both GAAP and adjusted (non-GAAP) margin for the quarter, use **adjusted**; otherwise GAAP. Every margin records `basis: adjusted | gaap`, read deterministically from the quote. Why: one-time items (e.g. FND's Q2 2026 tariff refund: GAAP 48.2% vs adjusted 43.7%) would otherwise trigger false margin-expansion badges. Spec §4.1 `margin_pct` is refined by this.
+
+---
+
+## Phase 3, step 1: Calendar mapping + derived signals · 2026-12-06
+
+**Delivered**
+- `turnout/compute/calendar.py`: each quarter gets the calendar quarter holding most of its days (spec 6.3).
+- `turnout/compute/derive.py`: `net_unit_growth_pct`, `margin_yoy_bps`, `price_masking_spread` (spec 4.2), per quarter, with provenance (value, quote, source, accession, status) for every input.
+- CLI `compute` and workflow **compute signals** (runs after `extract numbers` / `apply review`, or by hand). Output: `data/history/{TICKER}.json` (spec 8.2), one file per chain, all quarters oldest first. No timestamp in the file, so a re-run with no new data commits nothing.
+- 17 new tests.
+
+**Refinements to the spec**
+
+| # | Spec said | Built as | Why |
+|---|---|---|---|
+| B-8 | Majority-of-days rule (needs the quarter's start date) | Start = the day after the chain's previous quarter ended, when that was 80–120 days earlier. Otherwise assume 13 weeks (91 days) and mark `start_basis: assumed_13_weeks`. | Filings give us the period end only. The previous quarter end is exact and handles 12/13/14/16-week quarters. Only the oldest saved quarter of each chain uses the assumption. |
+| B-9 | (silent on ties) | An exact 50/50 split goes to the later quarter (the one holding the period end). | Needs a rule; rare. |
+| B-10 | Year-ago = t−4 | Year-ago = same calendar quarter one year earlier, and it must have ended 350–380 days before. If two fiscal quarters land in one calendar quarter, no YoY for them (`calendar_collision`). | Survives 53-week years and gaps in our data without silently pairing the wrong quarters. |
+| B-11 | Inputs: verified / derived / approved_manual | Same. Flagged and rejected values are left out and listed under `excluded_inputs` (with the review issue number). | A number waiting for review never feeds a signal. |
+| B-12 | `margin_type` per chain | From the group: restaurants → `restaurant_level`, retail → `gross`. | Matches the per-chain notes for the 3 test chains; can become a per-chain field in Phase 5 if a chain differs. |
+| B-13 | (P2-5 margin basis) | When the margin basis changes between the two quarters (adjusted vs GAAP), `margin_yoy_bps` is still computed and a note is added. | Under P2-5, "adjusted when reported, else GAAP" is treated as one series. FND Q2 2026 is the one case so far. |
+| B-14 | `fiscal_period` label (e.g. FY2026-Q3) | Not built yet. `period_end_date` and `calendar_quarter` are stored. | Fiscal year naming differs by company (Walmart's FY2027 ends Jan 2027). Will be added with the Phase 3 JSON output. |
+
+**Known limitation:** margins are reported to one decimal, so `margin_yoy_bps` can differ from the company's own bps figure by up to ~10 bps (e.g. WMT Q1 FY27: we compute +10 from 24.2 → 24.3; Walmart says +6 bps).
+
+**First results (3 test chains):** TXRH 2026-Q3 margin +30 bps matches the press release ("increased 30 basis points"). TXRH store growth for 2026-Q3 is blank until review issue #7 (store count) is answered.
+
+**Next in Phase 3:** CPI from FRED → `real_ticket_growth_pct` (needs `FRED_API_KEY` and decision O-1), peer medians, badges, `data/quarters/{YYYY-Qn}.json`.
