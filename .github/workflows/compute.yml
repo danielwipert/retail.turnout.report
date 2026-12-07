@@ -1,9 +1,9 @@
 name: compute signals
 
 # Phase 3: puts every extracted quarter on the calendar and works out the
-# derived signals (store growth, margin change, price-masking spread, real ticket).
+# derived signals (store growth, margin change, price-masking spread, real ticket), peer comparison and badges, and builds data/quarters/{YYYY-Qn}.json.
 # Also refreshes CPI from FRED (needs the FRED_API_KEY secret; skipped without it).
-# Pure arithmetic on data/extracted + data/macro -> data/history.
+# Pure arithmetic on data/extracted + data/macro -> data/history + data/quarters.
 # Runs by itself after "extract numbers" or "apply review" finishes,
 # or click Run workflow.
 on:
@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "turnout-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/history data/macro
+          git add data/history data/macro data/quarters
           if ! git diff --cached --quiet; then
             git commit -m "Derived signals"
             git pull --rebase -q && git push

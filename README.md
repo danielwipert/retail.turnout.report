@@ -19,7 +19,7 @@ Every number comes from SEC filings and traces back to its source. The full plan
 |---|---|---|
 | 1 | Fetch and cache filings | ✅ Built |
 | 2 | Extract numbers with an LLM, then verify the quotes | ✅ Built (model: Gemini 2.5 Flash) |
-| 3 | Derived signals and badges | 🚧 Calendar mapping, 4 signals and CPI built; peers and badges next |
+| 3 | Derived signals, peers, badges, quarter files | ✅ Built (badges hand-checked for 3 test chains) |
 | 4 | Company Health from XBRL | — |
 | 5 | Full universe and backfill | — |
 | 6 | Website | — |
@@ -56,7 +56,7 @@ Add these the same way:
 | **model bake-off** | When you click **Run workflow** | Runs several LLMs on the same quarters and compares them |
 | **extract numbers** | When you click **Run workflow** | Reads comp/traffic/ticket/units/margin, checks every quote, opens a review issue for anything flagged |
 | **apply review** | Automatically when you reply on a review issue | Saves your `/approve`, `/value X` or `/reject` and closes the issue |
-| **compute signals** | Automatically after **extract numbers** or **apply review**, or click **Run workflow** | Puts each quarter on the calendar, refreshes CPI from FRED, works out store growth, margin change, price-masking spread and real ticket growth, saves `data/history/{TICKER}.json` |
+| **compute signals** | Automatically after **extract numbers** or **apply review**, or click **Run workflow** | Puts each quarter on the calendar, refreshes CPI from FRED, works out the signals, peer comparison and badges, saves `data/history/{TICKER}.json` and `data/quarters/{YYYY-Qn}.json` |
 
 **To fetch filings:**
 1. Open the **Actions** tab → **fetch filings** → **Run workflow**.
@@ -101,9 +101,10 @@ turnout/       Python package
   cache.py     saving filings
   text.py      HTML → plain text
   extract/     reading numbers out of filings (LLM + quote checks)
-  compute/     calendar quarters and derived signals (pure math)
+  compute/     calendar quarters, signals, CPI, peers, badges (pure math)
+  publish/     builds the quarter files the site reads
   cli.py       the commands the workflows run
-data/          universe.json (the chains we track), extracted/ (numbers + quotes), history/ (signals per chain)
+data/          universe.json (the chains we track), extracted/ (numbers + quotes), history/ (signals per chain), quarters/ (one file per calendar quarter, for the site)
 tests/         automated tests
 .github/       the cloud workflows
 ```

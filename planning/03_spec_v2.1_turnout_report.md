@@ -463,6 +463,7 @@ data/
 | O-5 | Site design direction | Separate design pass after Phase 5 |
 | O-6 | Health grade thresholds (§7A.4) | Use the defaults; tune after seeing the first full quarter across all chains |
 | O-7 | Whether to add lease-adjusted coverage later | Not in v2.1; revisit if restaurant grades look too generous |
+| O-8 | October 2025 CPI was never published (shutdown), so 2025-Q4 and 2026-Q4 CPI are null and real ticket can't be computed | Leave null (Compounder/Stealer can't fire); decide before the 2026-Q4 report |
 
 ---
 

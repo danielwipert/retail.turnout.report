@@ -142,3 +142,41 @@ Other chains get notes as they're onboarded in Phase 5.
 | B-16 | (silent on rounding) | Each series' quarterly YoY is rounded to 2 decimals, the blend is built from those, and `real_ticket_growth_pct` is rounded to 1 decimal like the ticket it comes from | Anyone can rebuild the blend from the numbers shown. |
 
 **Not built yet:** sector context lines (spec 6.2, display only). They'll come with the site.
+
+---
+
+## Phase 3, step 3: Peers, badges, quarter files · 2026-12-06
+
+**Delivered**
+- `turnout/compute/peers.py`: `peer_share_delta_pct` = comp − median comp of the other core chains in the same group and calendar quarter; null with a reason when fewer than 3 peers have data (spec 4.2). Each quarter records which peers and median were used.
+- `turnout/compute/badges.py`: primary badge (first match wins, worst news first), null rule, `also:` tags, Cannibalization Alert, Derived Ticket, Insufficient data (spec 7.1, 7.2). Watch-list chains get no badge.
+- `turnout/publish/build_json.py` → `data/quarters/{YYYY-Qn}.json` (spec 8.1), one file for every calendar quarter we have data for. Badges and peer deltas are also written into each quarter of `data/history/{TICKER}.json` for the chain pages.
+- `compute` now does everything in one pass (histories → peers → badges → quarter files). The `--tickers` option was removed: peers need every chain, so a partial run would give wrong medians.
+- 16 new tests (84 total).
+
+**Refinements to the spec**
+
+| # | Spec said | Built as | Why |
+|---|---|---|---|
+| B-17 | `generated_at` in the quarter file | Only changes when the file's content changes | A re-run with no new data commits nothing. |
+| B-18 | (silent) Chains with no quarter for that calendar quarter yet | Listed under `not_yet_reported` with their latest calendar quarter | Makes "not reported yet" visible instead of the chain silently disappearing (WMT's Aug–Oct 2026 quarter wasn't fetched when Phase 2 last ran). |
+| B-19 | `fiscal_period` (e.g. FY2026-Q3) | `null` for now | Fiscal-year naming differs by company. Phase 4's XBRL company facts carry the SEC's own `fy`/`fp` per filing (by accession), so the label will come from there, not from a guess. |
+| B-20 | `health` block | `null` until Phase 4 | |
+| B-21 | `watch_list` | `[]` until Phase 5 | |
+| B-22 | `sector_context_yoy` | `{}` | Open item O-3 (FRED IDs) not decided; display only. |
+| B-23 | `peer_medians` | Median of every core chain in the group with data (display only), with `n`. Per-chain deltas still leave the chain itself out. | Matches the spec example. |
+
+**Hand-check (done when: "correct badges")**
+
+| Chain | Quarter | Inputs | Badge | Why |
+|---|---|---|---|---|
+| TXRH | 2026-Q3 | traffic +0.7, spread 2.9, real ticket +0.2, margin +30 | Stable / Transitional | Traffic not > 1.5 and not negative. Matches the spec 8.1 example. |
+| TXRH | 2026-Q2 | traffic +3.0, real ticket −0.3 | Traffic Share Stealer | Traffic > 1.5, real ticket ≤ 0 |
+| FND | 2025-Q2 | comp +0.4, traffic −3.3, spread 7.1 | Price-Masking Warning | All three conditions met; distress can't fire (no year-ago margin) |
+| FND | 2026-Q3 | comp −1.4, traffic −2.9, margin +30, store growth +7.6 | Stable + Cannibalization Alert | Margin up, so not distress; comp negative, so not price-masking; growth > 6 with traffic < −1.5 |
+| WMT | 2025-Q3 | traffic +1.8, real ticket +0.7, margin 0 | True Compounder | All three met (margin ≥ 0) |
+| WMT | 2026-Q2 | traffic +1.5 | Stable / Transitional | Thresholds are strict: 1.5 is not > 1.5 |
+
+**Known gap:** WMT 2025-Q4 is Stable only because its CPI is null (BLS never published October 2025 CPI after the shutdown). With traffic +2.6, it would otherwise be a Compounder or Stealer. The same gap will hit every chain's 2026-Q4. To be decided before that report (new open item O-8).
+
+**Peers:** every group has only 1 test chain, so `peer_share_delta_pct` is null everywhere. It fills in at Phase 5.

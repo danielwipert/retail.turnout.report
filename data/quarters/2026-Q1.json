@@ -1,0 +1,290 @@
+{
+  "calendar_quarter": "2026-Q1",
+  "generated_at": "2026-12-07T00:21:35Z",
+  "spec_version": "2.1",
+  "macro": {
+    "cpi_yoy": {
+      "food_away_from_home": 3.89,
+      "mass_club_value": 1.62,
+      "core_goods": 1.1
+    },
+    "sector_context_yoy": {}
+  },
+  "peer_medians": {
+    "full_service": {
+      "comp_sales_pct": 7.1,
+      "n": 1
+    },
+    "home_specialty": {
+      "comp_sales_pct": -3.7,
+      "n": 1
+    },
+    "mass_club_value": {
+      "comp_sales_pct": 4.1,
+      "n": 1
+    }
+  },
+  "core": [
+    {
+      "ticker": "TXRH",
+      "company_name": "Texas Roadhouse",
+      "cik": "0001289460",
+      "group": "full_service",
+      "segment": "Company restaurant comparable sales",
+      "fiscal_period": null,
+      "period_end_date": "2026-03-31",
+      "metrics": {
+        "comp_sales_pct": 7.1,
+        "comp_traffic_pct": 4.5,
+        "comp_ticket_pct": 2.6,
+        "ending_units": 723,
+        "margin_pct": 16.3,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": 5.1,
+        "margin_yoy_bps": -30,
+        "price_masking_spread": -1.9,
+        "real_ticket_growth_pct": -1.3,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
+      },
+      "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.89,
+        "calendar_quarter": "2026-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.89
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 7.1,
+          "quote": "Comparable restaurant sales and store weeks increased 7.1% and 5.7%, respectively, at company restaurants in Q1 2026 compared to Q1 2025.",
+          "source": "periodic",
+          "accession": "0001104659-26-057604",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 4.5,
+          "quote": "Guest traffic counts | \n | 4.5 | % | \n | 1.1 | %",
+          "source": "periodic",
+          "accession": "0001104659-26-057604",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 2.6,
+          "quote": "Per person average check | \n | 2.6 | % | \n | 2.4 | %",
+          "source": "periodic",
+          "accession": "0001104659-26-057604",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 723,
+          "quote": "Total company restaurants | \n | 723 | 688 | 35",
+          "source": "press_release",
+          "accession": "0001104659-26-057105",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 16.3,
+          "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 36 basis points to 16.3% as commodity inflation of 6.2% and wage and other labor inflation of 3.8% were partially offset by higher sales;",
+          "source": "press_release",
+          "accession": "0001104659-26-057105",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "FND",
+      "company_name": "Floor & Decor",
+      "cik": "0001507079",
+      "group": "home_specialty",
+      "segment": "Comparable store sales",
+      "fiscal_period": null,
+      "period_end_date": "2026-03-26",
+      "metrics": {
+        "comp_sales_pct": -3.7,
+        "comp_traffic_pct": -5.5,
+        "comp_ticket_pct": 1.9,
+        "ending_units": 276,
+        "margin_pct": 44.0,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 8.7,
+        "margin_yoy_bps": 20,
+        "price_masking_spread": 7.4,
+        "real_ticket_growth_pct": 0.8,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Cannibalization Alert"
+        ]
+      },
+      "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 1.1,
+        "calendar_quarter": "2026-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 1.1
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -3.7,
+          "quote": "Comparable store sales decreased 3.7%.",
+          "source": "press_release",
+          "accession": "0001628280-26-028899",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -5.5,
+          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.9,
+          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 276,
+          "quote": "We opened six new warehouse stores, ending the quarter with 276 warehouse stores, five design studios, and five distribution centers.",
+          "source": "press_release",
+          "accession": "0001628280-26-028899",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 44.0,
+          "quote": "The decrease in gross profit was primarily driven by the 0.7% decrease in net sales, partially offset by an increase in gross margin to 44.0%, up approximately 20 basis points from 43.8% in the corresponding prior year period.",
+          "source": "periodic",
+          "accession": "0001628280-26-028915",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "WMT",
+      "company_name": "Walmart",
+      "cik": "0000104169",
+      "group": "mass_club_value",
+      "segment": "Walmart U.S. comparable sales, ex-fuel",
+      "fiscal_period": null,
+      "period_end_date": "2026-04-30",
+      "metrics": {
+        "comp_sales_pct": 4.1,
+        "comp_traffic_pct": 3.0,
+        "comp_ticket_pct": 1.1,
+        "ending_units": 4614,
+        "margin_pct": 24.3,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": 0.2,
+        "margin_yoy_bps": 10,
+        "price_masking_spread": -1.9,
+        "real_ticket_growth_pct": -0.5,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
+      },
+      "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 1.62,
+        "calendar_quarter": "2026-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.14
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.1
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 4.1,
+          "quote": "Comp sales (ex. fuel) 2 | 4.1% | 4.5% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000095",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 3.0,
+          "quote": "Transactions | 3.0% | 1.6% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000095",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.1,
+          "quote": "Average ticket | 1.1% | 2.8% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000095",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 4614,
+          "quote": "Unit counts at period end | 4,614 | 4,606",
+          "source": "periodic",
+          "accession": "0000104169-26-000102",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 24.3,
+          "quote": "Gross profit rate 24.2% 24.5% 24.2% 24.0% 24.3% Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Gross profit rate +6 bps to 24.3% 4",
+          "source": "press_release",
+          "accession": "0000104169-26-000095",
+          "status": "verified"
+        }
+      }
+    }
+  ],
+  "not_yet_reported": [],
+  "watch_list": []
+}
