@@ -5,7 +5,7 @@ Commands
   fetch          Download and cache filings (default: the 3 Phase 1 test chains)
   status         Show what's cached and any quarters that need a human look
   fetch-cpi      Download CPI series from FRED -> data/macro/cpi.json
-  compute        Calendar quarters + derived signals -> data/history/{TICKER}.json
+  compute        Signals, peers, badges -> data/history/{TICKER}.json, data/quarters/{YYYY-Qn}.json
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 from turnout import cache, filings
@@ -289,36 +290,75 @@ def _load_cpi() -> dict | None:
     return {sid: s["monthly"] for sid, s in json.loads(CPI_PATH.read_text())["series"].items()}
 
 
+QUARTERS_DIR = DATA_DIR / "quarters"
+
+
+def _write_quarter(quarter: dict) -> bool:
+    """Write data/quarters/{label}.json. Returns True if it changed.
+
+    generated_at only moves when the content does, so a re-run with nothing new commits nothing.
+    """
+    path = QUARTERS_DIR / f"{quarter['calendar_quarter']}.json"
+    if path.exists():
+        old = json.loads(path.read_text())
+        old_stamp = old.pop("generated_at", None)
+        if old == quarter:
+            return False
+    stamped = {"calendar_quarter": quarter["calendar_quarter"],
+               "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+               **quarter}
+    path.write_text(json.dumps(stamped, indent=2) + "\n")
+    return True
+
+
 def cmd_compute(args: argparse.Namespace) -> int:
-    """Phase 3: calendar mapping and derived signals. Pure arithmetic, no network."""
+    """Phase 3: calendar mapping, derived signals, peers, badges, quarter files. No network."""
+    from turnout.compute.badges import apply_badges
     from turnout.compute.derive import build_history
+    from turnout.compute.peers import apply_peer_deltas
+    from turnout.publish.build_json import build_quarter
 
     extracted = DATA_DIR / "extracted"
     have = sorted(p.name for p in extracted.iterdir() if p.is_dir()) if extracted.exists() else []
     chains = {c.ticker: c for c in load_universe()}
-    tickers = [t.upper() for t in args.tickers] if args.tickers else have
-    out_dir = DATA_DIR / "history"
-    out_dir.mkdir(parents=True, exist_ok=True)
-
     cpi = _load_cpi()
-    lines = ["## Derived signals", ""]
-    if cpi is None:
-        lines += ["CPI not loaded yet, so real ticket growth is blank. Add the FRED_API_KEY secret.", ""]
-    for ticker in tickers:
+
+    # 1. One history per chain (calendar labels + per-chain signals)
+    histories = []
+    for ticker in have:
         if ticker not in chains:
             print(f"{ticker}: not in data/universe.json, skipping")
             continue
         results = [json.loads(p.read_text()) for p in sorted((extracted / ticker).glob("*.json"))]
-        if not results:
-            print(f"{ticker}: nothing extracted yet, skipping")
-            continue
-        history = build_history(chains[ticker], results, cpi)
-        (out_dir / f"{ticker}.json").write_text(json.dumps(history, indent=2) + "\n")
+        if results:
+            histories.append(build_history(chains[ticker], results, cpi))
 
-        lines += [f"### {ticker} ({history['company_name']})", "",
+    # 2. Signals that need every chain at once, then badges
+    apply_peer_deltas(histories)
+    apply_badges(histories)
+
+    history_dir = DATA_DIR / "history"
+    history_dir.mkdir(parents=True, exist_ok=True)
+    for h in histories:
+        (history_dir / f"{h['ticker']}.json").write_text(json.dumps(h, indent=2) + "\n")
+
+    # 3. One file per calendar quarter (spec 8.1)
+    QUARTERS_DIR.mkdir(parents=True, exist_ok=True)
+    labels = sorted({q["calendar_quarter"] for h in histories for q in h["quarters"]})
+    changed = [label for label in labels if _write_quarter(build_quarter(histories, label, cpi))]
+
+    # 4. Run summary
+    lines = ["## Derived signals", ""]
+    if cpi is None:
+        lines += ["CPI not loaded yet, so real ticket growth is blank. Add the FRED_API_KEY secret.", ""]
+    lines += [f"Quarter files: {len(labels)} built, {len(changed)} changed"
+              + (f" ({', '.join(changed)})" if changed else "") + ".", ""]
+    for history in histories:
+        lines += [f"### {history['ticker']} ({history['company_name']})", "",
                   "| Calendar qtr | Period end | Comp | Traffic | Ticket | Stores | Store growth "
-                  "| Margin | Margin YoY | Price-masking spread | CPI | Real ticket | Notes |",
-                  "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Margin | Margin YoY | Price-masking spread | CPI | Real ticket | Vs peers "
+                  "| Badge | Tags | Notes |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for q in reversed(history["quarters"]):
             m, d = q["metrics"], q["derived"]
             notes = q["flags"] + q["notes"] + [
@@ -330,7 +370,8 @@ def cmd_compute(args: argparse.Namespace) -> int:
                 f"| {_fmt(m['ending_units'])} | {_fmt(d['net_unit_growth_pct'], '%')} "
                 f"| {_fmt(m['margin_pct'])}% | {margin_yoy} | {_fmt(d['price_masking_spread'])} "
                 f"| {_fmt(q['cpi']['cpi_yoy_pct'] if q['cpi'] else None, '%')} "
-                f"| {_fmt(d['real_ticket_growth_pct'], '%')} "
+                f"| {_fmt(d['real_ticket_growth_pct'], '%')} | {_fmt(d['peer_share_delta_pct'], '%')} "
+                f"| {d['badge'] or '–'} | {', '.join(d['tags'])} "
                 f"| {'; '.join(notes)} |".replace("| –% |", "| – |"))
         lines.append("")
     lines.append("`–` = not computed (an input is missing, flagged, or there's no year-ago quarter yet).")
@@ -355,8 +396,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub.add_parser("fetch-cpi", help="Download CPI series from FRED").set_defaults(func=cmd_fetch_cpi)
 
-    comp = sub.add_parser("compute", help="Calendar quarters + derived signals (no network)")
-    comp.add_argument("--tickers", nargs="+", help="Tickers (default: every chain with extracted data)")
+    comp = sub.add_parser("compute", help="Signals, peers, badges and quarter files (no network)")
     comp.set_defaults(func=cmd_compute)
 
     st = sub.add_parser("storage", help="Sync data/raw with Cloudflare R2")

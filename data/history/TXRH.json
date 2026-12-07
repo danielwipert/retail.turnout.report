@@ -27,7 +27,12 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": null,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
       },
       "cpi": {
         "cpi_yoy_pct": 3.69,
@@ -43,6 +48,7 @@
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)",
         "price_masking_spread": "traffic missing",
         "real_ticket_growth_pct": "ticket missing"
       },
@@ -96,7 +102,10 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": 1.3,
-        "real_ticket_growth_pct": -1.2
+        "real_ticket_growth_pct": -1.2,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.62,
@@ -111,7 +120,8 @@
       },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
       "flags": [],
@@ -175,7 +185,10 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": -2.2,
-        "real_ticket_growth_pct": -2.1
+        "real_ticket_growth_pct": -2.1,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.86,
@@ -190,7 +203,8 @@
       },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
       "flags": [],
@@ -254,7 +268,10 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": null,
         "price_masking_spread": -2.5,
-        "real_ticket_growth_pct": -2.0
+        "real_ticket_growth_pct": -2.0,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.85,
@@ -269,7 +286,8 @@
       },
       "not_computed": {
         "margin_yoy_bps": "no year-ago quarter",
-        "net_unit_growth_pct": "no year-ago quarter"
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
       "flags": [],
@@ -333,10 +351,16 @@
         "net_unit_growth_pct": 7.2,
         "margin_yoy_bps": -310,
         "price_masking_spread": null,
-        "real_ticket_growth_pct": null
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
       },
       "cpi": null,
       "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)",
         "price_masking_spread": "traffic missing",
         "real_ticket_growth_pct": "ticket missing"
       },
@@ -388,7 +412,10 @@
         "net_unit_growth_pct": 5.1,
         "margin_yoy_bps": -30,
         "price_masking_spread": -1.9,
-        "real_ticket_growth_pct": -1.3
+        "real_ticket_growth_pct": -1.3,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.89,
@@ -401,7 +428,9 @@
           }
         ]
       },
-      "not_computed": {},
+      "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -464,7 +493,10 @@
         "net_unit_growth_pct": 5.3,
         "margin_yoy_bps": -70,
         "price_masking_spread": 0.2,
-        "real_ticket_growth_pct": -0.3
+        "real_ticket_growth_pct": -0.3,
+        "peer_share_delta_pct": null,
+        "badge": "Traffic Share Stealer",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.49,
@@ -477,7 +509,9 @@
           }
         ]
       },
-      "not_computed": {},
+      "not_computed": {
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
+      },
       "notes": [],
       "flags": [],
       "excluded_inputs": {},
@@ -540,7 +574,10 @@
         "net_unit_growth_pct": null,
         "margin_yoy_bps": 30,
         "price_masking_spread": 2.9,
-        "real_ticket_growth_pct": 0.2
+        "real_ticket_growth_pct": 0.2,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": []
       },
       "cpi": {
         "cpi_yoy_pct": 3.41,
@@ -554,7 +591,8 @@
         ]
       },
       "not_computed": {
-        "net_unit_growth_pct": "store count missing this quarter"
+        "net_unit_growth_pct": "store count missing this quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
       "flags": [],

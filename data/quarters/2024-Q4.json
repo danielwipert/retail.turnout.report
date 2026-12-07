@@ -1,0 +1,278 @@
+{
+  "calendar_quarter": "2024-Q4",
+  "generated_at": "2026-12-07T00:21:35Z",
+  "spec_version": "2.1",
+  "macro": {
+    "cpi_yoy": {
+      "food_away_from_home": 3.69,
+      "mass_club_value": 0.39,
+      "core_goods": -0.71
+    },
+    "sector_context_yoy": {}
+  },
+  "peer_medians": {
+    "full_service": {
+      "comp_sales_pct": 7.7,
+      "n": 1
+    },
+    "home_specialty": {
+      "comp_sales_pct": -0.8,
+      "n": 1
+    },
+    "mass_club_value": {
+      "comp_sales_pct": 4.6,
+      "n": 1
+    }
+  },
+  "core": [
+    {
+      "ticker": "TXRH",
+      "company_name": "Texas Roadhouse",
+      "cik": "0001289460",
+      "group": "full_service",
+      "segment": "Company restaurant comparable sales",
+      "fiscal_period": null,
+      "period_end_date": "2024-12-31",
+      "metrics": {
+        "comp_sales_pct": 7.7,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 666,
+        "margin_pct": 17.0,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)",
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
+      },
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.69,
+        "calendar_quarter": "2024-Q4",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.69
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 7.7,
+          "quote": "Comparable restaurant sales increased 7.7% at company restaurants and increased 6.3% at domestic franchise restaurants;",
+          "source": "press_release",
+          "accession": "0001558370-25-001213",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 666,
+          "quote": "As of December 31, 2024, we owned and operated 666 restaurants and franchised an additional 118 restaurants.",
+          "source": "periodic",
+          "accession": "0001558370-25-001904",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 17.0,
+          "quote": "Restaurant margin, as a percentage of restaurant and other sales, increased to 17.0% from 15.3% in the prior year driven primarily by higher sales.",
+          "source": "press_release",
+          "accession": "0001558370-25-001213",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "FND",
+      "company_name": "Floor & Decor",
+      "cik": "0001507079",
+      "group": "home_specialty",
+      "segment": "Comparable store sales",
+      "fiscal_period": null,
+      "period_end_date": "2024-12-26",
+      "metrics": {
+        "comp_sales_pct": -0.8,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 251,
+        "margin_pct": 43.5,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)",
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
+      },
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": -0.71,
+        "calendar_quarter": "2024-Q4",
+        "parts": [
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 1.0,
+            "quarterly_yoy_pct": -0.71
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -0.8,
+          "quote": "Comparable store sales decreased 0.8%.",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 251,
+          "quote": "We opened 10 new warehouse stores, ending the quarter with 251 warehouse stores and five design studios.",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 43.5,
+          "quote": "Gross profit | 481,321 | 43.5 | % | 442,142 | 42.2 | % | 8.9 | %",
+          "source": "press_release",
+          "accession": "0001507079-25-000012",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "WMT",
+      "company_name": "Walmart",
+      "cik": "0000104169",
+      "group": "mass_club_value",
+      "segment": "Walmart U.S. comparable sales, ex-fuel",
+      "fiscal_period": null,
+      "period_end_date": "2025-01-31",
+      "metrics": {
+        "comp_sales_pct": 4.6,
+        "comp_traffic_pct": 2.8,
+        "comp_ticket_pct": 1.8,
+        "ending_units": 4605,
+        "margin_pct": 23.9,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": -1.0,
+        "real_ticket_growth_pct": 1.4,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 0.39,
+        "calendar_quarter": "2024-Q4",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 1.49
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": -0.71
+          }
+        ]
+      },
+      "peers": null,
+      "health": null,
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 4.6,
+          "quote": "Comp sales (ex. fuel) 2 | 4.6% | 4.0% | NP | NP | 4.5% | 5.6% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-25-000010",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 2.8,
+          "quote": "Transactions | 2.8% | 4.3% | NP | NP | NP | NP | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-25-000010",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.8,
+          "quote": "Average ticket | 1.8% | -0.3% | NP | NP | NP | NP | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-25-000010",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 4605,
+          "quote": "Walmart U.S. is our largest segment and operates 4,605 stores in the U.S., including in all 50 states, Washington D.C. and Puerto Rico.",
+          "source": "periodic",
+          "accession": "0000104169-25-000021",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.9,
+          "quote": "Gross profit rate +53 bps to 23.9%",
+          "source": "press_release",
+          "accession": "0000104169-25-000010",
+          "status": "verified"
+        }
+      }
+    }
+  ],
+  "not_yet_reported": [],
+  "watch_list": []
+}
