@@ -216,3 +216,29 @@ Other chains get notes as they're onboarded in Phase 5.
 Both models also read TXRH 2026-09-29 store count as **737** (all company restaurants), which clears review issue #7 on re-extraction.
 
 **Next:** re-extract all quarters with the new model (`extract numbers` with "ask again" ticked, about $0.16), so every number comes from one model and the WMT value is corrected.
+
+---
+
+## Phase 4: Company Health · 2026-12-09
+
+**Delivered**
+- `turnout/sources/xbrl.py`: downloads SEC company facts and keeps only USD facts from 10-Q/10-K filings for the spec's tags (plus debt, see B-27). Saved to `data/xbrl/{TICKER}.json` and committed, so every health number traces to a tag and an accession.
+- `data/xbrl_overrides.json`: per-ticker tag overrides (empty for now), tried before the spec's list.
+- `turnout/compute/health.py`: quarter math, TTM, the five metrics, the grade with its triggers, and the 7A.5 checks.
+- `fetch-xbrl` command; the **compute signals** workflow runs it before computing (needs `SEC_USER_AGENT`, already a secret).
+- Each quarter in `data/history/` gets a full `health` block (values, tags, methods, source accessions, TTM sums) and its `fiscal_period`. `data/quarters/` gets the spec 8.1 health fields.
+- 14 new tests (102 total).
+
+**Refinements to the spec**
+
+| # | Spec said | Built as | Why |
+|---|---|---|---|
+| B-24 | Q4 = year − 9 months; cash flow = this YTD − last YTD | One rule for every flow item: use a fact covering exactly this quarter if there is one ("direct"); otherwise subtract two facts with the same start date ending this quarter and last quarter ("ytd_difference") | Gives exactly the spec's two cases, and also handles companies that tag a Q4 figure directly. The method is recorded per value. |
+| B-25 | (silent) Same period in several filings | Most recently filed value wins | Later filings repeat earlier periods as comparatives, sometimes restated. Using the latest keeps YoY comparisons on the company's current basis. The accession is recorded. |
+| B-26 | `fiscal_period` | From the XBRL `fy`/`fp` of the filing whose period end matches; a filing's period end = the latest end date among its facts | The SEC's own label (e.g. Walmart's quarter ending Oct 2026 = FY2027-Q3), not a guess. Closes B-19. |
+| B-27 | `"no_debt"` when interest ≤ 0, or missing with no debt | `"no_debt"` when TTM interest ≤ 0, or interest isn't reported and the debt balance (`LongTermDebt` → `LongTermDebtNoncurrent` → `LongTermDebtAndCapitalLeaseObligations`) is 0. Otherwise null. | A missing interest tag alone isn't proof of no debt. |
+| B-28 | TTM = last 4 quarters | Only when the 4 quarters are back to back (no gap in the filings) | Never sums across a hole. |
+| B-29 | Checks "flag for review" | Recorded in each quarter's `health.flags` and the run summary; not GitHub review issues yet | Keeps review issues for extracted numbers until we see how often these fire. Revisit in Phase 5. |
+| B-30 | Health matched to quarters | By period end, allowing ±3 days | XBRL and filing dates normally match exactly; this absorbs one-off differences. |
+
+**Done when:** test chains' health numbers match their 10-Q/10-K by hand, and "quarters add up" passes. Pending the first run with real SEC data.

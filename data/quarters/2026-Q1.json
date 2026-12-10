@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2026-Q1",
-  "generated_at": "2026-12-10T02:13:31Z",
+  "generated_at": "2026-12-10T02:28:51Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -53,6 +53,7 @@
         "tags": []
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
@@ -139,6 +140,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
       },
       "notes": [],
@@ -223,6 +225,7 @@
         "tags": []
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
       "notes": [],

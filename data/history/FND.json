@@ -46,6 +46,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)",
@@ -79,7 +80,9 @@
           "accession": "0001507079-25-000012",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q1",
@@ -119,6 +122,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
@@ -162,7 +166,9 @@
           "accession": "0001507079-25-000095",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q2",
@@ -202,6 +208,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
@@ -245,7 +252,9 @@
           "accession": "0001628280-25-037017",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q3",
@@ -285,6 +294,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
@@ -328,7 +338,9 @@
           "accession": "0001628280-25-047547",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q4",
@@ -360,6 +372,7 @@
       },
       "cpi": null,
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)",
         "price_masking_spread": "traffic missing",
         "real_ticket_growth_pct": "ticket missing"
@@ -389,7 +402,9 @@
           "accession": "0001628280-26-009760",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q1",
@@ -431,6 +446,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
       },
       "notes": [],
@@ -472,7 +488,9 @@
           "accession": "0001628280-26-028915",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q2",
@@ -514,6 +532,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
       },
       "notes": [
@@ -557,7 +576,9 @@
           "accession": "0001628280-26-051055",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q3",
@@ -599,6 +620,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
       },
       "notes": [
@@ -642,7 +664,9 @@
           "accession": "0001628280-26-068242",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     }
   ]
 }
