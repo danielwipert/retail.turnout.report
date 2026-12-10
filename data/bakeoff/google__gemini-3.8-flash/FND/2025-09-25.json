@@ -1,0 +1,63 @@
+{
+  "ticker": "FND",
+  "tier": "core",
+  "period_end": "2025-09-25",
+  "periodic_accession": "0001628280-25-047547",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1507079/000162828025047547/fnd-20250925.htm",
+  "earnings_8k_accession": "0001628280-25-047536",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1507079/000162828025047536/fnd-20250925x8kxex991.htm"
+  ],
+  "model": "google/gemini-3.8-flash",
+  "extracted_at": "2026-12-10T01:38:48+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -1.2,
+      "quote": "\u2022Comparable store sales decreased 1.2%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -3.0,
+      "quote": "Comparable transactions | (3.0) | % | (4.1) | % | (3.3) | % | (5.6) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.8,
+      "quote": "Comparable average ticket | 1.8 | % | (2.4) | % | 2.6 | % | (3.7) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 262,
+      "quote": "As of September 25, 2025, the Company operated 262 warehouse-format stores and five design studios across 38 states.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 43.4,
+      "quote": "The increase in gross profit was primarily driven by the 5.5% increase in net sales, partially offset by a decrease in gross margin to 43.4%, down approximately 10 basis points from 43.5% in the corresponding prior year period.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 7440,
+    "completion_tokens": 1803,
+    "cost_usd": 0.01234125,
+    "calls": 1
+  }
+}

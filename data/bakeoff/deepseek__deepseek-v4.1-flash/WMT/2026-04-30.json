@@ -1,0 +1,64 @@
+{
+  "ticker": "WMT",
+  "tier": "core",
+  "period_end": "2026-04-30",
+  "periodic_accession": "0000104169-26-000102",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000102/wmt-20260430.htm",
+  "earnings_8k_accession": "0000104169-26-000095",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/earningsreleasefy27q1.htm",
+    "https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/earningspresentationfy27.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T01:29:40+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Comp sales (ex. fuel) 2 | 4.1% | 4.5% | NP | NP",
+      "source": "press_release",
+      "value": 4.1,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "Transactions | 3.0% | 1.6% | NP | NP",
+      "source": "press_release",
+      "value": 3.0,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "Average ticket | 1.1% | 2.8% | NP | NP",
+      "source": "press_release",
+      "value": 1.1,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 4614,
+      "quote": "Unit counts at period end | 4,614 | 4,606",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "margin_pct": {
+      "quote": "Gross profit rate +6 bps to 24.3%",
+      "source": "press_release",
+      "value": 24.3,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 51147,
+    "completion_tokens": 2766,
+    "cost_usd": 0.012742455,
+    "calls": 2
+  }
+}

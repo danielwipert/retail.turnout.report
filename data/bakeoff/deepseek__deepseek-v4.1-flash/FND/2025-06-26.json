@@ -1,0 +1,63 @@
+{
+  "ticker": "FND",
+  "tier": "core",
+  "period_end": "2025-06-26",
+  "periodic_accession": "0001628280-25-037017",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1507079/000162828025037017/fnd-20250626.htm",
+  "earnings_8k_accession": "0001628280-25-037011",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1507079/000162828025037011/fnd-20250626x8kxex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T01:31:34+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 0.4,
+      "quote": "Comparable store sales increased 0.4%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -3.3,
+      "quote": "Comparable transactions | (3.3) | % | (4.9) | % | (3.5) | % | (6.3) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3.8,
+      "quote": "Comparable average ticket | 3.8 | % | (4.3) | % | 3.0 | % | (4.3) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 257,
+      "quote": "Number of warehouse-format stores | 257 | 230 | 257 | 230",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 43.9,
+      "quote": "an increase in gross margin to 43.9%, up approximately 60 basis points from 43.3% in the corresponding prior year period.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 7810,
+    "completion_tokens": 606,
+    "cost_usd": 0.001180296,
+    "calls": 1
+  }
+}

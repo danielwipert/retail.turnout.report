@@ -1,0 +1,63 @@
+{
+  "ticker": "FND",
+  "tier": "core",
+  "period_end": "2026-03-26",
+  "periodic_accession": "0001628280-26-028915",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1507079/000162828026028915/fnd-20260326.htm",
+  "earnings_8k_accession": "0001628280-26-028899",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1507079/000162828026028899/fnd-20260326x8kxex991.htm"
+  ],
+  "model": "google/gemini-3.8-flash",
+  "extracted_at": "2026-12-10T01:38:17+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -3.7,
+      "quote": "Comparable store sales | (3.7) | % | (1.8) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -5.5,
+      "quote": "Comparable transactions | (5.5) | % | (3.8) | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.9,
+      "quote": "Comparable average ticket | 1.9 | % | 2.1 | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 276,
+      "quote": "Number of warehouse-format stores | 276 | 254",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 44.0,
+      "quote": "The decrease in gross profit was primarily driven by the 0.7% decrease in net sales, partially offset by an increase in gross margin to 44.0%, up approximately 20 basis points from 43.8% in the corresponding prior year period.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 6873,
+    "completion_tokens": 1497,
+    "cost_usd": 0.0107685,
+    "calls": 1
+  }
+}
