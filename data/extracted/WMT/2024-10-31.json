@@ -9,12 +9,12 @@
     "https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningsreleasefy25q3.htm",
     "https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningspresentationfy25.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:16+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:26+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 5.3,
-      "quote": "Walmart U.S. comp sales up 5.3% 2 with positive growth in general merchandise.",
+      "quote": "Comp sales (ex. fuel) 2 | 5.3% | 4.9% | NP | NP",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -56,9 +56,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 60078,
-    "completion_tokens": 259,
-    "cost_usd": 0.01840846,
+    "prompt_tokens": 53917,
+    "completion_tokens": 1758,
+    "cost_usd": 0.001571016,
     "calls": 2
   }
 }

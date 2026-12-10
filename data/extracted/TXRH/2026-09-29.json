@@ -8,8 +8,8 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071018/txrhq32026november52026-ex.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:35+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:07:54+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 4.3,
@@ -36,15 +36,12 @@
       "pass": "snippets"
     },
     "ending_units": {
-      "value": 664,
-      "quote": "Company - Texas Roadhouse | 664 | 638 | 26",
+      "value": 737,
+      "quote": "Total company restaurants | 737 | 702 | 35",
       "source": "press_release",
-      "status": "flagged",
-      "reasons": [
-        "count_word_missing"
-      ],
-      "pass": "snippets",
-      "review_issue": 7
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
     },
     "margin_pct": {
       "value": 14.6,
@@ -58,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 10742,
-    "completion_tokens": 286,
-    "cost_usd": 0.0039376,
-    "calls": 1
+    "prompt_tokens": 36477,
+    "completion_tokens": 3634,
+    "cost_usd": 0.00209724,
+    "calls": 2
   }
 }

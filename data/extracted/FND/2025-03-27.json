@@ -8,13 +8,13 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000150707925000094/fnd-20250327x8kxex991.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:29+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:55+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": -1.8,
-      "quote": "Comparable store sales decreased 1.8%.",
-      "source": "press_release",
+      "quote": "Comparable store sales | (1.8) | % | (11.6) | %",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -45,7 +45,7 @@
     },
     "margin_pct": {
       "value": 43.8,
-      "quote": "The increase in gross profit was primarily driven by the 5.8% increase in net sales and an increase in gross margin to 43.8%, up approximately 100 basis points from 42.8% in the same period a year ago primarily driven by a decrease in supply chain costs.",
+      "quote": "an increase in gross margin to 43.8%, up approximately 100 basis points from 42.8% in the same period a year ago primarily driven by a decrease in supply chain costs.",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 6844,
-    "completion_tokens": 253,
-    "cost_usd": 0.00243676,
+    "prompt_tokens": 6594,
+    "completion_tokens": 614,
+    "cost_usd": 0.001641918,
     "calls": 1
   }
 }

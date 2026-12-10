@@ -10,13 +10,13 @@
     "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/earningspresentationfy26.htm",
     "https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/pressrelease-transfertonas.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:05+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:11:00+00:00",
   "fields": {
     "comp_sales_pct": {
-      "value": 4.8,
-      "quote": "The Walmart U.S. segment had comparable sales growth of 4.8% and 4.2% for the three and nine months ended October 31, 2025, respectively, driven by growth in average ticket and transactions, reflecting strength in all merchandise categories.",
-      "source": "periodic",
+      "value": 4.5,
+      "quote": "Comp sales (ex. fuel) 2 | 4.5% | 5.3% | NP | NP",
+      "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -47,7 +47,7 @@
     },
     "margin_pct": {
       "value": 24.2,
-      "quote": "Gross profit rate 24.2% 23.9% 24.2% 24.5% 24.2% Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Gross profit rate +2 bps to 24.2% 4",
+      "quote": "Gross profit rate +2 bps to 24.2%",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -57,9 +57,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 59396,
-    "completion_tokens": 328,
-    "cost_usd": 0.0186388,
+    "prompt_tokens": 53848,
+    "completion_tokens": 1977,
+    "cost_usd": 0.002075418,
     "calls": 2
   }
 }

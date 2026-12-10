@@ -8,20 +8,20 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000110465925107724/txrh-20251105xex99d1.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:46+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:08:40+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 6.1,
-      "quote": "Comparable restaurant sales growth | 6.1 | % | \n",
-      "source": "periodic",
+      "quote": "Comparable restaurant sales increased 6.1% at company restaurants;",
+      "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
       "value": 4.3,
-      "quote": "Guest traffic counts | 4.3 | % | \n",
+      "quote": "Guest traffic counts | 4.3 | % | 3.8 | % | 3.1 | % | 4.3 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -29,7 +29,7 @@
     },
     "comp_ticket_pct": {
       "value": 1.8,
-      "quote": "Per person average check | 1.8 | % | \n",
+      "quote": "Per person average check | 1.8 | % | 4.7 | % | 2.0 | % | 4.5 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -37,7 +37,7 @@
     },
     "ending_units": {
       "value": 702,
-      "quote": "Total company restaurants | \n | 702 | \n | 657 | \n | 45 | \n | \n | \n | \n | \n | \n | \n",
+      "quote": "Total company restaurants | \u200b | 702 | \u200b | 657 | \u200b | 45",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -45,8 +45,8 @@
     },
     "margin_pct": {
       "value": 14.3,
-      "quote": "Restaurant margin (as a percentage of restaurant and other sales) | \n | 14.3% | \n",
-      "source": "periodic",
+      "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 168 basis points to 14.3% as commodity inflation of 7.9% and wage and other labor inflation of 3.9% were partially offset by higher sales;",
+      "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "snippets",
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 47641,
-    "completion_tokens": 275,
-    "cost_usd": 0.01472114,
+    "prompt_tokens": 46085,
+    "completion_tokens": 2769,
+    "cost_usd": 0.0041928534,
     "calls": 2
   }
 }

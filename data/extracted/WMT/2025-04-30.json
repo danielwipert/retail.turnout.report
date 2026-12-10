@@ -9,8 +9,8 @@
     "https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/earningsreleasefy26q1.htm",
     "https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/earningspresentationfy26.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:11+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:11:16+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 4.5,
@@ -37,16 +37,16 @@
       "pass": "snippets"
     },
     "ending_units": {
-      "value": 4606,
       "quote": "Unit counts at period end | 4,606 | 4,609",
       "source": "periodic",
+      "value": 4606,
       "status": "verified",
       "reasons": [],
       "pass": "full_text"
     },
     "margin_pct": {
       "value": 24.2,
-      "quote": "Gross profit rate 24.1% 24.4% 24.2% 23.9% 24.2% Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Gross profit rate +12 bps to 24.2% 4",
+      "quote": "Gross profit rate +12 bps to 24.2%",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -56,9 +56,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 56477,
-    "completion_tokens": 364,
-    "cost_usd": 0.017592280000000002,
+    "prompt_tokens": 51912,
+    "completion_tokens": 1761,
+    "cost_usd": 0.0013721459999999999,
     "calls": 2
   }
 }

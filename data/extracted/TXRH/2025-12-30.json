@@ -8,8 +8,8 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000110465926017538/txrh-20260218xex99d1.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:43+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:08:24+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 4.2,
@@ -37,11 +37,11 @@
     },
     "ending_units": {
       "value": 714,
-      "quote": "Total company restaurants | | 714 | 666 | 48 | | | | ",
-      "source": "press_release",
+      "quote": "As of December 30, 2025, we owned and operated 714 restaurants and franchised an additional 102 restaurants.",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
-      "pass": "full_text"
+      "pass": "snippets"
     },
     "margin_pct": {
       "value": 13.9,
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 34242,
-    "completion_tokens": 371,
-    "cost_usd": 0.01094549,
+    "prompt_tokens": 33441,
+    "completion_tokens": 2981,
+    "cost_usd": 0.0016056792,
     "calls": 2
   }
 }

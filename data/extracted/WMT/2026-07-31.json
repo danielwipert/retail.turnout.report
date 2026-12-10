@@ -9,8 +9,8 @@
     "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningsreleasefy27q2.htm",
     "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningspresentationfy27.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:56+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:10:13+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 2.6,
@@ -46,7 +46,7 @@
     },
     "margin_pct": {
       "value": 25.4,
-      "quote": "Gross profit rate 24.5% 24.2% 24.0% 24.3% 25.4% Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27",
+      "quote": "Gross profit rate +96 bps to 25.4% 4",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -56,9 +56,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 60114,
-    "completion_tokens": 320,
-    "cost_usd": 0.01857203,
+    "prompt_tokens": 54342,
+    "completion_tokens": 3770,
+    "cost_usd": 0.0035413152,
     "calls": 2
   }
 }

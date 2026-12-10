@@ -9,8 +9,8 @@
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828026068242/fnd-20260924x8kxex991.htm",
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828026068242/fnd-20260924x8kex992.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:18+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:32+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": -1.4,
@@ -22,7 +22,7 @@
     },
     "comp_traffic_pct": {
       "value": -2.9,
-      "quote": "The comparable store sales decline during the period of 1.4%, or $15.2 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 1.6% increase in comparable average ticket.",
+      "quote": "Comparable transactions | (2.9) | % | (3.0) | % | (3.7) | % | (3.3) | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -30,7 +30,7 @@
     },
     "comp_ticket_pct": {
       "value": 1.6,
-      "quote": "The comparable store sales decline during the period of 1.4%, or $15.2 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 1.6% increase in comparable average ticket.",
+      "quote": "Comparable average ticket | 1.6 | % | 1.8 | % | 1.4 | % | 2.6 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -38,27 +38,27 @@
     },
     "ending_units": {
       "value": 282,
-      "quote": "We opened one new warehouse store, ending the quarter with 282 warehouse stores and five design studios.",
-      "source": "press_release",
+      "quote": "Number of warehouse-format stores | 282 | 262 | 282 | 262",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "margin_pct": {
       "value": 43.7,
-      "quote": "Gross margin (GAAP): | 43.7 % | 43.4 % | 45.4 % | 43.7 %",
+      "quote": "Adjusted gross margin | 43.7 % | 43.4 % | 43.8 % | 43.7 %",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "snippets",
-      "basis": "gaap"
+      "basis": "adjusted"
     }
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 9690,
-    "completion_tokens": 296,
-    "cost_usd": 0.003647,
+    "prompt_tokens": 9205,
+    "completion_tokens": 760,
+    "cost_usd": 0.000573144,
     "calls": 1
   }
 }

@@ -8,20 +8,20 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000110465926091980/txrh-20260805xex99d1.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:37+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:07:59+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 6.2,
-      "quote": "Comparable restaurant sales and store weeks increased 6.2% and 5.0%, respectively, at company restaurants in Q2 2026 compared to Q2 2025.",
-      "source": "periodic",
+      "quote": "Comparable restaurant sales increased 6.2% and store weeks increased 5.0%;",
+      "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
       "value": 3.0,
-      "quote": "Guest traffic counts | 3.0 | % | \n",
+      "quote": "Guest traffic counts | 3.0 | % |  | 4.0 | % |  | 3.8 | % |  | 2.6 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -29,16 +29,16 @@
     },
     "comp_ticket_pct": {
       "value": 3.2,
-      "quote": "Per person average check | 3.2 | % | \n",
+      "quote": "Per person average check | 3.2 | % |  | 1.8 | % |  | 2.9 | % |  | 2.1 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "ending_units": {
-      "value": 732,
-      "quote": "Total company restaurants | \n | 732 | 695 | 37 | \n | \n | \n | \n",
+      "quote": "Total company restaurants | \u200b | 732 | 695 | 37 | \u200b | \u200b | \u200b | \u200b",
       "source": "press_release",
+      "value": 732,
       "status": "verified",
       "reasons": [],
       "pass": "full_text"
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 47160,
-    "completion_tokens": 316,
-    "cost_usd": 0.014938,
+    "prompt_tokens": 46259,
+    "completion_tokens": 1574,
+    "cost_usd": 0.0076659499999999995,
     "calls": 2
   }
 }

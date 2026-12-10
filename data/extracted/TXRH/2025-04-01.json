@@ -8,45 +8,45 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000155837025006967/txrh-20250507xex99d1.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:50+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:08:57+00:00",
   "fields": {
     "comp_sales_pct": {
-      "value": 3.5,
       "quote": "Comparable restaurant sales increased 3.5% at company restaurants;",
       "source": "press_release",
+      "value": 3.5,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
-      "value": 1.1,
-      "quote": "Guest traffic counts | 1.1 | % | \n | 4.3 | %",
+      "quote": "Guest traffic counts | 1.1 | % | \u200b | 4.3 | %",
       "source": "periodic",
+      "value": 1.1,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_ticket_pct": {
-      "value": 2.4,
-      "quote": "Per person average check | 2.4 | % | \n | 4.1 | %",
+      "quote": "Per person average check | 2.4 | % | \u200b | 4.1 | %",
       "source": "periodic",
+      "value": 2.4,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "ending_units": {
       "value": 688,
-      "quote": "Total company restaurants | \n | 688 | 644 | 44",
+      "quote": "Total company restaurants | \u200b | 688 | \u200b | 644 | 44",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "full_text"
     },
     "margin_pct": {
-      "value": 16.6,
       "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 77 basis points to 16.6% as commodity inflation of 2.1% and wage and other labor inflation of 4.6% were partially offset by higher sales;",
       "source": "press_release",
+      "value": 16.6,
       "status": "verified",
       "reasons": [],
       "pass": "snippets",
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 39652,
-    "completion_tokens": 289,
-    "cost_usd": 0.0126181,
+    "prompt_tokens": 38054,
+    "completion_tokens": 2564,
+    "cost_usd": 0.001788642,
     "calls": 2
   }
 }

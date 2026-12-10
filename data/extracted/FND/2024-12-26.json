@@ -8,44 +8,44 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000150707925000012/fnd-2024earningsreleaseex9.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:31+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:13:07+00:00",
   "fields": {
     "comp_sales_pct": {
-      "value": -0.8,
       "quote": "Comparable store sales decreased 0.8%.",
       "source": "press_release",
+      "value": -0.8,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
-      "value": null,
       "quote": null,
       "source": null,
+      "value": null,
       "status": "missing",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_ticket_pct": {
-      "value": null,
       "quote": null,
       "source": null,
+      "value": null,
       "status": "missing",
       "reasons": [],
       "pass": "snippets"
     },
     "ending_units": {
-      "value": 251,
       "quote": "We opened 10 new warehouse stores, ending the quarter with 251 warehouse stores and five design studios.",
       "source": "press_release",
+      "value": 251,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "margin_pct": {
       "value": 43.5,
-      "quote": "Gross profit | 481,321 | 43.5 | % | 442,142 | 42.2 | % | 8.9 | %",
+      "quote": "Gross profit | 481,321 | 43.5 | 442,142 | 42.2 | 8.9 | %",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 31889,
-    "completion_tokens": 299,
-    "cost_usd": 0.01006094,
+    "prompt_tokens": 30145,
+    "completion_tokens": 1949,
+    "cost_usd": 0.005628716,
     "calls": 2
   }
 }

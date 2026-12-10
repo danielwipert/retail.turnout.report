@@ -8,8 +8,8 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828026028899/fnd-20260326x8kxex991.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:21+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:41+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": -3.7,
@@ -21,7 +21,7 @@
     },
     "comp_traffic_pct": {
       "value": -5.5,
-      "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+      "quote": "Comparable transactions | (5.5) | % | (3.8) | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -29,7 +29,7 @@
     },
     "comp_ticket_pct": {
       "value": 1.9,
-      "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+      "quote": "Comparable average ticket | 1.9 | % | 2.1 | %",
       "source": "periodic",
       "status": "verified",
       "reasons": [],
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 6873,
-    "completion_tokens": 321,
-    "cost_usd": 0.00261546,
+    "prompt_tokens": 7101,
+    "completion_tokens": 568,
+    "cost_usd": 0.001310988,
     "calls": 1
   }
 }

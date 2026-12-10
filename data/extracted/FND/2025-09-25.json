@@ -8,13 +8,13 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828025047536/fnd-20250925x8kxex991.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:26+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:50+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": -1.2,
-      "quote": "Comparable store sales decreased 1.2%.",
-      "source": "press_release",
+      "quote": "Comparable store sales | (1.2) | % | (6.4) | % | (0.8) | % | (9.0) | %",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -37,8 +37,8 @@
     },
     "ending_units": {
       "value": 262,
-      "quote": "We opened five new warehouse stores and a new distribution center, ending the quarter with 262 warehouse stores, five design studios, and five distribution centers.",
-      "source": "press_release",
+      "quote": "Number of warehouse-format stores | 262 | 241 | 262 | 241",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 7440,
-    "completion_tokens": 293,
-    "cost_usd": 0.00271367,
+    "prompt_tokens": 7613,
+    "completion_tokens": 870,
+    "cost_usd": 0.00134856,
     "calls": 1
   }
 }

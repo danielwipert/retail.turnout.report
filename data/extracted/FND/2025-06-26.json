@@ -8,8 +8,8 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828025037011/fnd-20250626x8kxex991.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:27+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:52+00:00",
   "fields": {
     "comp_sales_pct": {
       "value": 0.4,
@@ -37,8 +37,8 @@
     },
     "ending_units": {
       "value": 257,
-      "quote": "We opened three new warehouse stores, ending the quarter with 257 warehouse stores and five design studios.",
-      "source": "press_release",
+      "quote": "Number of warehouse-format stores | 257 | 230 | 257 | 230",
+      "source": "periodic",
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 7659,
-    "completion_tokens": 280,
-    "cost_usd": 0.00274606,
+    "prompt_tokens": 7810,
+    "completion_tokens": 644,
+    "cost_usd": 0.000390592,
     "calls": 1
   }
 }

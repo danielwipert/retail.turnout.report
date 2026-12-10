@@ -8,37 +8,37 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1507079/000162828026009760/fnd-2025earningsreleaseex9.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:13:24+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:12:47+00:00",
   "fields": {
     "comp_sales_pct": {
-      "value": -4.8,
       "quote": "Comparable store sales decreased 4.8%.",
       "source": "press_release",
+      "value": -4.8,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
-      "value": null,
       "quote": null,
       "source": null,
+      "value": null,
       "status": "missing",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_ticket_pct": {
-      "value": null,
       "quote": null,
       "source": null,
+      "value": null,
       "status": "missing",
       "reasons": [],
       "pass": "snippets"
     },
     "ending_units": {
-      "value": 270,
       "quote": "We opened eight new warehouse stores, ending the quarter with 270 warehouse stores, five design studios, and five distribution centers.",
       "source": "press_release",
+      "value": 270,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 32097,
-    "completion_tokens": 297,
-    "cost_usd": 0.0103716,
+    "prompt_tokens": 30833,
+    "completion_tokens": 1465,
+    "cost_usd": 0.001247728,
     "calls": 2
   }
 }

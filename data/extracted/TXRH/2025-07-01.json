@@ -8,45 +8,45 @@
   "press_release_urls": [
     "https://www.sec.gov/Archives/edgar/data/1289460/000155837025010761/txrh-20250806xex99d1.htm"
   ],
-  "model": "google/gemini-2.5-flash",
-  "extracted_at": "2026-11-18T04:12:48+00:00",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-10T02:08:47+00:00",
   "fields": {
     "comp_sales_pct": {
-      "value": 5.8,
       "quote": "Comparable restaurant sales increased 5.8% at company restaurants;",
       "source": "press_release",
+      "value": 5.8,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_traffic_pct": {
-      "value": 4.0,
-      "quote": "Guest traffic counts | 4.0 | % | \n",
+      "quote": "Guest traffic counts | 4.0 | % | \u200b | 4.5 | % | \u200b | 2.6 | % | \u200b | 4.5 | %",
       "source": "periodic",
+      "value": 4.0,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "comp_ticket_pct": {
-      "value": 1.8,
-      "quote": "Per person average check | 1.8 | % | \n",
+      "quote": "Per person average check | 1.8 | % | \u200b | 4.8 | % | \u200b | 2.1 | % | \u200b | 4.4 | %",
       "source": "periodic",
+      "value": 1.8,
       "status": "verified",
       "reasons": [],
       "pass": "snippets"
     },
     "ending_units": {
       "value": 695,
-      "quote": "Total company restaurants | 695 | 650 | 45 | ",
+      "quote": "Total company restaurants | \u200b | 695 | 650 | 45",
       "source": "press_release",
       "status": "verified",
       "reasons": [],
       "pass": "full_text"
     },
     "margin_pct": {
-      "value": 17.1,
       "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 108 basis points to 17.1% as commodity inflation of 5.2% and wage and other labor inflation of 3.8% were partially offset by higher sales;",
       "source": "press_release",
+      "value": 17.1,
       "status": "verified",
       "reasons": [],
       "pass": "snippets",
@@ -55,9 +55,9 @@
   },
   "flags": [],
   "usage": {
-    "prompt_tokens": 46970,
-    "completion_tokens": 278,
-    "cost_usd": 0.014786,
+    "prompt_tokens": 45160,
+    "completion_tokens": 2891,
+    "cost_usd": 0.004987566,
     "calls": 2
   }
 }
