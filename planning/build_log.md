@@ -194,3 +194,25 @@ Other chains get notes as they're onboarded in Phase 5.
 - **Availability check:** `bakeoff` first checks OpenRouter's public model list and stops if a candidate is retired, misspelled, or lacks structured (JSON schema) output, which our extractor requires. The bake-off report adds an "On OpenRouter now" column. Retired models' saved answers still count as votes in the agreement check, but can't be recommended. (Without this, the report would have recommended the retired Gemini 2.5 Flash again, from its saved results.)
 - **`extract numbers` turns red** when any quarter fails. Quarters that worked are still saved and review issues still open.
 - 2 new tests (86 total).
+
+### Bake-off result (2026-12-09) → `deepseek/deepseek-v4.1-flash`
+
+**Run:** 4 candidates on the 25 saved quarters (3 chains × 8, plus WMT's new 2026-10-31 quarter).
+
+- `anthropic/claude-haiku-5.5` and `openai/gpt-6-luna` **never ran**: every call returned "No endpoints found that can handle the requested parameters". They're listed with structured output, but no provider accepts the full set we send (we fix `temperature` and set `require_parameters`). The availability check now also requires `temperature` and `max_tokens`, so this is caught before a run.
+- **The first report said "none passed", wrongly.** It pooled saved answers from November's models, which predate the TXRH store-count and P2-5 margin fixes. Those stale answers outvoted correct new ones (e.g. TXRH store count 608, brand row, vs 666, all company restaurants).
+
+**Fix:** the report now (1) counts only the current candidates from `data/settings.json`, and (2) uses our current data (verified, derived or human-approved values in `data/extracted/`) as the reference wherever it has the field, falling back to model agreement elsewhere. Old model folders stay in `data/bakeoff/` for the record.
+
+**Rescored:**
+
+| Model | Match current data | Disagree | Missing | Cost |
+|---|---|---|---|---|
+| `deepseek/deepseek-v4.1-flash` | 107 | 1 | 12 | $0.16 |
+| `google/gemini-3.8-flash` | 98 | 1 | 11 | $0.86 |
+
+**The one disagreement, settled by hand:** WMT 2025-10-31 `comp_sales_pct`. Current data says **4.8**, from the 10-Q ("comparable sales growth of 4.8%"), which **includes fuel**. Both models say **4.5**, from the press release's "Comp sales (ex. fuel)" row, which is what WMT's field note asks for. **The models are right; our saved value was wrong.** With that settled, both have zero false passes, and the P2-2 rule (cheapest with zero false passes, no errors, ≥ 90% of the best verified count) picks **DeepSeek v4.1 Flash**, which is also 5× cheaper and verified the most values.
+
+Both models also read TXRH 2026-09-29 store count as **737** (all company restaurants), which clears review issue #7 on re-extraction.
+
+**Next:** re-extract all quarters with the new model (`extract numbers` with "ask again" ticked, about $0.16), so every number comes from one model and the WMT value is corrected.

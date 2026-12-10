@@ -53,11 +53,34 @@ def test_openrouter_usable_models_needs_structured_output():
 
     def handler(request):
         return httpx.Response(200, json={"data": [
-            {"id": "a/json", "supported_parameters": ["temperature", "structured_outputs"]},
-            {"id": "b/format", "supported_parameters": ["response_format"]},
-            {"id": "c/plain", "supported_parameters": ["temperature"]},
-            {"id": "d/none"},
+            {"id": "a/json", "supported_parameters": ["temperature", "max_tokens", "structured_outputs"]},
+            {"id": "b/format", "supported_parameters": ["temperature", "max_tokens", "response_format"]},
+            {"id": "c/plain", "supported_parameters": ["temperature", "max_tokens"]},
+            {"id": "d/reasoning", "supported_parameters": ["max_tokens", "structured_outputs"]},  # no temperature
+            {"id": "e/none"},
         ]})
 
     client = httpx.Client(transport=httpx.MockTransport(handler))
     assert openrouter_usable_models(client) == {"a/json", "b/format"}
+
+
+def test_current_data_is_the_reference_when_it_has_the_field():
+    results = {
+        "new/a": [q("WMT", 4.5, cost=0.01)],
+        "new/b": [q("WMT", 4.5, cost=0.02)],
+    }
+    ref = {("WMT", "2026-09-29", "comp_sales_pct"): 4.8}
+    comp = compare(results, ref)
+    # both disagree with current data -> both suspect, and the row is listed for a human to settle
+    assert comp["stats"]["new/a"]["suspected_false_pass"] == 1
+    assert comp["disagreements"][0]["basis"] == "current data"
+    # agreeing with current data clears them
+    comp = compare(results, {("WMT", "2026-09-29", "comp_sales_pct"): 4.5})
+    assert comp["stats"]["new/a"]["suspected_false_pass"] == 0 and comp["disagreements"] == []
+    assert recommend(comp["stats"]) == "new/a"
+
+
+def test_model_with_no_results_is_shown_as_failed():
+    comp = compare({"ok/a": [q("TXRH", 4.3)], "dead/b": []})
+    assert "no results (its job failed" in report_markdown(comp, 1)
+    assert recommend(comp["stats"]) == "ok/a"

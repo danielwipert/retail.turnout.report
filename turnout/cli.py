@@ -200,7 +200,7 @@ def cmd_bakeoff(args: argparse.Namespace) -> int:
         out = DATA_DIR / "bakeoff" / model.replace("/", "__")
         all_results[model] = _run_model(model, targets, out, args.force, args.quarters)
     n = max((len(v) for v in all_results.values()), default=0)
-    report = bakeoff.report_markdown(bakeoff.compare(all_results), n)
+    report = bakeoff.report_markdown(bakeoff.compare(all_results, _reference_values()), n)
     (DATA_DIR / "bakeoff").mkdir(parents=True, exist_ok=True)
     (DATA_DIR / "bakeoff" / "report.md").write_text(report)
     print("\n" + report)
@@ -227,23 +227,41 @@ def cmd_review(args: argparse.Namespace) -> int:
     return 0
 
 
-def cmd_bakeoff_report(args: argparse.Namespace) -> int:
-    from turnout.extract import bakeoff
+def _reference_values() -> dict[tuple, object]:
+    """Current data as the bake-off's reference: verified, derived or human-approved values."""
+    ref = {}
+    for path in (DATA_DIR / "extracted").glob("*/*.json"):
+        d = json.loads(path.read_text())
+        for name, f in d.get("fields", {}).items():
+            if f.get("status") in {"verified", "derived", "approved_manual"} and f.get("value") is not None:
+                v = f["value"]
+                ref[(d["ticker"], d["period_end"], name)] = round(float(v), 2) if not isinstance(v, str) else v
+    return ref
 
-    base = DATA_DIR / "bakeoff"
-    all_results = {}
-    for model_dir in sorted(p for p in base.iterdir() if p.is_dir()):
-        model = model_dir.name.replace("__", "/")
-        all_results[model] = [json.loads(p.read_text()) for p in sorted(model_dir.glob("*/*.json"))]
+
+def cmd_bakeoff_report(args: argparse.Namespace) -> int:
+    """Compare the CURRENT candidates (data/settings.json bakeoff_models) against our current data.
+
+    Older model folders in data/bakeoff/ are kept for the record but not counted: their answers
+    may predate prompt fixes and would outvote correct new answers.
+    """
+    from turnout.extract import bakeoff
     from turnout.extract.llm import openrouter_usable_models
 
+    base = DATA_DIR / "bakeoff"
+    candidates = getattr(args, "models", None) or _settings()["bakeoff_models"]
+    all_results = {}
+    for model in candidates:
+        model_dir = base / model.replace("/", "__")
+        all_results[model] = [json.loads(p.read_text()) for p in sorted(model_dir.glob("*/*.json"))] \
+            if model_dir.exists() else []
     try:
         usable = openrouter_usable_models()
     except Exception as exc:  # report still useful without it
         print(f"Couldn't check OpenRouter's model list ({exc}); availability shown as '?'.")
         usable = None
     n = max((len(v) for v in all_results.values()), default=0)
-    report = bakeoff.report_markdown(bakeoff.compare(all_results), n, usable)
+    report = bakeoff.report_markdown(bakeoff.compare(all_results, _reference_values()), n, usable)
     (base / "report.md").write_text(report)
     print(report)
     return 0

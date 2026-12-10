@@ -124,19 +124,26 @@ class OpenRouterExtractor:
 
 MODELS_URL = "https://openrouter.ai/api/v1/models"
 STRUCTURED = {"structured_outputs", "response_format"}
+# We send these and set provider.require_parameters, so every one must be supported.
+REQUIRED_PARAMETERS = {"temperature", "max_tokens"}
 
 
 def openrouter_usable_models(client: httpx.Client | None = None) -> set[str]:
-    """Model ids OpenRouter offers right now that support structured (JSON schema) output.
+    """Model ids OpenRouter offers right now that support everything our extractor sends:
+    structured (JSON schema) output, temperature and max_tokens.
 
-    Public endpoint, no key needed. Our extractor requires structured output, so a model
-    without it would fail just like a retired one.
+    Public endpoint, no key needed. A model missing any of these fails with
+    "No endpoints found that can handle the requested parameters", just like a retired one.
     """
     client = client or httpx.Client(timeout=30.0)
     resp = client.get(MODELS_URL)
     resp.raise_for_status()
-    return {m["id"] for m in resp.json().get("data", [])
-            if STRUCTURED & set(m.get("supported_parameters") or [])}
+    usable = set()
+    for m in resp.json().get("data", []):
+        params = set(m.get("supported_parameters") or [])
+        if STRUCTURED & params and REQUIRED_PARAMETERS <= params:
+            usable.add(m["id"])
+    return usable
 
 
 def build_prompt(chain_name: str, segment: str, period_end: str, fields: list, documents: dict[str, str],

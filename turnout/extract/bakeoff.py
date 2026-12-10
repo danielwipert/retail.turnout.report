@@ -1,8 +1,9 @@
 """Model bake-off (decision P2-2): run several models on the same quarters and compare.
 
-We don't have an answer key, so "false pass" is estimated by agreement: when at
-least two models verify the same field and agree, a model that verified a
-*different* value has a suspected false pass.
+"False pass" = a verified value that's probably wrong. Where our current data
+(data/extracted: verified, derived or human-approved values) has the field, that is
+the reference. Otherwise it's estimated by agreement: when at least two models verify
+the same field and agree, a model that verified a *different* value is suspect.
 """
 
 from __future__ import annotations
@@ -12,8 +13,12 @@ from collections import Counter, defaultdict
 PASS_STATUSES = {"verified"}
 
 
-def compare(results: dict[str, list[dict]]) -> dict:
-    """results = {model: [quarter result, ...]} → per-model stats and disagreements."""
+def compare(results: dict[str, list[dict]], reference: dict[tuple, object] | None = None) -> dict:
+    """results = {model: [quarter result, ...]} → per-model stats and disagreements.
+
+    reference = {(ticker, period_end, field): value} from our current data (optional).
+    """
+    reference = reference or {}
     stats = {}
     verified_values: dict[tuple, dict[str, object]] = defaultdict(dict)
     for model, quarters in results.items():
@@ -37,11 +42,17 @@ def compare(results: dict[str, list[dict]]) -> dict:
     disagreements = []
     for key, by_model in verified_values.items():
         counts = Counter(by_model.values())
-        if len(counts) < 2:
-            continue
-        top_value, top_n = counts.most_common(1)[0]
-        majority = top_value if top_n >= 2 else None
-        disagreements.append({"key": key, "values": by_model, "majority": majority})
+        if key in reference:
+            majority = reference[key]
+            if all(v == majority for v in by_model.values()):
+                continue
+            disagreements.append({"key": key, "values": by_model, "majority": majority, "basis": "current data"})
+        else:
+            if len(counts) < 2:
+                continue
+            top_value, top_n = counts.most_common(1)[0]
+            majority = top_value if top_n >= 2 else None
+            disagreements.append({"key": key, "values": by_model, "majority": majority, "basis": "models"})
         if majority is not None:
             for model, v in by_model.items():
                 if v != majority:
@@ -84,6 +95,10 @@ def report_markdown(comparison: dict, quarters_per_model: int, usable: set[str] 
         "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for model, s in sorted(stats.items(), key=lambda kv: kv[1]["cost_usd"]):
+        if s["fields"] == 0 and s["errors"] == 0:
+            lines.append(f"| `{model}` | {_availability(model, usable)} | no results (its job failed: see its log) "
+                         "| | | | | | | |")
+            continue
         lines.append(
             f"| `{model}` | {_availability(model, usable)} | {s['verified']} | {s['flagged']} | {s['missing']} | {s['derived']} | "
             f"{s['suspected_false_pass']} | {s['errors']} | ${s['cost_usd']:.4f} | {s['prompt_tokens']:,} |"
@@ -95,9 +110,9 @@ def report_markdown(comparison: dict, quarters_per_model: int, usable: set[str] 
                   "answers still count in the agreement check, but they can't be recommended.", ""]
     if comparison["disagreements"]:
         lines += ["### Disagreements (verified values that differ between models)", "",
-                  "| Chain | Quarter | Field | Values | Majority |", "|---|---|---|---|---|"]
+                  "| Chain | Quarter | Field | Values | Reference | From |", "|---|---|---|---|---|---|"]
         for d in sorted(comparison["disagreements"], key=lambda d: d["key"]):
             t, p, f = d["key"]
             vals = ", ".join(f"{m.split('/')[-1]}={v}" for m, v in d["values"].items())
-            lines.append(f"| {t} | {p} | {f} | {vals} | {d['majority']} |")
+            lines.append(f"| {t} | {p} | {f} | {vals} | {d['majority']} | {d.get('basis', 'models')} |")
     return "\n".join(lines) + "\n"
