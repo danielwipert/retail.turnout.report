@@ -161,7 +161,8 @@ def _run_model(model: str, targets: list, out_dir: Path | None, force: bool,
 def cmd_extract(args: argparse.Namespace) -> int:
     model = args.model or _settings().get("extraction_model")
     if not model:
-        print("No extraction model set yet. Run the bake-off first, or pass --model.")
+        print("No extraction model set. Run the model bake-off, then put the winner in "
+              "data/settings.json (extraction_model), or pass --model.")
         return 2
     from turnout.extract.run import check_series, result_path
 
@@ -183,7 +184,15 @@ def cmd_extract(args: argparse.Namespace) -> int:
 def cmd_bakeoff(args: argparse.Namespace) -> int:
     from turnout.extract import bakeoff
 
+    from turnout.extract.llm import openrouter_usable_models
+
     models = args.models or _settings()["bakeoff_models"]
+    usable = openrouter_usable_models()
+    missing = [m for m in models if m not in usable]
+    if missing:
+        print("Not available on OpenRouter with structured output (retired, misspelled, or no JSON schema "
+              f"support): {', '.join(missing)}")
+        return 1
     targets = _targets(args)
     all_results = {}
     for model in models:
@@ -226,8 +235,15 @@ def cmd_bakeoff_report(args: argparse.Namespace) -> int:
     for model_dir in sorted(p for p in base.iterdir() if p.is_dir()):
         model = model_dir.name.replace("__", "/")
         all_results[model] = [json.loads(p.read_text()) for p in sorted(model_dir.glob("*/*.json"))]
+    from turnout.extract.llm import openrouter_usable_models
+
+    try:
+        usable = openrouter_usable_models()
+    except Exception as exc:  # report still useful without it
+        print(f"Couldn't check OpenRouter's model list ({exc}); availability shown as '?'.")
+        usable = None
     n = max((len(v) for v in all_results.values()), default=0)
-    report = bakeoff.report_markdown(bakeoff.compare(all_results), n)
+    report = bakeoff.report_markdown(bakeoff.compare(all_results), n, usable)
     (base / "report.md").write_text(report)
     print(report)
     return 0

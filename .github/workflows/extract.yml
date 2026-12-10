@@ -49,16 +49,25 @@ jobs:
         run: python -m turnout storage pull
 
       - name: Extract
+        # Turns the run red if any quarter failed (e.g. the model was retired).
+        # Quarters that worked are still saved by the steps below.
         run: |
+          set -o pipefail
           T="${{ inputs.tickers }}"
           ARGS=""
           if [ "$T" = "ALL" ]; then ARGS="--all"; elif [ -n "$T" ]; then ARGS="--tickers $T"; fi
           if [ -n "${{ inputs.model }}" ]; then ARGS="$ARGS --model ${{ inputs.model }}"; fi
           if [ "${{ inputs.force }}" = "true" ]; then ARGS="$ARGS --force"; fi
-          python -m turnout extract $ARGS | tee extract.txt
+          STATUS=0
+          python -m turnout extract $ARGS | tee extract.txt || STATUS=$?
           { echo "## Extraction"; echo '```'; cat extract.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$STATUS" != "0" ]; then
+            echo "::error::Some quarters failed to extract. See the summary (look for ERROR)."
+          fi
+          exit $STATUS
 
       - name: Open review issues for flagged numbers
+        if: always()
         run: python -m turnout review open | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Commit results
