@@ -136,21 +136,21 @@
         },
         "comp_traffic_pct": {
           "value": 1.1,
-          "quote": "Guest traffic counts | 1.1 | % | \n | 4.3 | %",
+          "quote": "Guest traffic counts | 1.1 | % | \u200b | 4.3 | %",
           "source": "periodic",
           "accession": "0001558370-25-007082",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 2.4,
-          "quote": "Per person average check | 2.4 | % | \n | 4.1 | %",
+          "quote": "Per person average check | 2.4 | % | \u200b | 4.1 | %",
           "source": "periodic",
           "accession": "0001558370-25-007082",
           "status": "verified"
         },
         "ending_units": {
           "value": 688,
-          "quote": "Total company restaurants | \n | 688 | 644 | 44",
+          "quote": "Total company restaurants | \u200b | 688 | \u200b | 644 | 44",
           "source": "press_release",
           "accession": "0001558370-25-006967",
           "status": "verified"
@@ -219,21 +219,21 @@
         },
         "comp_traffic_pct": {
           "value": 4.0,
-          "quote": "Guest traffic counts | 4.0 | % | \n",
+          "quote": "Guest traffic counts | 4.0 | % | \u200b | 4.5 | % | \u200b | 2.6 | % | \u200b | 4.5 | %",
           "source": "periodic",
           "accession": "0001558370-25-010861",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 1.8,
-          "quote": "Per person average check | 1.8 | % | \n",
+          "quote": "Per person average check | 1.8 | % | \u200b | 4.8 | % | \u200b | 2.1 | % | \u200b | 4.4 | %",
           "source": "periodic",
           "accession": "0001558370-25-010861",
           "status": "verified"
         },
         "ending_units": {
           "value": 695,
-          "quote": "Total company restaurants | 695 | 650 | 45 | ",
+          "quote": "Total company restaurants | \u200b | 695 | 650 | 45",
           "source": "press_release",
           "accession": "0001558370-25-010761",
           "status": "verified"
@@ -295,37 +295,37 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 6.1,
-          "quote": "Comparable restaurant sales growth | 6.1 | % | \n",
-          "source": "periodic",
-          "accession": "0001104659-25-108178",
+          "quote": "Comparable restaurant sales increased 6.1% at company restaurants;",
+          "source": "press_release",
+          "accession": "0001104659-25-107724",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 4.3,
-          "quote": "Guest traffic counts | 4.3 | % | \n",
+          "quote": "Guest traffic counts | 4.3 | % | 3.8 | % | 3.1 | % | 4.3 | %",
           "source": "periodic",
           "accession": "0001104659-25-108178",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 1.8,
-          "quote": "Per person average check | 1.8 | % | \n",
+          "quote": "Per person average check | 1.8 | % | 4.7 | % | 2.0 | % | 4.5 | %",
           "source": "periodic",
           "accession": "0001104659-25-108178",
           "status": "verified"
         },
         "ending_units": {
           "value": 702,
-          "quote": "Total company restaurants | \n | 702 | \n | 657 | \n | 45 | \n | \n | \n | \n | \n | \n | \n",
+          "quote": "Total company restaurants | \u200b | 702 | \u200b | 657 | \u200b | 45",
           "source": "press_release",
           "accession": "0001104659-25-107724",
           "status": "verified"
         },
         "margin_pct": {
           "value": 14.3,
-          "quote": "Restaurant margin (as a percentage of restaurant and other sales) | \n | 14.3% | \n",
-          "source": "periodic",
-          "accession": "0001104659-25-108178",
+          "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 168 basis points to 14.3% as commodity inflation of 7.9% and wage and other labor inflation of 3.9% were partially offset by higher sales;",
+          "source": "press_release",
+          "accession": "0001104659-25-107724",
           "status": "verified"
         }
       }
@@ -377,9 +377,9 @@
         },
         "ending_units": {
           "value": 714,
-          "quote": "Total company restaurants | | 714 | 666 | 48 | | | | ",
-          "source": "press_release",
-          "accession": "0001104659-26-017538",
+          "quote": "As of December 30, 2025, we owned and operated 714 restaurants and franchised an additional 102 restaurants.",
+          "source": "periodic",
+          "accession": "0001104659-26-021292",
           "status": "verified"
         },
         "margin_pct": {
@@ -437,28 +437,28 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 7.1,
-          "quote": "Comparable restaurant sales and store weeks increased 7.1% and 5.7%, respectively, at company restaurants in Q1 2026 compared to Q1 2025.",
-          "source": "periodic",
-          "accession": "0001104659-26-057604",
+          "quote": "Comparable restaurant sales increased 7.1% and store weeks increased 5.7%;",
+          "source": "press_release",
+          "accession": "0001104659-26-057105",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 4.5,
-          "quote": "Guest traffic counts | \n | 4.5 | % | \n | 1.1 | %",
+          "quote": "Guest traffic counts | \u200b | 4.5 | % | \u200b | 1.1 | %",
           "source": "periodic",
           "accession": "0001104659-26-057604",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 2.6,
-          "quote": "Per person average check | \n | 2.6 | % | \n | 2.4 | %",
+          "quote": "Per person average check | \u200b | 2.6 | % | \u200b | 2.4 | %",
           "source": "periodic",
           "accession": "0001104659-26-057604",
           "status": "verified"
         },
         "ending_units": {
           "value": 723,
-          "quote": "Total company restaurants | \n | 723 | 688 | 35",
+          "quote": "Total company restaurants | \u200b | 723 | \u200b | 688 | 35",
           "source": "press_release",
           "accession": "0001104659-26-057105",
           "status": "verified"
@@ -518,28 +518,28 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 6.2,
-          "quote": "Comparable restaurant sales and store weeks increased 6.2% and 5.0%, respectively, at company restaurants in Q2 2026 compared to Q2 2025.",
-          "source": "periodic",
-          "accession": "0001104659-26-092408",
+          "quote": "Comparable restaurant sales increased 6.2% and store weeks increased 5.0%;",
+          "source": "press_release",
+          "accession": "0001104659-26-091980",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 3.0,
-          "quote": "Guest traffic counts | 3.0 | % | \n",
+          "quote": "Guest traffic counts | 3.0 | % |  | 4.0 | % |  | 3.8 | % |  | 2.6 | %",
           "source": "periodic",
           "accession": "0001104659-26-092408",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 3.2,
-          "quote": "Per person average check | 3.2 | % | \n",
+          "quote": "Per person average check | 3.2 | % |  | 1.8 | % |  | 2.9 | % |  | 2.1 | %",
           "source": "periodic",
           "accession": "0001104659-26-092408",
           "status": "verified"
         },
         "ending_units": {
           "value": 732,
-          "quote": "Total company restaurants | \n | 732 | 695 | 37 | \n | \n | \n | \n",
+          "quote": "Total company restaurants | \u200b | 732 | 695 | 37 | \u200b | \u200b | \u200b | \u200b",
           "source": "press_release",
           "accession": "0001104659-26-091980",
           "status": "verified"
@@ -564,14 +564,14 @@
         "comp_sales_pct": 4.3,
         "comp_traffic_pct": 0.7,
         "comp_ticket_pct": 3.6,
-        "ending_units": null,
+        "ending_units": 737,
         "margin_pct": 14.6,
         "ticket_is_derived": false,
         "margin_basis": "gaap",
         "margin_type": "restaurant_level"
       },
       "derived": {
-        "net_unit_growth_pct": null,
+        "net_unit_growth_pct": 5.0,
         "margin_yoy_bps": 30,
         "price_masking_spread": 2.9,
         "real_ticket_growth_pct": 0.2,
@@ -591,18 +591,11 @@
         ]
       },
       "not_computed": {
-        "net_unit_growth_pct": "store count missing this quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
       },
       "notes": [],
       "flags": [],
-      "excluded_inputs": {
-        "ending_units": {
-          "value": 664,
-          "status": "flagged",
-          "review_issue": 7
-        }
-      },
+      "excluded_inputs": {},
       "provenance": {
         "comp_sales_pct": {
           "value": 4.3,
@@ -623,6 +616,13 @@
           "quote": "Per person average check | 3.6 | % | 1.8 | % | 3.1 | % | 2.0 | %",
           "source": "periodic",
           "accession": "0001628280-26-071362",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 737,
+          "quote": "Total company restaurants | 737 | 702 | 35",
+          "source": "press_release",
+          "accession": "0001628280-26-071018",
           "status": "verified"
         },
         "margin_pct": {

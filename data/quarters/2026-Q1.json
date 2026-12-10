@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2026-Q1",
-  "generated_at": "2026-12-07T00:21:35Z",
+  "generated_at": "2026-12-10T02:13:31Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -74,28 +74,28 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 7.1,
-          "quote": "Comparable restaurant sales and store weeks increased 7.1% and 5.7%, respectively, at company restaurants in Q1 2026 compared to Q1 2025.",
-          "source": "periodic",
-          "accession": "0001104659-26-057604",
+          "quote": "Comparable restaurant sales increased 7.1% and store weeks increased 5.7%;",
+          "source": "press_release",
+          "accession": "0001104659-26-057105",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 4.5,
-          "quote": "Guest traffic counts | \n | 4.5 | % | \n | 1.1 | %",
+          "quote": "Guest traffic counts | \u200b | 4.5 | % | \u200b | 1.1 | %",
           "source": "periodic",
           "accession": "0001104659-26-057604",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 2.6,
-          "quote": "Per person average check | \n | 2.6 | % | \n | 2.4 | %",
+          "quote": "Per person average check | \u200b | 2.6 | % | \u200b | 2.4 | %",
           "source": "periodic",
           "accession": "0001104659-26-057604",
           "status": "verified"
         },
         "ending_units": {
           "value": 723,
-          "quote": "Total company restaurants | \n | 723 | 688 | 35",
+          "quote": "Total company restaurants | \u200b | 723 | \u200b | 688 | 35",
           "source": "press_release",
           "accession": "0001104659-26-057105",
           "status": "verified"
@@ -167,14 +167,14 @@
         },
         "comp_traffic_pct": {
           "value": -5.5,
-          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "quote": "Comparable transactions | (5.5) | % | (3.8) | %",
           "source": "periodic",
           "accession": "0001628280-26-028915",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 1.9,
-          "quote": "The comparable store sales decline during the period of 3.7%, or $40.8 million, was due to a 5.5% decrease in comparable transactions, partially offset by a 1.9% increase in comparable average ticket.",
+          "quote": "Comparable average ticket | 1.9 | % | 2.1 | %",
           "source": "periodic",
           "accession": "0001628280-26-028915",
           "status": "verified"
@@ -277,7 +277,7 @@
         },
         "margin_pct": {
           "value": 24.3,
-          "quote": "Gross profit rate 24.2% 24.5% 24.2% 24.0% 24.3% Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Gross profit rate +6 bps to 24.3% 4",
+          "quote": "Gross profit rate +6 bps to 24.3%",
           "source": "press_release",
           "accession": "0000104169-26-000095",
           "status": "verified"

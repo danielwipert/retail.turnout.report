@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2026-Q2",
-  "generated_at": "2026-12-07T00:21:35Z",
+  "generated_at": "2026-12-10T02:13:31Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -74,28 +74,28 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 6.2,
-          "quote": "Comparable restaurant sales and store weeks increased 6.2% and 5.0%, respectively, at company restaurants in Q2 2026 compared to Q2 2025.",
-          "source": "periodic",
-          "accession": "0001104659-26-092408",
+          "quote": "Comparable restaurant sales increased 6.2% and store weeks increased 5.0%;",
+          "source": "press_release",
+          "accession": "0001104659-26-091980",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 3.0,
-          "quote": "Guest traffic counts | 3.0 | % | \n",
+          "quote": "Guest traffic counts | 3.0 | % |  | 4.0 | % |  | 3.8 | % |  | 2.6 | %",
           "source": "periodic",
           "accession": "0001104659-26-092408",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 3.2,
-          "quote": "Per person average check | 3.2 | % | \n",
+          "quote": "Per person average check | 3.2 | % |  | 1.8 | % |  | 2.9 | % |  | 2.1 | %",
           "source": "periodic",
           "accession": "0001104659-26-092408",
           "status": "verified"
         },
         "ending_units": {
           "value": 732,
-          "quote": "Total company restaurants | \n | 732 | 695 | 37 | \n | \n | \n | \n",
+          "quote": "Total company restaurants | \u200b | 732 | 695 | 37 | \u200b | \u200b | \u200b | \u200b",
           "source": "press_release",
           "accession": "0001104659-26-091980",
           "status": "verified"
@@ -169,23 +169,23 @@
         },
         "comp_traffic_pct": {
           "value": -2.9,
-          "quote": "The comparable store sales decline during the period of 2.1%, or $24.4 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 0.8% increase in comparable average ticket.",
+          "quote": "Comparable transactions | (2.9) | % | (3.3) | % | (4.2) | % | (3.5) | %",
           "source": "periodic",
           "accession": "0001628280-26-051069",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 0.8,
-          "quote": "The comparable store sales decline during the period of 2.1%, or $24.4 million, was due to a 2.9% decrease in comparable transactions, partially offset by a 0.8% increase in comparable average ticket.",
+          "quote": "Comparable average ticket | 0.8 | % | 3.8 | % | 1.4 | % | 3.0 | %",
           "source": "periodic",
           "accession": "0001628280-26-051069",
           "status": "verified"
         },
         "ending_units": {
           "value": 281,
-          "quote": "We opened five new warehouse stores, ending the quarter with 281 warehouse stores and five design studios.",
-          "source": "press_release",
-          "accession": "0001628280-26-051055",
+          "quote": "Number of warehouse-format stores | 281 | 257 | 281 | 257",
+          "source": "periodic",
+          "accession": "0001628280-26-051069",
           "status": "verified"
         },
         "margin_pct": {
@@ -280,7 +280,7 @@
         },
         "margin_pct": {
           "value": 25.4,
-          "quote": "Gross profit rate 24.5% 24.2% 24.0% 24.3% 25.4% Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27",
+          "quote": "Gross profit rate +96 bps to 25.4% 4",
           "source": "press_release",
           "accession": "0000104169-26-000145",
           "status": "verified"

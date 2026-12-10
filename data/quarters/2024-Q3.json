@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2024-Q3",
-  "generated_at": "2026-12-07T00:21:35Z",
+  "generated_at": "2026-12-10T02:13:31Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -75,7 +75,7 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 5.3,
-          "quote": "Walmart U.S. comp sales up 5.3% 2 with positive growth in general merchandise.",
+          "quote": "Comp sales (ex. fuel) 2 | 5.3% | 4.9% | NP | NP",
           "source": "press_release",
           "accession": "0000104169-24-000170",
           "status": "verified"

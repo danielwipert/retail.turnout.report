@@ -61,7 +61,7 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 5.3,
-          "quote": "Walmart U.S. comp sales up 5.3% 2 with positive growth in general merchandise.",
+          "quote": "Comp sales (ex. fuel) 2 | 5.3% | 4.9% | NP | NP",
           "source": "press_release",
           "accession": "0000104169-24-000170",
           "status": "verified"
@@ -258,7 +258,7 @@
         },
         "margin_pct": {
           "value": 24.2,
-          "quote": "Gross profit rate 24.1% 24.4% 24.2% 23.9% 24.2% Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Gross profit rate +12 bps to 24.2% 4",
+          "quote": "Gross profit rate +12 bps to 24.2%",
           "source": "press_release",
           "accession": "0000104169-25-000069",
           "status": "verified"
@@ -339,7 +339,7 @@
         },
         "margin_pct": {
           "value": 24.5,
-          "quote": "Gross profit rate 24.4% 24.2% 23.9% 24.2% 24.5% Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Gross profit rate +4 bps1 to 24.5% 4",
+          "quote": "Gross profit rate +4 bps1 to 24.5%",
           "source": "press_release",
           "accession": "0000104169-25-000120",
           "status": "verified"
@@ -354,7 +354,7 @@
       "days": 92,
       "year_ago_period_end": "2024-10-31",
       "metrics": {
-        "comp_sales_pct": 4.8,
+        "comp_sales_pct": 4.5,
         "comp_traffic_pct": 1.8,
         "comp_ticket_pct": 2.7,
         "ending_units": null,
@@ -397,10 +397,10 @@
       "excluded_inputs": {},
       "provenance": {
         "comp_sales_pct": {
-          "value": 4.8,
-          "quote": "The Walmart U.S. segment had comparable sales growth of 4.8% and 4.2% for the three and nine months ended October 31, 2025, respectively, driven by growth in average ticket and transactions, reflecting strength in all merchandise categories.",
-          "source": "periodic",
-          "accession": "0000104169-25-000191",
+          "value": 4.5,
+          "quote": "Comp sales (ex. fuel) 2 | 4.5% | 5.3% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-25-000177",
           "status": "verified"
         },
         "comp_traffic_pct": {
@@ -419,7 +419,7 @@
         },
         "margin_pct": {
           "value": 24.2,
-          "quote": "Gross profit rate 24.2% 23.9% 24.2% 24.5% 24.2% Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Gross profit rate +2 bps to 24.2% 4",
+          "quote": "Gross profit rate +2 bps to 24.2%",
           "source": "press_release",
           "accession": "0000104169-25-000177",
           "status": "verified"
@@ -491,7 +491,7 @@
         },
         "margin_pct": {
           "value": 24.0,
-          "quote": "Gross profit rate 23.9% 24.2% 24.5% 24.2% 24.0% Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Gross profit rate +13 bps to 24.0% 4",
+          "quote": "Gross profit rate +13 bps to 24.0%",
           "source": "press_release",
           "accession": "0000104169-26-000032",
           "status": "verified"
@@ -577,7 +577,7 @@
         },
         "margin_pct": {
           "value": 24.3,
-          "quote": "Gross profit rate 24.2% 24.5% 24.2% 24.0% 24.3% Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Gross profit rate +6 bps to 24.3% 4",
+          "quote": "Gross profit rate +6 bps to 24.3%",
           "source": "press_release",
           "accession": "0000104169-26-000095",
           "status": "verified"
@@ -664,9 +664,89 @@
         },
         "margin_pct": {
           "value": 25.4,
-          "quote": "Gross profit rate 24.5% 24.2% 24.0% 24.3% 25.4% Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27",
+          "quote": "Gross profit rate +96 bps to 25.4% 4",
           "source": "press_release",
           "accession": "0000104169-26-000145",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q3",
+      "period_end_date": "2026-10-31",
+      "period_start_date": "2026-08-01",
+      "start_basis": "previous_period_end",
+      "days": 92,
+      "year_ago_period_end": "2025-10-31",
+      "metrics": {
+        "comp_sales_pct": 2.9,
+        "comp_traffic_pct": 1.5,
+        "comp_ticket_pct": 1.4,
+        "ending_units": null,
+        "margin_pct": 24.5,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "gross"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": 30,
+        "price_masking_spread": -0.1,
+        "real_ticket_growth_pct": -0.1,
+        "peer_share_delta_pct": null,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 1.48,
+        "calendar_quarter": "2026-Q3",
+        "parts": [
+          {
+            "series": "CUUR0000SAF11",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 2.22
+          },
+          {
+            "series": "CUUR0000SACL1E",
+            "weight": 0.5,
+            "quarterly_yoy_pct": 0.74
+          }
+        ]
+      },
+      "not_computed": {
+        "net_unit_growth_pct": "store count missing this quarter",
+        "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 2.9,
+          "quote": "Comp sales (ex. fuel) 2 | 2.9% | 4.5% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000168",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 1.5,
+          "quote": "Transactions | 1.5% | 1.8% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000168",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.4,
+          "quote": "Average ticket | 1.4% | 2.7% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-26-000168",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 24.5,
+          "quote": "Gross profit rate +28 bps to 24.5%",
+          "source": "press_release",
+          "accession": "0000104169-26-000168",
           "status": "verified"
         }
       }

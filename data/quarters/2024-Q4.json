@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2024-Q4",
-  "generated_at": "2026-12-07T00:21:35Z",
+  "generated_at": "2026-12-10T02:13:31Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -174,7 +174,7 @@
         },
         "margin_pct": {
           "value": 43.5,
-          "quote": "Gross profit | 481,321 | 43.5 | % | 442,142 | 42.2 | % | 8.9 | %",
+          "quote": "Gross profit | 481,321 | 43.5 | 442,142 | 42.2 | 8.9 | %",
           "source": "press_release",
           "accession": "0001507079-25-000012",
           "status": "verified"

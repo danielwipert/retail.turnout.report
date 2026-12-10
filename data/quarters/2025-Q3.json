@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2025-Q3",
-  "generated_at": "2026-12-07T00:21:35Z",
+  "generated_at": "2026-12-10T02:13:31Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -20,7 +20,7 @@
       "n": 1
     },
     "mass_club_value": {
-      "comp_sales_pct": 4.8,
+      "comp_sales_pct": 4.5,
       "n": 1
     }
   },
@@ -76,37 +76,37 @@
       "provenance": {
         "comp_sales_pct": {
           "value": 6.1,
-          "quote": "Comparable restaurant sales growth | 6.1 | % | \n",
-          "source": "periodic",
-          "accession": "0001104659-25-108178",
+          "quote": "Comparable restaurant sales increased 6.1% at company restaurants;",
+          "source": "press_release",
+          "accession": "0001104659-25-107724",
           "status": "verified"
         },
         "comp_traffic_pct": {
           "value": 4.3,
-          "quote": "Guest traffic counts | 4.3 | % | \n",
+          "quote": "Guest traffic counts | 4.3 | % | 3.8 | % | 3.1 | % | 4.3 | %",
           "source": "periodic",
           "accession": "0001104659-25-108178",
           "status": "verified"
         },
         "comp_ticket_pct": {
           "value": 1.8,
-          "quote": "Per person average check | 1.8 | % | \n",
+          "quote": "Per person average check | 1.8 | % | 4.7 | % | 2.0 | % | 4.5 | %",
           "source": "periodic",
           "accession": "0001104659-25-108178",
           "status": "verified"
         },
         "ending_units": {
           "value": 702,
-          "quote": "Total company restaurants | \n | 702 | \n | 657 | \n | 45 | \n | \n | \n | \n | \n | \n | \n",
+          "quote": "Total company restaurants | \u200b | 702 | \u200b | 657 | \u200b | 45",
           "source": "press_release",
           "accession": "0001104659-25-107724",
           "status": "verified"
         },
         "margin_pct": {
           "value": 14.3,
-          "quote": "Restaurant margin (as a percentage of restaurant and other sales) | \n | 14.3% | \n",
-          "source": "periodic",
-          "accession": "0001104659-25-108178",
+          "quote": "Restaurant margin, as a percentage of restaurant and other sales, decreased 168 basis points to 14.3% as commodity inflation of 7.9% and wage and other labor inflation of 3.9% were partially offset by higher sales;",
+          "source": "press_release",
+          "accession": "0001104659-25-107724",
           "status": "verified"
         }
       }
@@ -162,9 +162,9 @@
       "provenance": {
         "comp_sales_pct": {
           "value": -1.2,
-          "quote": "Comparable store sales decreased 1.2%.",
-          "source": "press_release",
-          "accession": "0001628280-25-047536",
+          "quote": "Comparable store sales | (1.2) | % | (6.4) | % | (0.8) | % | (9.0) | %",
+          "source": "periodic",
+          "accession": "0001628280-25-047547",
           "status": "verified"
         },
         "comp_traffic_pct": {
@@ -183,9 +183,9 @@
         },
         "ending_units": {
           "value": 262,
-          "quote": "We opened five new warehouse stores and a new distribution center, ending the quarter with 262 warehouse stores, five design studios, and five distribution centers.",
-          "source": "press_release",
-          "accession": "0001628280-25-047536",
+          "quote": "Number of warehouse-format stores | 262 | 241 | 262 | 241",
+          "source": "periodic",
+          "accession": "0001628280-25-047547",
           "status": "verified"
         },
         "margin_pct": {
@@ -206,7 +206,7 @@
       "fiscal_period": null,
       "period_end_date": "2025-10-31",
       "metrics": {
-        "comp_sales_pct": 4.8,
+        "comp_sales_pct": 4.5,
         "comp_traffic_pct": 1.8,
         "comp_ticket_pct": 2.7,
         "ending_units": null,
@@ -251,10 +251,10 @@
       "health": null,
       "provenance": {
         "comp_sales_pct": {
-          "value": 4.8,
-          "quote": "The Walmart U.S. segment had comparable sales growth of 4.8% and 4.2% for the three and nine months ended October 31, 2025, respectively, driven by growth in average ticket and transactions, reflecting strength in all merchandise categories.",
-          "source": "periodic",
-          "accession": "0000104169-25-000191",
+          "value": 4.5,
+          "quote": "Comp sales (ex. fuel) 2 | 4.5% | 5.3% | NP | NP",
+          "source": "press_release",
+          "accession": "0000104169-25-000177",
           "status": "verified"
         },
         "comp_traffic_pct": {
@@ -273,7 +273,7 @@
         },
         "margin_pct": {
           "value": 24.2,
-          "quote": "Gross profit rate 24.2% 23.9% 24.2% 24.5% 24.2% Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Gross profit rate +2 bps to 24.2% 4",
+          "quote": "Gross profit rate +2 bps to 24.2%",
           "source": "press_release",
           "accession": "0000104169-25-000177",
           "status": "verified"
