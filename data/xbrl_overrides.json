@@ -1,0 +1,3 @@
+{
+  "_about": "Per-ticker XBRL tag overrides (spec 7A.1). Format: {\"TICKER\": {\"concept\": [\"Tag\", ...]}}. Override tags are tried before the spec's list. Concepts: revenue, operating_income, operating_cash_flow, capex, inventory, interest_expense, debt."
+}

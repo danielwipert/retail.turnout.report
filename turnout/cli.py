@@ -5,6 +5,7 @@ Commands
   fetch          Download and cache filings (default: the 3 Phase 1 test chains)
   status         Show what's cached and any quarters that need a human look
   fetch-cpi      Download CPI series from FRED -> data/macro/cpi.json
+  fetch-xbrl     Download SEC XBRL company facts (trimmed) -> data/xbrl/{TICKER}.json
   compute        Signals, peers, badges -> data/history/{TICKER}.json, data/quarters/{YYYY-Qn}.json
 """
 
@@ -318,6 +319,46 @@ def cmd_fetch_cpi(args: argparse.Namespace) -> int:
     return 0
 
 
+XBRL_DIR = DATA_DIR / "xbrl"
+XBRL_OVERRIDES = DATA_DIR / "xbrl_overrides.json"
+
+
+def _xbrl_overrides() -> dict:
+    if not XBRL_OVERRIDES.exists():
+        return {}
+    return {k: v for k, v in json.loads(XBRL_OVERRIDES.read_text()).items() if not k.startswith("_")}
+
+
+def cmd_fetch_xbrl(args: argparse.Namespace) -> int:
+    """Phase 4: SEC company facts for every chain we have extracted data for (or --tickers)."""
+    from turnout.sources.xbrl import fetch_companyfacts, trim
+
+    chains = {c.ticker: c for c in load_universe()}
+    extracted = DATA_DIR / "extracted"
+    have = sorted(p.name for p in extracted.iterdir() if p.is_dir()) if extracted.exists() else []
+    tickers = [t.upper() for t in args.tickers] if args.tickers else have
+    fetcher = SecHttpFetcher(sec_user_agent())
+    overrides = _xbrl_overrides()
+    XBRL_DIR.mkdir(parents=True, exist_ok=True)
+    failed = 0
+    for ticker in tickers:
+        chain = chains.get(ticker)
+        if not chain or not chain.cik:
+            print(f"{ticker}: no CIK in data/universe.json, skipping")
+            failed += 1
+            continue
+        try:
+            trimmed = trim(fetch_companyfacts(fetcher, chain.cik), overrides.get(ticker))
+        except Exception as exc:
+            print(f"{ticker}: couldn't fetch company facts ({exc})")
+            failed += 1
+            continue
+        (XBRL_DIR / f"{ticker}.json").write_text(json.dumps(trimmed, indent=1) + "\n")
+        counts = ", ".join(f"{t} {len(r)}" for t, r in trimmed["facts"].items())
+        print(f"{ticker}: {counts}")
+    return 1 if failed else 0
+
+
 def _load_cpi() -> dict | None:
     if not CPI_PATH.exists():
         return None
@@ -367,6 +408,25 @@ def cmd_compute(args: argparse.Namespace) -> int:
         if results:
             histories.append(build_history(chains[ticker], results, cpi))
 
+    # 1b. Company Health from XBRL (spec 7A), matched to each quarter by period end
+    from turnout.compute.health import build_health, match_period
+
+    overrides = _xbrl_overrides()
+    for h in histories:
+        path = XBRL_DIR / f"{h['ticker']}.json"
+        health = build_health(h["group"], json.loads(path.read_text()), overrides.get(h["ticker"])) \
+            if path.exists() else {}
+        for q in h["quarters"]:
+            block = match_period(health, q["period_end_date"]) if health else None
+            q["fiscal_period"] = block["fiscal_period"] if block else None
+            q["health"] = block
+            if block is None:
+                q["not_computed"]["health"] = ("no XBRL facts saved yet (run fetch-xbrl)" if not health
+                                               else "no 10-Q/10-K in XBRL with this period end")
+            else:
+                q["not_computed"].pop("health", None)
+            q["not_computed"] = dict(sorted(q["not_computed"].items()))
+
     # 2. Signals that need every chain at once, then badges
     apply_peer_deltas(histories)
     apply_badges(histories)
@@ -391,13 +451,25 @@ def cmd_compute(args: argparse.Namespace) -> int:
         lines += [f"### {history['ticker']} ({history['company_name']})", "",
                   "| Calendar qtr | Period end | Comp | Traffic | Ticket | Stores | Store growth "
                   "| Margin | Margin YoY | Price-masking spread | CPI | Real ticket | Vs peers "
-                  "| Badge | Tags | Notes |",
-                  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Badge | Tags | Fiscal | Rev growth | Op margin YoY | FCF margin TTM | Inv vs sales "
+                  "| Interest cover | Health | Notes |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
         for q in reversed(history["quarters"]):
             m, d = q["metrics"], q["derived"]
             notes = q["flags"] + q["notes"] + [
                 f"{k} not used ({v['status']})" for k, v in q["excluded_inputs"].items()]
             margin_yoy = "–" if d["margin_yoy_bps"] is None else f"{d['margin_yoy_bps']:+d} bps"
+            hb = q.get("health") or {}
+            if hb:
+                notes += hb["flags"]
+            cover = hb.get("interest_coverage_ttm")
+            cover = "–" if cover is None else cover if isinstance(cover, str) else f"{cover:g}x"
+            opm = hb.get("op_margin_yoy_bps")
+            health_cells = (
+                f"| {q.get('fiscal_period') or '–'} | {_fmt(hb.get('revenue_growth_pct'), '%')} "
+                f"| {'–' if opm is None else f'{opm:+d} bps'} | {_fmt(hb.get('fcf_margin_ttm_pct'), '%')} "
+                f"| {_fmt(hb.get('inventory_sales_spread_pct'))} | {cover} "
+                f"| {hb.get('grade', '–')}{(': ' + '; '.join(hb['triggers'])) if hb.get('triggers') else ''} ")
             lines.append(
                 f"| {q['calendar_quarter']} | {q['period_end_date']} | {_fmt(m['comp_sales_pct'], '%')} "
                 f"| {_fmt(m['comp_traffic_pct'], '%')} | {_fmt(m['comp_ticket_pct'], '%')} "
@@ -406,6 +478,7 @@ def cmd_compute(args: argparse.Namespace) -> int:
                 f"| {_fmt(q['cpi']['cpi_yoy_pct'] if q['cpi'] else None, '%')} "
                 f"| {_fmt(d['real_ticket_growth_pct'], '%')} | {_fmt(d['peer_share_delta_pct'], '%')} "
                 f"| {d['badge'] or '–'} | {', '.join(d['tags'])} "
+                + health_cells +
                 f"| {'; '.join(notes)} |".replace("| –% |", "| – |"))
         lines.append("")
     lines.append("`–` = not computed (an input is missing, flagged, or there's no year-ago quarter yet).")
@@ -429,6 +502,10 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("status", help="Show cached filings").set_defaults(func=cmd_status)
 
     sub.add_parser("fetch-cpi", help="Download CPI series from FRED").set_defaults(func=cmd_fetch_cpi)
+
+    fx = sub.add_parser("fetch-xbrl", help="Download SEC XBRL company facts (trimmed)")
+    fx.add_argument("--tickers", nargs="+", help="Tickers (default: every chain with extracted data)")
+    fx.set_defaults(func=cmd_fetch_xbrl)
 
     comp = sub.add_parser("compute", help="Signals, peers, badges and quarter files (no network)")
     comp.set_defaults(func=cmd_compute)

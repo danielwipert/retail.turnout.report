@@ -1,8 +1,8 @@
 """Build data/quarters/{YYYY-Qn}.json (spec 8.1) from the per-chain history files.
 
-Fields that later phases fill are present but null:
-  fiscal_period  (Phase 4, from XBRL fy/fp), health (Phase 4),
+Fields that later phases fill are present but empty:
   watch_list (Phase 5), sector_context_yoy (open item O-3).
+fiscal_period and health come from SEC XBRL (Phase 4); null until data/xbrl/ has the chain.
 """
 
 from __future__ import annotations
@@ -20,6 +20,16 @@ CPI_NAMES = {
 }
 
 
+HEALTH_FIELDS = ["revenue_growth_pct", "op_margin_yoy_bps", "fcf_margin_ttm_pct",
+                 "inventory_sales_spread_pct", "interest_coverage_ttm", "grade", "triggers",
+                 "xbrl_tags_used", "accession", "flags", "not_computed"]
+
+
+def _health(block: dict | None) -> dict | None:
+    """Spec 8.1 health block. Full inputs (values, tags, accessions) stay in data/history."""
+    return {k: block.get(k) for k in HEALTH_FIELDS} if block else None
+
+
 def _core_entry(h: dict, q: dict) -> dict:
     derived = dict(q["derived"])
     return {
@@ -28,7 +38,7 @@ def _core_entry(h: dict, q: dict) -> dict:
         "cik": h["cik"],
         "group": h["group"],
         "segment": h["segment"],
-        "fiscal_period": None,
+        "fiscal_period": q.get("fiscal_period"),
         "period_end_date": q["period_end_date"],
         "metrics": q["metrics"],
         "derived": {
@@ -46,7 +56,7 @@ def _core_entry(h: dict, q: dict) -> dict:
         "excluded_inputs": q["excluded_inputs"],
         "cpi": q.get("cpi"),
         "peers": q.get("peers"),
-        "health": None,
+        "health": _health(q.get("health")),
         "provenance": q["provenance"],
     }
 

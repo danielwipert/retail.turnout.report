@@ -49,6 +49,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -87,7 +88,9 @@
           "accession": "0000104169-24-000178",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2024-Q4",
@@ -132,6 +135,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -175,7 +179,9 @@
           "accession": "0000104169-25-000010",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q1",
@@ -220,6 +226,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -263,7 +270,9 @@
           "accession": "0000104169-25-000069",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q2",
@@ -308,6 +317,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -344,7 +354,9 @@
           "accession": "0000104169-25-000120",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q3",
@@ -389,6 +401,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing this quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -424,7 +437,9 @@
           "accession": "0000104169-25-000177",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2025-Q4",
@@ -454,6 +469,7 @@
       },
       "cpi": null,
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)",
         "real_ticket_growth_pct": "CPI not available for 2025-Q4"
       },
@@ -496,7 +512,9 @@
           "accession": "0000104169-26-000032",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q1",
@@ -541,6 +559,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
       "notes": [],
@@ -582,7 +601,9 @@
           "accession": "0000104169-26-000095",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q2",
@@ -627,6 +648,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing a year ago",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -669,7 +691,9 @@
           "accession": "0000104169-26-000145",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     },
     {
       "calendar_quarter": "2026-Q3",
@@ -714,6 +738,7 @@
         ]
       },
       "not_computed": {
+        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing this quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -749,7 +774,9 @@
           "accession": "0000104169-26-000168",
           "status": "verified"
         }
-      }
+      },
+      "fiscal_period": null,
+      "health": null
     }
   ]
 }
