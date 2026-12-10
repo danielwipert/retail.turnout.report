@@ -49,7 +49,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -89,8 +88,153 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2025-Q3",
+      "health": {
+        "fiscal_period": "FY2025-Q3",
+        "accession": "0000104169-24-000178",
+        "form": "10-Q",
+        "revenue_growth_pct": 5.5,
+        "op_margin_yoy_bps": 10,
+        "fcf_margin_ttm_pct": 2.5,
+        "inventory_sales_spread_pct": -6.5,
+        "interest_coverage_ttm": 12.9,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 169588000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-25-000191",
+                "start": "2024-08-01",
+                "end": "2024-10-31",
+                "val": 169588000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 6708000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-25-000191",
+                "start": "2024-08-01",
+                "end": "2024-10-31",
+                "val": 6708000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 6561000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 22918000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-25-000137",
+                "start": "2024-02-01",
+                "end": "2024-07-31",
+                "val": 16357000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 6189000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 16696000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-25-000137",
+                "start": "2024-02-01",
+                "end": "2024-07-31",
+                "val": 10507000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 496000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-25-000191",
+                "start": "2024-08-01",
+                "end": "2024-10-31",
+                "val": 496000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 63302000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-25-000191",
+                "start": null,
+                "end": "2024-10-31",
+                "val": 63302000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 33645000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-25-000191",
+                "start": null,
+                "end": "2024-10-31",
+                "val": 33645000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 673819000000,
+          "operating_income": 28743000000,
+          "operating_cash_flow": 39630000000,
+          "capex": 22628000000,
+          "interest_expense": 2226000000
+        },
+        "year_ago_period_end": "2023-10-31",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": []
+      }
     },
     {
       "calendar_quarter": "2024-Q4",
@@ -135,7 +279,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -180,8 +323,182 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2025-Q4",
+      "health": {
+        "fiscal_period": "FY2025-Q4",
+        "accession": "0000104169-25-000021",
+        "form": "10-K",
+        "revenue_growth_pct": 4.1,
+        "op_margin_yoy_bps": 17,
+        "fcf_margin_ttm_pct": 1.9,
+        "inventory_sales_spread_pct": -1.3,
+        "interest_coverage_ttm": 13.0,
+        "grade": "Watch",
+        "triggers": [
+          "fcf_margin_ttm_pct 1.9"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 180554000000,
+            "tag": "Revenues",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000055",
+                "start": "2024-02-01",
+                "end": "2025-01-31",
+                "val": 680985000000
+              },
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 500431000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 7859000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000055",
+                "start": "2024-02-01",
+                "end": "2025-01-31",
+                "val": 29348000000
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 21489000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 13525000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000055",
+                "start": "2024-02-01",
+                "end": "2025-01-31",
+                "val": 36443000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 22918000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 7087000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000055",
+                "start": "2024-02-01",
+                "end": "2025-01-31",
+                "val": 23783000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 16696000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 599000000,
+            "tag": "InterestExpenseDebt",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000055",
+                "start": "2024-02-01",
+                "end": "2025-01-31",
+                "val": 2249000000
+              },
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-25-000191",
+                "start": "2024-02-01",
+                "end": "2024-10-31",
+                "val": 1650000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 56435000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000055",
+                "start": null,
+                "end": "2025-01-31",
+                "val": 56435000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 35999000000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000104169-26-000055",
+                "start": null,
+                "end": "2025-01-31",
+                "val": 35999000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 680985000000,
+          "operating_income": 29348000000,
+          "operating_cash_flow": 36443000000,
+          "capex": 23783000000,
+          "interest_expense": 2249000000
+        },
+        "year_ago_period_end": "2024-01-31",
+        "add_up_check": {
+          "quarters_sum": 680985000000,
+          "annual": 680985000000,
+          "ok": true
+        },
+        "not_computed": {},
+        "flags": [
+          "tag changed for debt: LongTermDebtNoncurrent -> LongTermDebt"
+        ]
+      }
     },
     {
       "calendar_quarter": "2025-Q1",
@@ -226,7 +543,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -271,8 +587,141 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2026-Q1",
+      "health": {
+        "fiscal_period": "FY2026-Q1",
+        "accession": "0000104169-25-000090",
+        "form": "10-Q",
+        "revenue_growth_pct": 2.5,
+        "op_margin_yoy_bps": 7,
+        "fcf_margin_ttm_pct": 2.0,
+        "inventory_sales_spread_pct": 1.2,
+        "interest_coverage_ttm": 13.7,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 165609000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 165609000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 7135000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 7135000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 5411000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 5411000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 4986000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 4986000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 519000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 519000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 57467000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000102",
+                "start": null,
+                "end": "2025-04-30",
+                "val": 57467000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 36520000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000102",
+                "start": null,
+                "end": "2025-04-30",
+                "val": 36520000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 685086000000,
+          "operating_income": 29642000000,
+          "operating_cash_flow": 37605000000,
+          "capex": 24093000000,
+          "interest_expense": 2171000000
+        },
+        "year_ago_period_end": "2024-04-30",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": [
+          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
+        ]
+      }
     },
     {
       "calendar_quarter": "2025-Q2",
@@ -317,7 +766,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -355,8 +803,153 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2026-Q2",
+      "health": {
+        "fiscal_period": "FY2026-Q2",
+        "accession": "0000104169-25-000137",
+        "form": "10-Q",
+        "revenue_growth_pct": 4.8,
+        "op_margin_yoy_bps": -58,
+        "fcf_margin_ttm_pct": 2.0,
+        "inventory_sales_spread_pct": -1.0,
+        "interest_coverage_ttm": 12.8,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 177402000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000154",
+                "start": "2025-05-01",
+                "end": "2025-07-31",
+                "val": 177402000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 7286000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000154",
+                "start": "2025-05-01",
+                "end": "2025-07-31",
+                "val": 7286000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 12941000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000154",
+                "start": "2025-02-01",
+                "end": "2025-07-31",
+                "val": 18352000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 5411000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 6423000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000154",
+                "start": "2025-02-01",
+                "end": "2025-07-31",
+                "val": 11409000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000102",
+                "start": "2025-02-01",
+                "end": "2025-04-30",
+                "val": 4986000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 651000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000154",
+                "start": "2025-05-01",
+                "end": "2025-07-31",
+                "val": 651000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 57729000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000154",
+                "start": null,
+                "end": "2025-07-31",
+                "val": 57729000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 35640000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000154",
+                "start": null,
+                "end": "2025-07-31",
+                "val": 35640000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 693153000000,
+          "operating_income": 28988000000,
+          "operating_cash_flow": 38438000000,
+          "capex": 24685000000,
+          "interest_expense": 2265000000
+        },
+        "year_ago_period_end": "2024-07-31",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": []
+      }
     },
     {
       "calendar_quarter": "2025-Q3",
@@ -401,7 +994,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing this quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -438,8 +1030,153 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2026-Q3",
+      "health": {
+        "fiscal_period": "FY2026-Q3",
+        "accession": "0000104169-25-000191",
+        "form": "10-Q",
+        "revenue_growth_pct": 5.8,
+        "op_margin_yoy_bps": -23,
+        "fcf_margin_ttm_pct": 2.2,
+        "inventory_sales_spread_pct": -2.6,
+        "interest_coverage_ttm": 12.4,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 179496000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000174",
+                "start": "2025-08-01",
+                "end": "2025-10-31",
+                "val": 179496000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 6696000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000174",
+                "start": "2025-08-01",
+                "end": "2025-10-31",
+                "val": 6696000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 9100000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 27452000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000154",
+                "start": "2025-02-01",
+                "end": "2025-07-31",
+                "val": 18352000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 7218000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 18627000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000154",
+                "start": "2025-02-01",
+                "end": "2025-07-31",
+                "val": 11409000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 563000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000174",
+                "start": "2025-08-01",
+                "end": "2025-10-31",
+                "val": 563000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 65354000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000174",
+                "start": null,
+                "end": "2025-10-31",
+                "val": 65354000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 34445000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000174",
+                "start": null,
+                "end": "2025-10-31",
+                "val": 34445000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 703061000000,
+          "operating_income": 28976000000,
+          "operating_cash_flow": 40977000000,
+          "capex": 25714000000,
+          "interest_expense": 2332000000
+        },
+        "year_ago_period_end": "2024-10-31",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": []
+      }
     },
     {
       "calendar_quarter": "2025-Q4",
@@ -469,7 +1206,6 @@
       },
       "cpi": null,
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)",
         "real_ticket_growth_pct": "CPI not available for 2025-Q4"
       },
@@ -513,8 +1249,180 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2026-Q4",
+      "health": {
+        "fiscal_period": "FY2026-Q4",
+        "accession": "0000104169-26-000055",
+        "form": "10-K",
+        "revenue_growth_pct": 5.6,
+        "op_margin_yoy_bps": 21,
+        "fcf_margin_ttm_pct": 2.1,
+        "inventory_sales_spread_pct": -1.3,
+        "interest_coverage_ttm": 12.9,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 190656000000,
+            "tag": "Revenues",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000055",
+                "start": "2025-02-01",
+                "end": "2026-01-31",
+                "val": 713163000000
+              },
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 522507000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 8708000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000055",
+                "start": "2025-02-01",
+                "end": "2026-01-31",
+                "val": 29825000000
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 21117000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 14113000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000055",
+                "start": "2025-02-01",
+                "end": "2026-01-31",
+                "val": 41565000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 27452000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 8015000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000055",
+                "start": "2025-02-01",
+                "end": "2026-01-31",
+                "val": 26642000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 18627000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 585000000,
+            "tag": "InterestExpenseDebt",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000055",
+                "start": "2025-02-01",
+                "end": "2026-01-31",
+                "val": 2318000000
+              },
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000174",
+                "start": "2025-02-01",
+                "end": "2025-10-31",
+                "val": 1733000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 58851000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000174",
+                "start": null,
+                "end": "2026-01-31",
+                "val": 58851000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 38166000000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000104169-26-000055",
+                "start": null,
+                "end": "2026-01-31",
+                "val": 38166000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 713163000000,
+          "operating_income": 29825000000,
+          "operating_cash_flow": 41565000000,
+          "capex": 26642000000,
+          "interest_expense": 2318000000
+        },
+        "year_ago_period_end": "2025-01-31",
+        "add_up_check": {
+          "quarters_sum": 713163000000,
+          "annual": 713163000000,
+          "ok": true
+        },
+        "not_computed": {},
+        "flags": [
+          "tag changed for debt: LongTermDebtNoncurrent -> LongTermDebt"
+        ]
+      }
     },
     {
       "calendar_quarter": "2026-Q1",
@@ -559,7 +1467,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
       "notes": [],
@@ -602,8 +1509,143 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2027-Q1",
+      "health": {
+        "fiscal_period": "FY2027-Q1",
+        "accession": "0000104169-26-000102",
+        "form": "10-Q",
+        "revenue_growth_pct": 7.3,
+        "op_margin_yoy_bps": -9,
+        "fcf_margin_ttm_pct": 1.7,
+        "inventory_sales_spread_pct": 1.5,
+        "interest_coverage_ttm": 12.7,
+        "grade": "Watch",
+        "triggers": [
+          "fcf_margin_ttm_pct 1.7"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 177751000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 177751000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 7493000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 7493000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 4738000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 4738000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 6684000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 6684000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 574000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 574000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 62570000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000102",
+                "start": null,
+                "end": "2026-04-30",
+                "val": 62570000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 36887000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000102",
+                "start": null,
+                "end": "2026-04-30",
+                "val": 36887000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 725305000000,
+          "operating_income": 30183000000,
+          "operating_cash_flow": 40892000000,
+          "capex": 28340000000,
+          "interest_expense": 2373000000
+        },
+        "year_ago_period_end": "2025-04-30",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": [
+          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
+        ]
+      }
     },
     {
       "calendar_quarter": "2026-Q2",
@@ -648,7 +1690,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing a year ago",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -692,8 +1733,155 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2027-Q2",
+      "health": {
+        "fiscal_period": "FY2027-Q2",
+        "accession": "0000104169-26-000154",
+        "form": "10-Q",
+        "revenue_growth_pct": 5.9,
+        "op_margin_yoy_bps": 89,
+        "fcf_margin_ttm_pct": 1.8,
+        "inventory_sales_spread_pct": 0.8,
+        "interest_coverage_ttm": 17.4,
+        "grade": "Watch",
+        "triggers": [
+          "fcf_margin_ttm_pct 1.8"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 187937000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000154",
+                "start": "2026-05-01",
+                "end": "2026-07-31",
+                "val": 187937000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 9383000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000154",
+                "start": "2026-05-01",
+                "end": "2026-07-31",
+                "val": 9383000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 14972000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000154",
+                "start": "2026-02-01",
+                "end": "2026-07-31",
+                "val": 19710000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 4738000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 7497000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000154",
+                "start": "2026-02-01",
+                "end": "2026-07-31",
+                "val": 14181000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000102",
+                "start": "2026-02-01",
+                "end": "2026-04-30",
+                "val": 6684000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 137000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000154",
+                "start": "2026-05-01",
+                "end": "2026-07-31",
+                "val": 137000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 61600000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000154",
+                "start": null,
+                "end": "2026-07-31",
+                "val": 61600000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 36462000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000154",
+                "start": null,
+                "end": "2026-07-31",
+                "val": 36462000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 735840000000,
+          "operating_income": 32280000000,
+          "operating_cash_flow": 42923000000,
+          "capex": 29414000000,
+          "interest_expense": 1859000000
+        },
+        "year_ago_period_end": "2025-07-31",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": []
+      }
     },
     {
       "calendar_quarter": "2026-Q3",
@@ -738,7 +1926,6 @@
         ]
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "net_unit_growth_pct": "store count missing this quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
       },
@@ -775,8 +1962,155 @@
           "status": "verified"
         }
       },
-      "fiscal_period": null,
-      "health": null
+      "fiscal_period": "FY2027-Q3",
+      "health": {
+        "fiscal_period": "FY2027-Q3",
+        "accession": "0000104169-26-000174",
+        "form": "10-Q",
+        "revenue_growth_pct": 5.2,
+        "op_margin_yoy_bps": 38,
+        "fcf_margin_ttm_pct": 1.7,
+        "inventory_sales_spread_pct": 2.9,
+        "interest_coverage_ttm": 17.2,
+        "grade": "Watch",
+        "triggers": [
+          "fcf_margin_ttm_pct 1.7"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 188835000000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000104169-26-000174",
+                "start": "2026-08-01",
+                "end": "2026-10-31",
+                "val": 188835000000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 7770000000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000104169-26-000174",
+                "start": "2026-08-01",
+                "end": "2026-10-31",
+                "val": 7770000000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 9726000000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000174",
+                "start": "2026-02-01",
+                "end": "2026-10-31",
+                "val": 29436000000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000104169-26-000154",
+                "start": "2026-02-01",
+                "end": "2026-07-31",
+                "val": 19710000000
+              }
+            ]
+          },
+          "capex": {
+            "value": 8440000000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000174",
+                "start": "2026-02-01",
+                "end": "2026-10-31",
+                "val": 22621000000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0000104169-26-000154",
+                "start": "2026-02-01",
+                "end": "2026-07-31",
+                "val": 14181000000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 648000000,
+            "tag": "InterestExpenseDebt",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseDebt",
+                "accn": "0000104169-26-000174",
+                "start": "2026-08-01",
+                "end": "2026-10-31",
+                "val": 648000000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 70630000000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000104169-26-000174",
+                "start": null,
+                "end": "2026-10-31",
+                "val": 70630000000
+              }
+            ]
+          },
+          "debt": {
+            "value": 41962000000,
+            "tag": "LongTermDebtNoncurrent",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebtNoncurrent",
+                "accn": "0000104169-26-000174",
+                "start": null,
+                "end": "2026-10-31",
+                "val": 41962000000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 745179000000,
+          "operating_income": 33354000000,
+          "operating_cash_flow": 43549000000,
+          "capex": 30636000000,
+          "interest_expense": 1944000000
+        },
+        "year_ago_period_end": "2025-10-31",
+        "add_up_check": null,
+        "not_computed": {},
+        "flags": []
+      }
     }
   ]
 }

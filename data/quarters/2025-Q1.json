@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2025-Q1",
-  "generated_at": "2026-12-10T02:28:51Z",
+  "generated_at": "2026-12-10T02:44:22Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -31,7 +31,7 @@
       "cik": "0001289460",
       "group": "full_service",
       "segment": "Company restaurant comparable sales",
-      "fiscal_period": null,
+      "fiscal_period": "FY2025-Q1",
       "period_end_date": "2025-04-01",
       "metrics": {
         "comp_sales_pct": 3.5,
@@ -53,7 +53,6 @@
         "tags": []
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in full_service (need 3)"
@@ -73,7 +72,28 @@
         ]
       },
       "peers": null,
-      "health": null,
+      "health": {
+        "revenue_growth_pct": 9.6,
+        "op_margin_yoy_bps": -77,
+        "fcf_margin_ttm_pct": 7.2,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "accession": "0001558370-25-007082",
+        "flags": [],
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
       "provenance": {
         "comp_sales_pct": {
           "value": 3.5,
@@ -118,7 +138,7 @@
       "cik": "0001507079",
       "group": "home_specialty",
       "segment": "Comparable store sales",
-      "fiscal_period": null,
+      "fiscal_period": "FY2025-Q1",
       "period_end_date": "2025-03-27",
       "metrics": {
         "comp_sales_pct": -1.8,
@@ -140,7 +160,6 @@
         "tags": []
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in home_specialty (need 3)"
@@ -160,7 +179,29 @@
         ]
       },
       "peers": null,
-      "health": null,
+      "health": {
+        "revenue_growth_pct": 5.8,
+        "op_margin_yoy_bps": 13,
+        "fcf_margin_ttm_pct": 2.8,
+        "inventory_sales_spread_pct": 9.4,
+        "interest_coverage_ttm": 110.4,
+        "grade": "Watch",
+        "triggers": [
+          "inventory_sales_spread_pct 9.4"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0001507079-25-000095",
+        "flags": [],
+        "not_computed": {}
+      },
       "provenance": {
         "comp_sales_pct": {
           "value": -1.8,
@@ -205,7 +246,7 @@
       "cik": "0000104169",
       "group": "mass_club_value",
       "segment": "Walmart U.S. comparable sales, ex-fuel",
-      "fiscal_period": null,
+      "fiscal_period": "FY2026-Q1",
       "period_end_date": "2025-04-30",
       "metrics": {
         "comp_sales_pct": 4.5,
@@ -227,7 +268,6 @@
         "tags": []
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -252,7 +292,29 @@
         ]
       },
       "peers": null,
-      "health": null,
+      "health": {
+        "revenue_growth_pct": 2.5,
+        "op_margin_yoy_bps": 7,
+        "fcf_margin_ttm_pct": 2.0,
+        "inventory_sales_spread_pct": 1.2,
+        "interest_coverage_ttm": 13.7,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0000104169-25-000090",
+        "flags": [
+          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
+        ],
+        "not_computed": {}
+      },
       "provenance": {
         "comp_sales_pct": {
           "value": 4.5,

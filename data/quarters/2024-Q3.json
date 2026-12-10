@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2024-Q3",
-  "generated_at": "2026-12-10T02:28:51Z",
+  "generated_at": "2026-12-10T02:44:22Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -23,7 +23,7 @@
       "cik": "0000104169",
       "group": "mass_club_value",
       "segment": "Walmart U.S. comparable sales, ex-fuel",
-      "fiscal_period": null,
+      "fiscal_period": "FY2025-Q3",
       "period_end_date": "2024-10-31",
       "metrics": {
         "comp_sales_pct": 5.3,
@@ -45,7 +45,6 @@
         "tags": []
       },
       "not_computed": {
-        "health": "no XBRL facts saved yet (run fetch-xbrl)",
         "margin_yoy_bps": "no year-ago quarter",
         "net_unit_growth_pct": "no year-ago quarter",
         "peer_share_delta_pct": "only 0 peer(s) with data in mass_club_value (need 3)"
@@ -72,7 +71,27 @@
         ]
       },
       "peers": null,
-      "health": null,
+      "health": {
+        "revenue_growth_pct": 5.5,
+        "op_margin_yoy_bps": 10,
+        "fcf_margin_ttm_pct": 2.5,
+        "inventory_sales_spread_pct": -6.5,
+        "interest_coverage_ttm": 12.9,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0000104169-24-000178",
+        "flags": [],
+        "not_computed": {}
+      },
       "provenance": {
         "comp_sales_pct": {
           "value": 5.3,
