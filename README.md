@@ -20,7 +20,7 @@ Every number comes from SEC filings and traces back to its source. The full plan
 | 1 | Fetch and cache filings | ✅ Built |
 | 2 | Extract numbers with an LLM, then verify the quotes | ✅ Built (model: Gemini 2.5 Flash) |
 | 3 | Derived signals, peers, badges, quarter files | ✅ Built (badges hand-checked for 3 test chains) |
-| 4 | Company Health from XBRL | 🚧 Built; hand-check against filings next |
+| 4 | Company Health from XBRL | ✅ Built (hand-checked for 3 test chains) |
 | 5 | Full universe and backfill | — |
 | 6 | Website | — |
 | 7 | Weekly automation | — |

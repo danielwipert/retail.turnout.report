@@ -242,3 +242,26 @@ Both models also read TXRH 2026-09-29 store count as **737** (all company restau
 | B-30 | Health matched to quarters | By period end, allowing ±3 days | XBRL and filing dates normally match exactly; this absorbs one-off differences. |
 
 **Done when:** test chains' health numbers match their 10-Q/10-K by hand, and "quarters add up" passes. Pending the first run with real SEC data.
+
+### First run on real data and hand-check (2026-12-09)
+
+**Fix:** debt tags are left out of the tag-continuity check. WMT and FND switch between `LongTermDebt` (10-Q) and `LongTermDebtNoncurrent` (10-K) every few quarters, and debt only feeds the "no_debt" test, so these flags were noise.
+
+**Hand-check** (values compared with the companies' reported quarterly results):
+
+| Chain | Quarter | Our value | Reported | Method |
+|---|---|---|---|---|
+| TXRH | FY2026-Q3 | revenue growth **+9.5%** ($1,573.1M) | +9.5% (spec 8.1) | direct |
+| WMT | FY2025-Q3 | revenue **$169.6B** | $169.6B | direct |
+| WMT | FY2025-Q4 | revenue **$180.6B** | $180.6B | year − 9 months |
+| WMT | FY2026-Q3 | revenue **$179.5B** | $179.5B | direct |
+| FND | FY2025-Q3 | net sales **$1,179.5M** | $1.18B | direct |
+
+**Quarters add up:** passes for every 10-K year we have (TXRH FY2024, FY2025; WMT FY2025, FY2026; FND FY2024, FY2025).
+
+**Latest grades:** TXRH FY2026-Q3 Strong; FND FY2026-Q3 Strong; WMT FY2027-Q3 Watch (`fcf_margin_ttm_pct 1.7`, under the 2.0 line). Plausible: Walmart's capex runs close to its operating cash flow.
+
+**Known gaps (honest nulls, not bugs):**
+- TXRH stopped tagging an interest expense after 2025 (it reports net interest income) and drew $50M of debt in 2026, so `interest_coverage_ttm` is null rather than `"no_debt"`.
+- FND stopped tagging `InterestExpenseNonoperating` after FY2026-Q1, so coverage is null for the last two quarters.
+- Neither changes a grade (Strong needs revenue, operating margin and FCF only). If coverage matters for the site, a per-ticker override in `data/xbrl_overrides.json` can add a net-interest tag; revisit in Phase 5 across all chains.

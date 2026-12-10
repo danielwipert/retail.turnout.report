@@ -273,7 +273,7 @@ def build_health(group: str, xbrl: dict, overrides: dict | None = None) -> dict[
         if rev and opi is not None and not -50 <= opi / rev * 100 <= 60:
             flags.append(f"implausible operating margin {opi / rev * 100:.1f}%")
         if i > 0:
-            for c in FLOW + BALANCE:
+            for c in FLOW + ["inventory"]:  # debt is only a helper for "no_debt"; companies switch its tag often
                 now_v, before_v = row["inputs"].get(c), rows[i - 1]["inputs"].get(c)
                 if now_v and before_v and now_v["tag"] != before_v["tag"]:
                     flags.append(f"tag changed for {c}: {before_v['tag']} -> {now_v['tag']}")
