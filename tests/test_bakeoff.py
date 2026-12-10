@@ -28,3 +28,36 @@ def test_model_with_far_fewer_verified_is_not_recommended():
         "mid/b": [q("TXRH", 4.3), q("WMT", 4.5)],
     }
     assert recommend(compare(results)["stats"]) == "mid/b"
+
+
+def test_retired_model_still_votes_but_is_not_recommended():
+    results = {
+        "retired/cheap": [q("TXRH", 4.3, cost=0.001)],
+        "live/b": [q("TXRH", 4.3, cost=0.01)],
+        "live/c": [q("TXRH", -0.9, cost=0.02)],
+    }
+    comp = compare(results)
+    usable = {"live/b", "live/c"}
+    # the retired model's answer still makes 4.3 the majority, so live/c is caught
+    assert comp["stats"]["live/c"]["suspected_false_pass"] == 1
+    assert recommend(comp["stats"], usable) == "live/b"
+    report = report_markdown(comp, 1, usable)
+    assert "| `retired/cheap` | **no** |" in report
+    assert "can't be recommended" in report
+
+
+def test_openrouter_usable_models_needs_structured_output():
+    import httpx
+
+    from turnout.extract.llm import openrouter_usable_models
+
+    def handler(request):
+        return httpx.Response(200, json={"data": [
+            {"id": "a/json", "supported_parameters": ["temperature", "structured_outputs"]},
+            {"id": "b/format", "supported_parameters": ["response_format"]},
+            {"id": "c/plain", "supported_parameters": ["temperature"]},
+            {"id": "d/none"},
+        ]})
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    assert openrouter_usable_models(client) == {"a/json", "b/format"}

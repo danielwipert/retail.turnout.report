@@ -180,3 +180,17 @@ Other chains get notes as they're onboarded in Phase 5.
 **Known gap:** WMT 2025-Q4 is Stable only because its CPI is null (BLS never published October 2025 CPI after the shutdown). With traffic +2.6, it would otherwise be a Compounder or Stealer. The same gap will hit every chain's 2026-Q4. To be decided before that report (new open item O-8).
 
 **Peers:** every group has only 1 test chain, so `peer_share_delta_pct` is null everywhere. It fills in at Phase 5.
+
+---
+
+## Extraction model retired · 2026-12-09
+
+**What happened:** the 2026-12-09 `extract numbers` run tried WMT's new quarter (period end 2026-10-31) and got `HTTP 404: google/gemini-2.5-flash is no longer available on OpenRouter`. The other 23 quarters reused their saved answers and were re-checked by code, so no data was lost. The run still showed green, because the workflow piped the command through `tee`, which hides its exit code.
+
+**Decision P2-6 (2026-12-09): A.** Run a new bake-off with current cheap models and pick by the P2-2 rule (zero suspected false passes, no errors, ≥ 90% of the best verified count, then cheapest). Candidates: `google/gemini-3.8-flash`, `deepseek/deepseek-v4.1-flash`, `anthropic/claude-haiku-5.5`, `openai/gpt-6-luna`. Why: picks on our own data again, and costs about a dollar.
+
+**Changes**
+- `extraction_model` set to `null` in `data/settings.json` until the bake-off picks a winner (extraction stops with a clear message instead of a 404 per quarter).
+- **Availability check:** `bakeoff` first checks OpenRouter's public model list and stops if a candidate is retired, misspelled, or lacks structured (JSON schema) output, which our extractor requires. The bake-off report adds an "On OpenRouter now" column. Retired models' saved answers still count as votes in the agreement check, but can't be recommended. (Without this, the report would have recommended the retired Gemini 2.5 Flash again, from its saved results.)
+- **`extract numbers` turns red** when any quarter fails. Quarters that worked are still saved and review issues still open.
+- 2 new tests (86 total).

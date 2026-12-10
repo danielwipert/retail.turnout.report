@@ -49,35 +49,50 @@ def compare(results: dict[str, list[dict]]) -> dict:
     return {"stats": stats, "disagreements": disagreements}
 
 
-def recommend(stats: dict) -> str | None:
-    """Cheapest model with zero suspected false passes, no errors, and ≥90% of the best verified count."""
+def recommend(stats: dict, usable: set[str] | None = None) -> str | None:
+    """Cheapest model with zero suspected false passes, no errors, and ≥90% of the best verified count.
+
+    `usable` = models OpenRouter offers now (None = don't check). Retired models still count
+    as voices in the agreement check, but can't be recommended.
+    """
     if not stats:
         return None
     best = max(s["verified"] for s in stats.values())
     ok = [m for m, s in stats.items()
-          if s["suspected_false_pass"] == 0 and s["errors"] == 0 and s["verified"] >= 0.9 * best]
+          if s["suspected_false_pass"] == 0 and s["errors"] == 0 and s["verified"] >= 0.9 * best
+          and (usable is None or m in usable)]
     if not ok:
         return None
     return min(ok, key=lambda m: stats[m]["cost_usd"])
 
 
-def report_markdown(comparison: dict, quarters_per_model: int) -> str:
+def _availability(model: str, usable: set[str] | None) -> str:
+    if usable is None:
+        return "?"
+    return "yes" if model in usable else "**no**"
+
+
+def report_markdown(comparison: dict, quarters_per_model: int, usable: set[str] | None = None) -> str:
     stats = comparison["stats"]
     lines = [
         "## Model bake-off",
         "",
         f"Quarters per model: {quarters_per_model}",
         "",
-        "| Model | Verified | Flagged | Missing | Derived | Suspected false passes | Errors | Cost (USD) | Input tokens |",
-        "|---|---|---|---|---|---|---|---|---|",
+        "| Model | On OpenRouter now | Verified | Flagged | Missing | Derived | Suspected false passes | Errors "
+        "| Cost (USD) | Input tokens |",
+        "|---|---|---|---|---|---|---|---|---|---|",
     ]
     for model, s in sorted(stats.items(), key=lambda kv: kv[1]["cost_usd"]):
         lines.append(
-            f"| `{model}` | {s['verified']} | {s['flagged']} | {s['missing']} | {s['derived']} | "
+            f"| `{model}` | {_availability(model, usable)} | {s['verified']} | {s['flagged']} | {s['missing']} | {s['derived']} | "
             f"{s['suspected_false_pass']} | {s['errors']} | ${s['cost_usd']:.4f} | {s['prompt_tokens']:,} |"
         )
-    pick = recommend(stats)
+    pick = recommend(stats, usable)
     lines += ["", f"**Recommended:** `{pick}`" if pick else "**Recommended:** none passed. Look at the disagreements below.", ""]
+    if usable is not None and any(m not in usable for m in stats):
+        lines += ["Models marked **no** are retired or no longer support structured output. Their saved "
+                  "answers still count in the agreement check, but they can't be recommended.", ""]
     if comparison["disagreements"]:
         lines += ["### Disagreements (verified values that differ between models)", "",
                   "| Chain | Quarter | Field | Values | Majority |", "|---|---|---|---|---|"]

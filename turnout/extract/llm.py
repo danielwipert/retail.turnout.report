@@ -122,6 +122,23 @@ class OpenRouterExtractor:
         raise RuntimeError(f"{self.model}: extraction failed after retries: {last_error}")
 
 
+MODELS_URL = "https://openrouter.ai/api/v1/models"
+STRUCTURED = {"structured_outputs", "response_format"}
+
+
+def openrouter_usable_models(client: httpx.Client | None = None) -> set[str]:
+    """Model ids OpenRouter offers right now that support structured (JSON schema) output.
+
+    Public endpoint, no key needed. Our extractor requires structured output, so a model
+    without it would fail just like a retired one.
+    """
+    client = client or httpx.Client(timeout=30.0)
+    resp = client.get(MODELS_URL)
+    resp.raise_for_status()
+    return {m["id"] for m in resp.json().get("data", [])
+            if STRUCTURED & set(m.get("supported_parameters") or [])}
+
+
 def build_prompt(chain_name: str, segment: str, period_end: str, fields: list, documents: dict[str, str],
                  field_notes: dict[str, str] | None = None) -> str:
     notes = field_notes or {}
