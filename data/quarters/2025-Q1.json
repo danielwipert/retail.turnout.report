@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2025-Q1",
-  "generated_at": "2026-12-10T02:44:22Z",
+  "generated_at": "2026-12-10T02:51:06Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -310,9 +310,7 @@
           "debt": "LongTermDebtNoncurrent"
         },
         "accession": "0000104169-25-000090",
-        "flags": [
-          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
-        ],
+        "flags": [],
         "not_computed": {}
       },
       "provenance": {

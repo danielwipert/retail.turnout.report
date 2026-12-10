@@ -189,3 +189,11 @@ def test_health_flows_into_history_and_quarter_file():
     assert entry["health"]["grade"] == "Strong"
     assert entry["health"]["revenue_growth_pct"] == 10.0
     assert "inputs" not in entry["health"]  # full detail stays in data/history
+
+
+def test_debt_tag_switch_is_not_flagged():
+    c = company()
+    c["facts"]["LongTermDebt"] = [_fact(None, "2025-09-30", 10, 2025, 3)]
+    c["facts"]["LongTermDebtNoncurrent"] = [_fact(None, "2025-12-31", 10, 2025, 4)]
+    b = build_health("full_service", c)["2025-12-31"]
+    assert not any("debt" in f for f in b["flags"])

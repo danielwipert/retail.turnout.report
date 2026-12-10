@@ -1169,9 +1169,7 @@
           "ok": true
         },
         "not_computed": {},
-        "flags": [
-          "tag changed for debt: LongTermDebtNoncurrent -> LongTermDebt"
-        ]
+        "flags": []
       }
     },
     {

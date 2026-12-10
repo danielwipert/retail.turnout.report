@@ -495,9 +495,7 @@
           "ok": true
         },
         "not_computed": {},
-        "flags": [
-          "tag changed for debt: LongTermDebtNoncurrent -> LongTermDebt"
-        ]
+        "flags": []
       }
     },
     {
@@ -718,9 +716,7 @@
         "year_ago_period_end": "2024-04-30",
         "add_up_check": null,
         "not_computed": {},
-        "flags": [
-          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
-        ]
+        "flags": []
       }
     },
     {
@@ -1419,9 +1415,7 @@
           "ok": true
         },
         "not_computed": {},
-        "flags": [
-          "tag changed for debt: LongTermDebtNoncurrent -> LongTermDebt"
-        ]
+        "flags": []
       }
     },
     {
@@ -1642,9 +1636,7 @@
         "year_ago_period_end": "2025-04-30",
         "add_up_check": null,
         "not_computed": {},
-        "flags": [
-          "tag changed for debt: LongTermDebt -> LongTermDebtNoncurrent"
-        ]
+        "flags": []
       }
     },
     {
