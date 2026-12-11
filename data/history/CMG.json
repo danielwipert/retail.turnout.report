@@ -1,0 +1,1740 @@
+{
+  "ticker": "CMG",
+  "company_name": "Chipotle",
+  "cik": "0001058090",
+  "group": "limited_service",
+  "segment": "Comparable restaurant sales",
+  "tier": "core",
+  "quarters": [
+    {
+      "calendar_quarter": "2024-Q4",
+      "period_end_date": "2024-12-31",
+      "period_start_date": "2024-10-02",
+      "start_basis": "assumed_13_weeks",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": 5.4,
+        "comp_traffic_pct": 4.0,
+        "comp_ticket_pct": 1.4,
+        "ending_units": 3726,
+        "margin_pct": 24.8,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": -2.6,
+        "real_ticket_growth_pct": -2.3,
+        "peer_share_delta_pct": 1.1,
+        "badge": "Traffic Share Stealer",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.69,
+        "calendar_quarter": "2024-Q4",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.69
+          }
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 5.4,
+          "quote": "Comparable restaurant sales increased 5.4%",
+          "source": "press_release",
+          "accession": "0001058090-25-000008",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 4.0,
+          "quote": "The increase in total revenue was driven by new restaurant openings and a 5.4% increase in comparable restaurant sales due to higher transactions of 4.0% and a 1.4% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000008",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.4,
+          "quote": "The increase in total revenue was driven by new restaurant openings and a 5.4% increase in comparable restaurant sales due to higher transactions of 4.0% and a 1.4% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000008",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 3726,
+          "quote": "Company-owned restaurants at end of period | 3,726 | 3,615 | 3,530 | 3,479 | 3,437",
+          "source": "press_release",
+          "accession": "0001058090-25-000008",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 24.8,
+          "quote": "Restaurant level operating margin | $ | 704,261 | 24.8 | % | $ | 638,304 | 25.4 | %",
+          "source": "press_release",
+          "accession": "0001058090-25-000008",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2024-Q4",
+      "health": {
+        "fiscal_period": "FY2024-Q4",
+        "accession": "0001058090-25-000014",
+        "form": "10-K",
+        "revenue_growth_pct": 13.1,
+        "op_margin_yoy_bps": 17,
+        "fcf_margin_ttm_pct": 13.4,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": "no_debt",
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 2845310000,
+            "tag": "Revenues",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-31",
+                "val": 11313853000
+              },
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-25-000088",
+                "start": "2024-01-01",
+                "end": "2024-09-30",
+                "val": 8468543000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 415732000,
+            "tag": "OperatingIncomeLoss",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-31",
+                "val": 1916333000
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-25-000088",
+                "start": "2024-01-01",
+                "end": "2024-09-30",
+                "val": 1500601000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 526770000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-31",
+                "val": 2105076000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-25-000088",
+                "start": "2024-01-01",
+                "end": "2024-09-30",
+                "val": 1578306000
+              }
+            ]
+          },
+          "capex": {
+            "value": 172885000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-31",
+                "val": 593603000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-25-000088",
+                "start": "2024-01-01",
+                "end": "2024-09-30",
+                "val": 420718000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 48942000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-26-000009",
+                "start": null,
+                "end": "2024-12-31",
+                "val": 48942000
+              }
+            ]
+          },
+          "debt": {
+            "value": 0,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0001058090-25-000014",
+                "start": null,
+                "end": "2024-12-31",
+                "val": 0
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 11313851000,
+          "operating_income": 1916333000,
+          "operating_cash_flow": 2105076000,
+          "capex": 593603000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2023-12-31",
+        "add_up_check": {
+          "quarters_sum": 11313851000,
+          "annual": 11313853000,
+          "ok": true
+        },
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 4.3,
+        "tickers": [
+          "BROS",
+          "CAVA",
+          "LOCO",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q1",
+      "period_end_date": "2025-03-31",
+      "period_start_date": "2025-01-01",
+      "start_basis": "previous_period_end",
+      "days": 90,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": -0.4,
+        "comp_traffic_pct": -2.3,
+        "comp_ticket_pct": 1.9,
+        "ending_units": 3781,
+        "margin_pct": 26.2,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 4.2,
+        "real_ticket_growth_pct": -1.7,
+        "peer_share_delta_pct": -0.2,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.62,
+        "calendar_quarter": "2025-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.62
+          }
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -0.4,
+          "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000028",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -2.3,
+          "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000028",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.9,
+          "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000028",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 3781,
+          "quote": "Company-owned restaurants at end of period | 3,781 | 3,726 | 3,615 | 3,530 | 3,479",
+          "source": "press_release",
+          "accession": "0001058090-25-000028",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 26.2,
+          "quote": "Restaurant level operating margin | $ | 753,622 | 26.2 | % | $ | 741,850 | 27.5 | %",
+          "source": "press_release",
+          "accession": "0001058090-25-000028",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q1",
+      "health": {
+        "fiscal_period": "FY2025-Q1",
+        "accession": "0001058090-25-000031",
+        "form": "10-Q",
+        "revenue_growth_pct": 6.4,
+        "op_margin_yoy_bps": 34,
+        "fcf_margin_ttm_pct": 12.9,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 2875253000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 2875253000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 479250000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 479250000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 557075000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 557075000
+              }
+            ]
+          },
+          "capex": {
+            "value": 144810000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 144810000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 41387000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-25-000031",
+                "start": null,
+                "end": "2025-03-31",
+                "val": 41387000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 11487256000,
+          "operating_income": 1954291000,
+          "operating_cash_flow": 2092917000,
+          "capex": 605710000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2024-03-31",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": -0.2,
+        "tickers": [
+          "CAVA",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q2",
+      "period_end_date": "2025-06-30",
+      "period_start_date": "2025-04-01",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": -4.0,
+        "comp_traffic_pct": -4.9,
+        "comp_ticket_pct": 0.9,
+        "ending_units": 3839,
+        "margin_pct": 27.4,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 5.8,
+        "real_ticket_growth_pct": -3.0,
+        "peer_share_delta_pct": -4.7,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -4.0,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -4.9,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 0.9,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 3839,
+          "quote": "Company-owned restaurants at end of period | 3,839 | 3,781 | 3,726 | 3,615 | 3,530",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 27.4,
+          "quote": "Restaurant level operating margin | $ | 838,230 | 27.4 | % | $ | 859,400 | 28.9 | %",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q2",
+      "health": {
+        "fiscal_period": "FY2025-Q2",
+        "accession": "0001058090-25-000056",
+        "form": "10-Q",
+        "revenue_growth_pct": 3.0,
+        "op_margin_yoy_bps": -146,
+        "fcf_margin_ttm_pct": 12.7,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -146"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 3063393000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000066",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "val": 3063393000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 559057000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000066",
+                "start": "2025-04-01",
+                "end": "2025-06-30",
+                "val": 559057000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 561327000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000066",
+                "start": "2025-01-01",
+                "end": "2025-06-30",
+                "val": 1118402000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 557075000
+              }
+            ]
+          },
+          "capex": {
+            "value": 160585000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000066",
+                "start": "2025-01-01",
+                "end": "2025-06-30",
+                "val": 305395000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000028",
+                "start": "2025-01-01",
+                "end": "2025-03-31",
+                "val": 144810000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 40402000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-25-000056",
+                "start": null,
+                "end": "2025-06-30",
+                "val": 40402000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 11577532000,
+          "operating_income": 1927295000,
+          "operating_cash_flow": 2091666000,
+          "capex": 625805000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2024-06-30",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 0.7,
+        "tickers": [
+          "CAVA",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q3",
+      "period_end_date": "2025-09-30",
+      "period_start_date": "2025-07-01",
+      "start_basis": "previous_period_end",
+      "days": 92,
+      "year_ago_period_end": null,
+      "metrics": {
+        "comp_sales_pct": 0.3,
+        "comp_traffic_pct": -0.8,
+        "comp_ticket_pct": 1.1,
+        "ending_units": 3916,
+        "margin_pct": 24.5,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 1.9,
+        "real_ticket_growth_pct": -2.8,
+        "peer_share_delta_pct": 0.7,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.85,
+        "calendar_quarter": "2025-Q3",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.85
+          }
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 0.3,
+          "quote": "Comparable restaurant sales increased 0.3%",
+          "source": "press_release",
+          "accession": "0001058090-25-000086",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -0.8,
+          "quote": "The increase in total revenue was driven by new restaurant openings and a 0.3% increase in comparable restaurant sales due to a 1.1% increase in average check, partially offset by lower transactions of 0.8%.",
+          "source": "press_release",
+          "accession": "0001058090-25-000086",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.1,
+          "quote": "The increase in total revenue was driven by new restaurant openings and a 0.3% increase in comparable restaurant sales due to a 1.1% increase in average check, partially offset by lower transactions of 0.8%.",
+          "source": "press_release",
+          "accession": "0001058090-25-000086",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 3916,
+          "quote": "Company-owned restaurants at end of period | 3,916 | 3,839 | 3,781 | 3,726 | 3,615",
+          "source": "press_release",
+          "accession": "0001058090-25-000086",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 24.5,
+          "quote": "Restaurant level operating margin | $ | 735,583 | 24.5 | % | $ | 712,181 | 25.5 | %",
+          "source": "press_release",
+          "accession": "0001058090-25-000086",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q3",
+      "health": {
+        "fiscal_period": "FY2025-Q3",
+        "accession": "0001058090-25-000088",
+        "form": "10-Q",
+        "revenue_growth_pct": 7.5,
+        "op_margin_yoy_bps": -105,
+        "fcf_margin_ttm_pct": 13.3,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -105"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 3003444000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000104",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "val": 3003444000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 477172000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000104",
+                "start": "2025-07-01",
+                "end": "2025-09-30",
+                "val": 477172000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 569680000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 1688082000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000066",
+                "start": "2025-01-01",
+                "end": "2025-06-30",
+                "val": 1118402000
+              }
+            ]
+          },
+          "capex": {
+            "value": 163486000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 468881000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000066",
+                "start": "2025-01-01",
+                "end": "2025-06-30",
+                "val": 305395000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 46436000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-25-000088",
+                "start": null,
+                "end": "2025-09-30",
+                "val": 46436000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 11787400000,
+          "operating_income": 1931211000,
+          "operating_cash_flow": 2214852000,
+          "capex": 641766000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2024-09-30",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": -0.4,
+        "tickers": [
+          "CAVA",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q4",
+      "period_end_date": "2025-12-31",
+      "period_start_date": "2025-10-01",
+      "start_basis": "previous_period_end",
+      "days": 92,
+      "year_ago_period_end": "2024-12-31",
+      "metrics": {
+        "comp_sales_pct": -2.5,
+        "comp_traffic_pct": -3.2,
+        "comp_ticket_pct": 0.7,
+        "ending_units": 4056,
+        "margin_pct": 23.4,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": 8.9,
+        "margin_yoy_bps": -140,
+        "price_masking_spread": 3.9,
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": -4.6,
+        "badge": "Structural Distress",
+        "tags": [
+          "Cannibalization Alert"
+        ]
+      },
+      "cpi": null,
+      "not_computed": {
+        "real_ticket_growth_pct": "CPI not available for 2025-Q4"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -2.5,
+          "quote": "\u2022Comparable restaurant sales decreased 2.5%",
+          "source": "press_release",
+          "accession": "0001058090-26-000007",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -3.2,
+          "quote": "These increases were partially offset by a 2.5% decrease in comparable restaurant sales due to lower transactions of 3.2%, partially offset by a 0.7% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-26-000007",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 0.7,
+          "quote": "These increases were partially offset by a 2.5% decrease in comparable restaurant sales due to lower transactions of 3.2%, partially offset by a 0.7% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-26-000007",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 4056,
+          "quote": "As of December 31, 2025, there were a total of 4,056 Chipotle restaurants including 14 international partner-operated restaurants.",
+          "source": "press_release",
+          "accession": "0001058090-26-000007",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.4,
+          "quote": "\u2022Restaurant level operating margin1 was 23.4%, a decrease from 24.8%",
+          "source": "press_release",
+          "accession": "0001058090-26-000007",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q4",
+      "health": {
+        "fiscal_period": "FY2025-Q4",
+        "accession": "0001058090-26-000009",
+        "form": "10-K",
+        "revenue_growth_pct": 4.9,
+        "op_margin_yoy_bps": -52,
+        "fcf_margin_ttm_pct": 12.1,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": "no_debt",
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 2983511000,
+            "tag": "Revenues",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000009",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "val": 11925601000
+              },
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 8942090000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 420319000,
+            "tag": "OperatingIncomeLoss",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000009",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "val": 1935798000
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 1515479000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 425844000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000009",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "val": 2113926000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 1688082000
+              }
+            ]
+          },
+          "capex": {
+            "value": 197455000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000009",
+                "start": "2025-01-01",
+                "end": "2025-12-31",
+                "val": 666336000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000104",
+                "start": "2025-01-01",
+                "end": "2025-09-30",
+                "val": 468881000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 49508000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-26-000104",
+                "start": null,
+                "end": "2025-12-31",
+                "val": 49508000
+              }
+            ]
+          },
+          "debt": {
+            "value": 0,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0001058090-26-000009",
+                "start": null,
+                "end": "2025-12-31",
+                "val": 0
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 11925601000,
+          "operating_income": 1935798000,
+          "operating_cash_flow": 2113926000,
+          "capex": 666336000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2024-12-31",
+        "add_up_check": {
+          "quarters_sum": 11925601000,
+          "annual": 11925601000,
+          "ok": true
+        },
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 2.1,
+        "tickers": [
+          "BROS",
+          "CAVA",
+          "LOCO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q1",
+      "period_end_date": "2026-03-31",
+      "period_start_date": "2026-01-01",
+      "start_basis": "previous_period_end",
+      "days": 90,
+      "year_ago_period_end": "2025-03-31",
+      "metrics": {
+        "comp_sales_pct": 0.5,
+        "comp_traffic_pct": 0.6,
+        "comp_ticket_pct": -0.1,
+        "ending_units": null,
+        "margin_pct": 23.7,
+        "ticket_is_derived": false,
+        "margin_basis": "adjusted",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": -250,
+        "price_masking_spread": -0.7,
+        "real_ticket_growth_pct": -4.0,
+        "peer_share_delta_pct": -5.3,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.89,
+        "calendar_quarter": "2026-Q1",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.89
+          }
+        ]
+      },
+      "not_computed": {
+        "net_unit_growth_pct": "store count missing this quarter"
+      },
+      "notes": [
+        "margin basis differs: adjusted now vs gaap a year ago"
+      ],
+      "flags": [],
+      "excluded_inputs": {
+        "ending_units": {
+          "value": 1,
+          "status": "flagged",
+          "review_issue": 20
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 0.5,
+          "quote": "Comparable restaurant sales increased 0.5%",
+          "source": "press_release",
+          "accession": "0001058090-26-000027",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 0.6,
+          "quote": "a 0.5% increase in comparable restaurant sales due to higher transactions of 0.6%, partially offset by a 0.1% decrease in average check.",
+          "source": "press_release",
+          "accession": "0001058090-26-000027",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": -0.1,
+          "quote": "partially offset by a 0.1% decrease in average check.",
+          "source": "press_release",
+          "accession": "0001058090-26-000027",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.7,
+          "quote": "Adjusted restaurant level operating margin1 was 23.7%, a decrease from 26.2%",
+          "source": "press_release",
+          "accession": "0001058090-26-000027",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2026-Q1",
+      "health": {
+        "fiscal_period": "FY2026-Q1",
+        "accession": "0001058090-26-000028",
+        "form": "10-Q",
+        "revenue_growth_pct": 7.4,
+        "op_margin_yoy_bps": -381,
+        "fcf_margin_ttm_pct": 12.4,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -381"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 3088242000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 3088242000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 397063000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 397063000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 651350000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 651350000
+              }
+            ]
+          },
+          "capex": {
+            "value": 180332000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 180332000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 44685000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-26-000028",
+                "start": null,
+                "end": "2026-03-31",
+                "val": 44685000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 12138590000,
+          "operating_income": 1853611000,
+          "operating_cash_flow": 2208201000,
+          "capex": 701858000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2025-03-31",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 5.8,
+        "tickers": [
+          "CAVA",
+          "LOCO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q2",
+      "period_end_date": "2026-06-30",
+      "period_start_date": "2026-04-01",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "year_ago_period_end": "2025-06-30",
+      "metrics": {
+        "comp_sales_pct": 2.2,
+        "comp_traffic_pct": 1.0,
+        "comp_ticket_pct": 1.2,
+        "ending_units": null,
+        "margin_pct": 25.2,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": -220,
+        "price_masking_spread": 0.2,
+        "real_ticket_growth_pct": -2.3,
+        "peer_share_delta_pct": -2.6,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.49,
+        "calendar_quarter": "2026-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.49
+          }
+        ]
+      },
+      "not_computed": {
+        "net_unit_growth_pct": "store count missing this quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 2.2,
+          "quote": "Comparable restaurant sales increased 2.2%",
+          "source": "press_release",
+          "accession": "0001058090-26-000063",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 1.0,
+          "quote": "The increase is attributable to a 1.2% increase in average check and a 1.0% increase in transactions.",
+          "source": "press_release",
+          "accession": "0001058090-26-000063",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.2,
+          "quote": "The increase is attributable to a 1.2% increase in average check and a 1.0% increase in transactions.",
+          "source": "press_release",
+          "accession": "0001058090-26-000063",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 25.2,
+          "quote": "Restaurant level operating margin1 was 25.2%, a decrease from 27.4%",
+          "source": "press_release",
+          "accession": "0001058090-26-000063",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2026-Q2",
+      "health": {
+        "fiscal_period": "FY2026-Q2",
+        "accession": "0001058090-26-000066",
+        "form": "10-Q",
+        "revenue_growth_pct": 9.3,
+        "op_margin_yoy_bps": -255,
+        "fcf_margin_ttm_pct": 12.6,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -255"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 3348562000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000066",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "val": 3348562000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 525595000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000066",
+                "start": "2026-04-01",
+                "end": "2026-06-30",
+                "val": 525595000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 680653000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000066",
+                "start": "2026-01-01",
+                "end": "2026-06-30",
+                "val": 1332003000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 651350000
+              }
+            ]
+          },
+          "capex": {
+            "value": 217269000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000066",
+                "start": "2026-01-01",
+                "end": "2026-06-30",
+                "val": 397601000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000028",
+                "start": "2026-01-01",
+                "end": "2026-03-31",
+                "val": 180332000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 46622000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-26-000066",
+                "start": null,
+                "end": "2026-06-30",
+                "val": 46622000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 12423759000,
+          "operating_income": 1820149000,
+          "operating_cash_flow": 2327527000,
+          "capex": 758542000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2025-06-30",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 4.85,
+        "tickers": [
+          "BROS",
+          "CAVA",
+          "LOCO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q3",
+      "period_end_date": "2026-09-30",
+      "period_start_date": "2026-07-01",
+      "start_basis": "previous_period_end",
+      "days": 92,
+      "year_ago_period_end": "2025-09-30",
+      "metrics": {
+        "comp_sales_pct": 2.1,
+        "comp_traffic_pct": 0.8,
+        "comp_ticket_pct": 1.3,
+        "ending_units": 4146,
+        "margin_pct": 23.3,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": 5.9,
+        "margin_yoy_bps": -120,
+        "price_masking_spread": 0.5,
+        "real_ticket_growth_pct": -2.1,
+        "peer_share_delta_pct": -1.0,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.41,
+        "calendar_quarter": "2026-Q3",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.41
+          }
+        ]
+      },
+      "not_computed": {},
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 2.1,
+          "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+          "source": "press_release",
+          "accession": "0001058090-26-000103",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": 0.8,
+          "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+          "source": "press_release",
+          "accession": "0001058090-26-000103",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1.3,
+          "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+          "source": "press_release",
+          "accession": "0001058090-26-000103",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 4146,
+          "quote": "As of September 30, 2026, we owned 4,146 Chipotle restaurants throughout the United States and 121 international Chipotle restaurants.",
+          "source": "periodic",
+          "accession": "0001058090-26-000104",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.3,
+          "quote": "Restaurant level operating margin | $ | 768,157 | 23.3 | % | $ | 735,583 | 24.5 | %",
+          "source": "press_release",
+          "accession": "0001058090-26-000103",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2026-Q3",
+      "health": {
+        "fiscal_period": "FY2026-Q3",
+        "accession": "0001058090-26-000104",
+        "form": "10-Q",
+        "revenue_growth_pct": 9.6,
+        "op_margin_yoy_bps": -216,
+        "fcf_margin_ttm_pct": 11.9,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -216"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 3293162000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0001058090-26-000104",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "val": 3293162000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 451964000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0001058090-26-000104",
+                "start": "2026-07-01",
+                "end": "2026-09-30",
+                "val": 451964000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 590135000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000104",
+                "start": "2026-01-01",
+                "end": "2026-09-30",
+                "val": 1922138000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0001058090-26-000066",
+                "start": "2026-01-01",
+                "end": "2026-06-30",
+                "val": 1332003000
+              }
+            ]
+          },
+          "capex": {
+            "value": 242996000,
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000104",
+                "start": "2026-01-01",
+                "end": "2026-09-30",
+                "val": 640597000
+              },
+              {
+                "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+                "accn": "0001058090-26-000066",
+                "start": "2026-01-01",
+                "end": "2026-06-30",
+                "val": 397601000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 48867000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0001058090-26-000104",
+                "start": null,
+                "end": "2026-09-30",
+                "val": 48867000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 12713477000,
+          "operating_income": 1794941000,
+          "operating_cash_flow": 2347982000,
+          "capex": 838052000,
+          "interest_expense": null
+        },
+        "year_ago_period_end": "2025-09-30",
+        "add_up_check": null,
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      },
+      "peers": {
+        "median_comp_sales_pct": 3.1,
+        "tickers": [
+          "BROS",
+          "CAVA",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SG",
+          "SHAK"
+        ]
+      }
+    }
+  ]
+}

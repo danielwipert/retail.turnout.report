@@ -1,0 +1,945 @@
+{
+  "ticker": "WEN",
+  "company_name": "Wendy's",
+  "cik": "0000030697",
+  "group": "limited_service",
+  "segment": "",
+  "tier": "watch",
+  "quarters": [
+    {
+      "calendar_quarter": "2024-Q4",
+      "period_end_date": "2024-12-29",
+      "period_start_date": "2024-09-30",
+      "start_basis": "assumed_13_weeks",
+      "days": 91,
+      "metrics": {
+        "comp_sales_pct": 4.3,
+        "traffic_direction": null,
+        "ticket_direction": null
+      },
+      "derived": {},
+      "not_computed": {},
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 4.3,
+          "quote": "Wendy\u2019s systemwide sales grew 5.4% in the fourth quarter, reaching $3.7 billion,* including\nsame-restaurant sales growth of 4.3%.",
+          "source": "press_release",
+          "accession": "0001193125-25-025580",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2024-Q4",
+      "health": {
+        "fiscal_period": "FY2024-Q4",
+        "accession": "0000030697-25-000003",
+        "form": "10-K",
+        "revenue_growth_pct": 6.2,
+        "op_margin_yoy_bps": 70,
+        "fcf_margin_ttm_pct": 11.6,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 3.0,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 3"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 574273000,
+            "tag": "Revenues",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-29",
+                "val": 2246492000
+              },
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-25-000039",
+                "start": "2024-01-01",
+                "end": "2024-09-29",
+                "val": 1672219000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 96021000,
+            "tag": "OperatingIncomeLoss",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-29",
+                "val": 371359000
+              },
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-25-000039",
+                "start": "2024-01-01",
+                "end": "2024-09-29",
+                "val": 275338000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 68626000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-29",
+                "val": 355307000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-25-000039",
+                "start": "2024-01-01",
+                "end": "2024-09-29",
+                "val": 286681000
+              }
+            ]
+          },
+          "capex": {
+            "value": 42027000,
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-29",
+                "val": 94388000
+              },
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-25-000039",
+                "start": "2024-01-01",
+                "end": "2024-09-29",
+                "val": 52361000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 31081000,
+            "tag": "InterestExpenseNonoperating",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-26-000009",
+                "start": "2024-01-01",
+                "end": "2024-12-29",
+                "val": 123881000
+              },
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-25-000039",
+                "start": "2024-01-01",
+                "end": "2024-09-29",
+                "val": 92800000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 6529000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000030697-26-000009",
+                "start": null,
+                "end": "2024-12-29",
+                "val": 6529000
+              }
+            ]
+          },
+          "debt": {
+            "value": 2740293000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000030697-26-000009",
+                "start": null,
+                "end": "2024-12-29",
+                "val": 2740293000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 2246492000,
+          "operating_income": 371359000,
+          "operating_cash_flow": 355307000,
+          "capex": 94388000,
+          "interest_expense": 123881000
+        },
+        "year_ago_period_end": "2023-12-31",
+        "add_up_check": {
+          "quarters_sum": 2246492000,
+          "annual": 2246492000,
+          "ok": true
+        },
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q1",
+      "period_end_date": "2025-03-30",
+      "period_start_date": "2024-12-30",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "metrics": {
+        "comp_sales_pct": -2.1,
+        "traffic_direction": null,
+        "ticket_direction": null
+      },
+      "derived": {},
+      "not_computed": {},
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -2.1,
+          "quote": "Global same-restaurant sales decreased 2.1%, U.S. same-restaurant sales decreased 2.8% and international same-restaurant sales increased 2.3% compared with the first quarter of 2024.",
+          "source": "periodic",
+          "accession": "0000030697-25-000006",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q1",
+      "health": {
+        "fiscal_period": "FY2025-Q1",
+        "accession": "0000030697-25-000006",
+        "form": "10-Q",
+        "revenue_growth_pct": -2.1,
+        "op_margin_yoy_bps": 70,
+        "fcf_margin_ttm_pct": 11.0,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 3.0,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 3",
+          "revenue_growth_pct -2.1"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 523472000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 523472000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 83126000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 83126000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 85415000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 85415000
+              }
+            ]
+          },
+          "capex": {
+            "value": 17679000,
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 17679000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 31477000,
+            "tag": "InterestExpenseNonoperating",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 31477000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 6200000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000030697-25-000006",
+                "start": null,
+                "end": "2025-03-30",
+                "val": 6200000
+              }
+            ]
+          },
+          "debt": {
+            "value": 2734853000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000030697-25-000006",
+                "start": null,
+                "end": "2025-03-30",
+                "val": 2734853000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 2235211000,
+          "operating_income": 373329000,
+          "operating_cash_flow": 340735000,
+          "capex": 94713000,
+          "interest_expense": 124823000
+        },
+        "year_ago_period_end": "2024-03-31",
+        "add_up_check": null,
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      }
+    },
+    {
+      "calendar_quarter": "2025-Q2",
+      "period_end_date": "2025-06-29",
+      "period_start_date": "2025-03-31",
+      "start_basis": "previous_period_end",
+      "days": 91,
+      "metrics": {
+        "comp_sales_pct": -2.9,
+        "traffic_direction": "down",
+        "ticket_direction": "up"
+      },
+      "derived": {},
+      "not_computed": {},
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -2.9,
+          "quote": "Global same-restaurant sales decreased 2.9%, U.S. same-restaurant sales decreased 3.6% and international same-restaurant sales increased 1.8% compared with the second quarter of 2024.",
+          "source": "periodic",
+          "accession": "0000030697-25-000010",
+          "status": "verified"
+        },
+        "traffic_direction": {
+          "value": "down",
+          "quote": "Franchise same-restaurant sales during the second quarter and the first six months of 2025 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-25-000010",
+          "status": "verified"
+        },
+        "ticket_direction": {
+          "value": "up",
+          "quote": "Franchise same-restaurant sales during the second quarter and the first six months of 2025 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-25-000010",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2025-Q2",
+      "health": {
+        "fiscal_period": "FY2025-Q2",
+        "accession": "0000030697-25-000010",
+        "form": "10-Q",
+        "revenue_growth_pct": -1.7,
+        "op_margin_yoy_bps": 115,
+        "fcf_margin_ttm_pct": 11.5,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 3.0,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 3",
+          "revenue_growth_pct -1.7"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 560929000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-26-000116",
+                "start": "2025-03-31",
+                "end": "2025-06-29",
+                "val": 560929000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 104260000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-26-000116",
+                "start": "2025-03-31",
+                "end": "2025-06-29",
+                "val": 104260000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 60593000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000116",
+                "start": "2024-12-30",
+                "end": "2025-06-29",
+                "val": 146008000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 85415000
+              }
+            ]
+          },
+          "capex": {
+            "value": 21371000,
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000116",
+                "start": "2024-12-30",
+                "end": "2025-06-29",
+                "val": 39050000
+              },
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000060",
+                "start": "2024-12-30",
+                "end": "2025-03-30",
+                "val": 17679000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 30945000,
+            "tag": "InterestExpenseNonoperating",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-26-000116",
+                "start": "2025-03-31",
+                "end": "2025-06-29",
+                "val": 30945000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 6314000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000030697-25-000010",
+                "start": null,
+                "end": "2025-06-29",
+                "val": 6314000
+              }
+            ]
+          },
+          "debt": {
+            "value": 2729412000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000030697-25-000010",
+                "start": null,
+                "end": "2025-06-29",
+                "val": 2729412000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 2225413000,
+          "operating_income": 378082000,
+          "operating_cash_flow": 355852000,
+          "capex": 98973000,
+          "interest_expense": 124773000
+        },
+        "year_ago_period_end": "2024-06-30",
+        "add_up_check": null,
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q1",
+      "period_end_date": "2026-03-29",
+      "period_start_date": "2025-12-29",
+      "start_basis": "assumed_13_weeks",
+      "days": 91,
+      "metrics": {
+        "comp_sales_pct": -6.8,
+        "traffic_direction": "down",
+        "ticket_direction": "up"
+      },
+      "derived": {},
+      "not_computed": {},
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -6.8,
+          "quote": "Global same-restaurant sales decreased 6.8%, U.S. same-restaurant sales decreased 7.8% and international same-restaurant sales decreased 0.4% compared with the first quarter of 2025;",
+          "source": "periodic",
+          "accession": "0000030697-26-000060",
+          "status": "verified"
+        },
+        "traffic_direction": {
+          "value": "down",
+          "quote": "Company-operated same-restaurant sales during the first quarter of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-26-000060",
+          "status": "verified"
+        },
+        "ticket_direction": {
+          "value": "up",
+          "quote": "Company-operated same-restaurant sales during the first quarter of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-26-000060",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2026-Q1",
+      "health": {
+        "fiscal_period": "FY2026-Q1",
+        "accession": "0000030697-26-000060",
+        "form": "10-Q",
+        "revenue_growth_pct": 3.3,
+        "op_margin_yoy_bps": -387,
+        "fcf_margin_ttm_pct": 10.1,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 2.5,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 2.5",
+          "op_margin_yoy_bps -387"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 540637000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-26-000060",
+                "start": "2025-12-29",
+                "end": "2026-03-29",
+                "val": 540637000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 64921000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-26-000060",
+                "start": "2025-12-29",
+                "end": "2026-03-29",
+                "val": 64921000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 59389000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000060",
+                "start": "2025-12-29",
+                "end": "2026-03-29",
+                "val": 59389000
+              }
+            ]
+          },
+          "capex": {
+            "value": 11881000,
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000060",
+                "start": "2025-12-29",
+                "end": "2026-03-29",
+                "val": 11881000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 34106000,
+            "tag": "InterestExpenseNonoperating",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-26-000060",
+                "start": "2025-12-29",
+                "end": "2026-03-29",
+                "val": 34106000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 6604000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000030697-26-000060",
+                "start": null,
+                "end": "2026-03-29",
+                "val": 6604000
+              }
+            ]
+          },
+          "debt": {
+            "value": 2754646000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000030697-26-000060",
+                "start": null,
+                "end": "2026-03-29",
+                "val": 2754646000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 2194056000,
+          "operating_income": 325247000,
+          "operating_cash_flow": 318517000,
+          "capex": 96129000,
+          "interest_expense": 129096000
+        },
+        "year_ago_period_end": "2025-03-30",
+        "add_up_check": null,
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      }
+    },
+    {
+      "calendar_quarter": "2026-Q3",
+      "period_end_date": "2026-09-27",
+      "period_start_date": "2026-06-29",
+      "start_basis": "assumed_13_weeks",
+      "days": 91,
+      "metrics": {
+        "comp_sales_pct": -5.2,
+        "traffic_direction": "down",
+        "ticket_direction": "up"
+      },
+      "derived": {},
+      "not_computed": {},
+      "notes": [],
+      "flags": [
+        "start_date_assumed"
+      ],
+      "excluded_inputs": {},
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -5.2,
+          "quote": "Global same-restaurant sales decreased 5.2%, U.S. same-restaurant sales decreased 5.7% and international same-restaurant sales decreased 2.2% compared with the third quarter of 2025;",
+          "source": "periodic",
+          "accession": "0000030697-26-000179",
+          "status": "verified"
+        },
+        "traffic_direction": {
+          "value": "down",
+          "quote": "Company-operated same-restaurant sales during the third quarter and the first nine months of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-26-000179",
+          "status": "verified"
+        },
+        "ticket_direction": {
+          "value": "up",
+          "quote": "Company-operated same-restaurant sales during the third quarter and the first nine months of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+          "source": "periodic",
+          "accession": "0000030697-26-000179",
+          "status": "verified"
+        }
+      },
+      "fiscal_period": "FY2026-Q3",
+      "health": {
+        "fiscal_period": "FY2026-Q3",
+        "accession": "0000030697-26-000179",
+        "form": "10-Q",
+        "revenue_growth_pct": -0.5,
+        "op_margin_yoy_bps": -655,
+        "fcf_margin_ttm_pct": 10.1,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 2.0,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 2",
+          "op_margin_yoy_bps -655",
+          "revenue_growth_pct -0.5"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "inputs": {
+          "revenue": {
+            "value": 546993000,
+            "tag": "Revenues",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "Revenues",
+                "accn": "0000030697-26-000179",
+                "start": "2026-06-29",
+                "end": "2026-09-27",
+                "val": 546993000
+              }
+            ]
+          },
+          "operating_income": {
+            "value": 55807000,
+            "tag": "OperatingIncomeLoss",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "OperatingIncomeLoss",
+                "accn": "0000030697-26-000179",
+                "start": "2026-06-29",
+                "end": "2026-09-27",
+                "val": 55807000
+              }
+            ]
+          },
+          "operating_cash_flow": {
+            "value": 78993000,
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000179",
+                "start": "2025-12-29",
+                "end": "2026-09-27",
+                "val": 238950000
+              },
+              {
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "accn": "0000030697-26-000116",
+                "start": "2025-12-29",
+                "end": "2026-06-28",
+                "val": 159957000
+              }
+            ]
+          },
+          "capex": {
+            "value": 17285000,
+            "tag": "PaymentsToAcquireProductiveAssets",
+            "method": "ytd_difference",
+            "sources": [
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000179",
+                "start": "2025-12-29",
+                "end": "2026-09-27",
+                "val": 48724000
+              },
+              {
+                "tag": "PaymentsToAcquireProductiveAssets",
+                "accn": "0000030697-26-000116",
+                "start": "2025-12-29",
+                "end": "2026-06-28",
+                "val": 31439000
+              }
+            ]
+          },
+          "interest_expense": {
+            "value": 33576000,
+            "tag": "InterestExpenseNonoperating",
+            "method": "direct",
+            "sources": [
+              {
+                "tag": "InterestExpenseNonoperating",
+                "accn": "0000030697-26-000179",
+                "start": "2026-06-29",
+                "end": "2026-09-27",
+                "val": 33576000
+              }
+            ]
+          },
+          "inventory": {
+            "value": 6565000,
+            "tag": "InventoryNet",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "InventoryNet",
+                "accn": "0000030697-26-000179",
+                "start": null,
+                "end": "2026-09-27",
+                "val": 6565000
+              }
+            ]
+          },
+          "debt": {
+            "value": 2742477000,
+            "tag": "LongTermDebt",
+            "method": "balance",
+            "sources": [
+              {
+                "tag": "LongTermDebt",
+                "accn": "0000030697-26-000179",
+                "start": null,
+                "end": "2026-09-27",
+                "val": 2742477000
+              }
+            ]
+          }
+        },
+        "ttm": {
+          "revenue": 2201175000,
+          "operating_income": 264029000,
+          "operating_cash_flow": 308230000,
+          "capex": 86608000,
+          "interest_expense": 134034000
+        },
+        "year_ago_period_end": "2025-09-28",
+        "add_up_check": null,
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        },
+        "flags": []
+      }
+    }
+  ]
+}

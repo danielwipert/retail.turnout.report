@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2024-Q3",
-  "generated_at": "2026-12-10T02:44:22Z",
+  "generated_at": "2026-12-11T23:02:52Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -131,6 +131,38 @@
     },
     {
       "ticker": "FND",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "BROS",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "CAVA",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "CMG",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "LOCO",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "PTLO",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "SBUX",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "SG",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "SHAK",
       "latest_calendar_quarter": "2026-Q3"
     }
   ],

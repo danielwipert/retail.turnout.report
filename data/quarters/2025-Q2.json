@@ -1,6 +1,6 @@
 {
   "calendar_quarter": "2025-Q2",
-  "generated_at": "2026-12-10T02:44:22Z",
+  "generated_at": "2026-12-11T23:02:52Z",
   "spec_version": "2.1",
   "macro": {
     "cpi_yoy": {
@@ -18,6 +18,10 @@
     "home_specialty": {
       "comp_sales_pct": 0.4,
       "n": 1
+    },
+    "limited_service": {
+      "comp_sales_pct": 0.2,
+      "n": 6
     },
     "mass_club_value": {
       "comp_sales_pct": 4.6,
@@ -242,6 +246,684 @@
       }
     },
     {
+      "ticker": "CAVA",
+      "company_name": "Cava",
+      "cik": "0001639438",
+      "group": "limited_service",
+      "segment": "Same restaurant sales",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-07-13",
+      "metrics": {
+        "comp_sales_pct": 2.1,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 398,
+        "margin_pct": 26.3,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": 2.4,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": -0.3,
+        "tickers": [
+          "CMG",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SHAK"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": 20.2,
+        "op_margin_yoy_bps": 9,
+        "fcf_margin_ttm_pct": 4.4,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "accession": "0001639438-25-000007",
+        "flags": [],
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 2.1,
+          "quote": "CAVA Same Restaurant Sales Growth of 2.1%.",
+          "source": "press_release",
+          "accession": "0001639438-25-000006",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 398,
+          "quote": "CAVA Restaurants, end of period | 398 | 382 | 367 | 352 | 341",
+          "source": "press_release",
+          "accession": "0001639438-25-000006",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 26.3,
+          "quote": "CAVA Restaurant-Level Profit Margin | 26.3 | % | 25.1 | % | 22.4 | % | 25.6 | % | 26.5 | %",
+          "source": "press_release",
+          "accession": "0001639438-25-000006",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "CMG",
+      "company_name": "Chipotle",
+      "cik": "0001058090",
+      "group": "limited_service",
+      "segment": "Comparable restaurant sales",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-30",
+      "metrics": {
+        "comp_sales_pct": -4.0,
+        "comp_traffic_pct": -4.9,
+        "comp_ticket_pct": 0.9,
+        "ending_units": 3839,
+        "margin_pct": 27.4,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 5.8,
+        "real_ticket_growth_pct": -3.0,
+        "peer_share_delta_pct": -4.7,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": 0.7,
+        "tickers": [
+          "CAVA",
+          "LOCO",
+          "PTLO",
+          "SBUX",
+          "SHAK"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": 3.0,
+        "op_margin_yoy_bps": -146,
+        "fcf_margin_ttm_pct": 12.7,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -146"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet"
+        },
+        "accession": "0001058090-25-000056",
+        "flags": [],
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -4.0,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -4.9,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 0.9,
+          "quote": "Comparable restaurant sales decreased 4.0% due to lower transactions of 4.9%, partially offset by a 0.9% increase in average check.",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 3839,
+          "quote": "Company-owned restaurants at end of period | 3,839 | 3,781 | 3,726 | 3,615 | 3,530",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 27.4,
+          "quote": "Restaurant level operating margin | $ | 838,230 | 27.4 | % | $ | 859,400 | 28.9 | %",
+          "source": "press_release",
+          "accession": "0001058090-25-000055",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "LOCO",
+      "company_name": "El Pollo Loco",
+      "cik": "0001606366",
+      "group": "limited_service",
+      "segment": "System-wide comparable restaurant sales",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-25",
+      "metrics": {
+        "comp_sales_pct": -0.3,
+        "comp_traffic_pct": null,
+        "comp_ticket_pct": null,
+        "ending_units": 499,
+        "margin_pct": 19.1,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": null,
+        "real_ticket_growth_pct": null,
+        "peer_share_delta_pct": -1.0,
+        "badge": "Stable / Transitional",
+        "tags": [
+          "Insufficient data"
+        ]
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter",
+        "price_masking_spread": "traffic missing",
+        "real_ticket_growth_pct": "ticket missing"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": 0.7,
+        "tickers": [
+          "CAVA",
+          "CMG",
+          "PTLO",
+          "SBUX",
+          "SHAK"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": null,
+        "op_margin_yoy_bps": null,
+        "fcf_margin_ttm_pct": null,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 7.6,
+        "grade": "Insufficient data",
+        "triggers": [
+          "revenue_growth_pct missing",
+          "op_margin_yoy_bps missing",
+          "fcf_margin_ttm_pct missing"
+        ],
+        "xbrl_tags_used": {
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "accession": "0001606366-25-000038",
+        "flags": [],
+        "not_computed": {
+          "fcf_margin_ttm_pct": "cash flow, capex or revenue missing in a quarter",
+          "inventory_sales_spread_pct": "restaurants: not used",
+          "op_margin_yoy_bps": "revenue or operating income missing",
+          "revenue_growth_pct": "revenue missing"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -0.3,
+          "quote": "System-wide comparable restaurant sales (1) decreased by 0.3%.",
+          "source": "press_release",
+          "accession": "0001606366-25-000035",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 499,
+          "quote": "Restaurants at end of period | 499 | 498 | 495 | 490",
+          "source": "press_release",
+          "accession": "0001606366-25-000035",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 19.1,
+          "quote": "Restaurant contribution was $19.9 million, or 19.1% of company-operated restaurant revenue, compared to $19.1 million, or 18.6% of company-operated restaurant revenue in the second quarter of 2024.",
+          "source": "press_release",
+          "accession": "0001606366-25-000035",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "PTLO",
+      "company_name": "Portillo's",
+      "cik": "0001871509",
+      "group": "limited_service",
+      "segment": "Same-restaurant sales",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-29",
+      "metrics": {
+        "comp_sales_pct": 0.7,
+        "comp_traffic_pct": -1.4,
+        "comp_ticket_pct": 2.1,
+        "ending_units": 94,
+        "margin_pct": 23.6,
+        "ticket_is_derived": false,
+        "margin_basis": "adjusted",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 3.5,
+        "real_ticket_growth_pct": -1.8,
+        "peer_share_delta_pct": 1.0,
+        "badge": "Price-Masking Warning",
+        "tags": []
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": -0.3,
+        "tickers": [
+          "CAVA",
+          "CMG",
+          "LOCO",
+          "SBUX",
+          "SHAK"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": 3.6,
+        "op_margin_yoy_bps": -66,
+        "fcf_margin_ttm_pct": -0.3,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 2.4,
+        "grade": "Stressed",
+        "triggers": [
+          "fcf_margin_ttm_pct -0.3"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseDebt",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "accession": "0001871509-25-000122",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 0.7,
+          "quote": "Same-restaurant sales increased 0.7%, or $1.1 million in the quarter.",
+          "source": "press_release",
+          "accession": "0001871509-25-000121",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -1.4,
+          "quote": "The same-restaurant sales increase was attributable to an increase in average check of 2.1%, partially offset by a 1.4% decrease in transactions.",
+          "source": "press_release",
+          "accession": "0001871509-25-000121",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 2.1,
+          "quote": "The same-restaurant sales increase was attributable to an increase in average check of 2.1%, partially offset by a 1.4% decrease in transactions.",
+          "source": "press_release",
+          "accession": "0001871509-25-000121",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 94,
+          "quote": "Total Restaurants (a) | 94 | 86 | 94 | 86",
+          "source": "press_release",
+          "accession": "0001871509-25-000121",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.6,
+          "quote": "Restaurant-Level Adjusted EBITDA Margin (b) | 23.6 | % | 24.5 | % | 22.2% | 23.3%",
+          "source": "press_release",
+          "accession": "0001871509-25-000121",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "SBUX",
+      "company_name": "Starbucks",
+      "cik": "0000829224",
+      "group": "limited_service",
+      "segment": "North America comparable store sales",
+      "fiscal_period": "FY2025-Q3",
+      "period_end_date": "2025-06-29",
+      "metrics": {
+        "comp_sales_pct": -2,
+        "comp_traffic_pct": -3,
+        "comp_ticket_pct": 1,
+        "ending_units": 18734,
+        "margin_pct": null,
+        "ticket_is_derived": false,
+        "margin_basis": null,
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 4,
+        "real_ticket_growth_pct": -2.9,
+        "peer_share_delta_pct": -2.7,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {},
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": 0.7,
+        "tickers": [
+          "CAVA",
+          "CMG",
+          "LOCO",
+          "PTLO",
+          "SHAK"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": 3.8,
+        "op_margin_yoy_bps": -676,
+        "fcf_margin_ttm_pct": 6.1,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 7.4,
+        "grade": "Watch",
+        "triggers": [
+          "op_margin_yoy_bps -676"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpense",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "accession": "0000829224-25-000058",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": -2,
+          "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+          "source": "press_release",
+          "accession": "0000829224-25-000057",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -3,
+          "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+          "source": "press_release",
+          "accession": "0000829224-25-000057",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 1,
+          "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+          "source": "press_release",
+          "accession": "0000829224-25-000057",
+          "status": "verified"
+        },
+        "ending_units": {
+          "value": 18734,
+          "quote": "Store Count | 18,734 | 18,198 | 3%",
+          "source": "press_release",
+          "accession": "0000829224-25-000057",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "ticker": "SHAK",
+      "company_name": "Shake Shack",
+      "cik": "0001620533",
+      "group": "limited_service",
+      "segment": "Company-operated same-Shack sales",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-25",
+      "metrics": {
+        "comp_sales_pct": 1.8,
+        "comp_traffic_pct": -0.7,
+        "comp_ticket_pct": 2.5,
+        "ending_units": null,
+        "margin_pct": 23.9,
+        "ticket_is_derived": false,
+        "margin_basis": "gaap",
+        "margin_type": "restaurant_level"
+      },
+      "derived": {
+        "net_unit_growth_pct": null,
+        "margin_yoy_bps": null,
+        "price_masking_spread": 3.2,
+        "real_ticket_growth_pct": -1.4,
+        "peer_share_delta_pct": 2.1,
+        "badge": "Stable / Transitional",
+        "tags": []
+      },
+      "not_computed": {
+        "margin_yoy_bps": "no year-ago quarter",
+        "net_unit_growth_pct": "no year-ago quarter"
+      },
+      "notes": [],
+      "flags": [],
+      "excluded_inputs": {
+        "ending_units": {
+          "value": 346,
+          "status": "flagged",
+          "review_issue": 35
+        }
+      },
+      "cpi": {
+        "cpi_yoy_pct": 3.86,
+        "calendar_quarter": "2025-Q2",
+        "parts": [
+          {
+            "series": "CUUR0000SEFV",
+            "weight": 1.0,
+            "quarterly_yoy_pct": 3.86
+          }
+        ]
+      },
+      "peers": {
+        "median_comp_sales_pct": -0.3,
+        "tickers": [
+          "CAVA",
+          "CMG",
+          "LOCO",
+          "PTLO",
+          "SBUX"
+        ]
+      },
+      "health": {
+        "revenue_growth_pct": 12.6,
+        "op_margin_yoy_bps": 287,
+        "fcf_margin_ttm_pct": 3.5,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 8.2,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpense",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "accession": "0001620533-25-000065",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "provenance": {
+        "comp_sales_pct": {
+          "value": 1.8,
+          "quote": "Same-Shack sales for the thirteen weeks ended June 25, 2025 increased 1.8% compared to the same period last year, driven by a 2.5% increase in price mix, partially offset by a 0.7% decline in guest traffic.",
+          "source": "periodic",
+          "accession": "0001620533-25-000065",
+          "status": "verified"
+        },
+        "comp_traffic_pct": {
+          "value": -0.7,
+          "quote": "Same-Shack sales for the thirteen weeks ended June 25, 2025 increased 1.8% compared to the same period last year, driven by a 2.5% increase in price mix, partially offset by a 0.7% decline in guest traffic.",
+          "source": "periodic",
+          "accession": "0001620533-25-000065",
+          "status": "verified"
+        },
+        "comp_ticket_pct": {
+          "value": 2.5,
+          "quote": "Same-Shack sales for the thirteen weeks ended June 25, 2025 increased 1.8% compared to the same period last year, driven by a 2.5% increase in price mix, partially offset by a 0.7% decline in guest traffic.",
+          "source": "periodic",
+          "accession": "0001620533-25-000065",
+          "status": "verified"
+        },
+        "margin_pct": {
+          "value": 23.9,
+          "quote": "Restaurant-level profit(1) of $82.2 million, or 23.9% of Shack sales.",
+          "source": "press_release",
+          "accession": "0001620533-25-000062",
+          "status": "verified"
+        }
+      }
+    },
+    {
       "ticker": "WMT",
       "company_name": "Walmart",
       "cik": "0000104169",
@@ -346,6 +1028,245 @@
       }
     }
   ],
-  "not_yet_reported": [],
-  "watch_list": []
+  "not_yet_reported": [
+    {
+      "ticker": "BROS",
+      "latest_calendar_quarter": "2026-Q3"
+    },
+    {
+      "ticker": "SG",
+      "latest_calendar_quarter": "2026-Q3"
+    }
+  ],
+  "watch_list": [
+    {
+      "ticker": "DPZ",
+      "company_name": "Domino's",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-15",
+      "comp_sales_pct": null,
+      "traffic_direction": null,
+      "ticket_direction": null,
+      "health": {
+        "revenue_growth_pct": 4.3,
+        "op_margin_yoy_bps": 179,
+        "fcf_margin_ttm_pct": 12.8,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 4.6,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpense",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtAndCapitalLeaseObligations"
+        },
+        "accession": "0000950170-25-097064",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {},
+      "excluded_inputs": {}
+    },
+    {
+      "ticker": "MCD",
+      "company_name": "McDonald's",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-30",
+      "comp_sales_pct": 3.8,
+      "traffic_direction": null,
+      "ticket_direction": null,
+      "health": {
+        "revenue_growth_pct": 5.4,
+        "op_margin_yoy_bps": 224,
+        "fcf_margin_ttm_pct": 26.5,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 7.8,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpense",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0000063908-25-000039",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {
+        "comp_sales_pct": "Global comparable sales increased 3.8% for the quarter and increased 1.4% for the six months."
+      },
+      "excluded_inputs": {}
+    },
+    {
+      "ticker": "NDLS",
+      "company_name": "Noodles & Company",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-07-01",
+      "comp_sales_pct": 1.5,
+      "traffic_direction": null,
+      "ticket_direction": null,
+      "health": {
+        "revenue_growth_pct": -0.7,
+        "op_margin_yoy_bps": -264,
+        "fcf_margin_ttm_pct": -3.7,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": -3.4,
+        "grade": "Stressed",
+        "triggers": [
+          "interest_coverage_ttm -3.4",
+          "fcf_margin_ttm_pct -3.7"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0001275158-25-000090",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {
+        "comp_sales_pct": "Comparable restaurant sales increased 1.5% system-wide, comprised of a 1.5% increase at company-owned restaurants and a 1.6% increase at franchise restaurants."
+      },
+      "excluded_inputs": {}
+    },
+    {
+      "ticker": "PZZA",
+      "company_name": "Papa John's",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-29",
+      "comp_sales_pct": 1.6,
+      "traffic_direction": "up",
+      "ticket_direction": "down",
+      "health": {
+        "revenue_growth_pct": 4.2,
+        "op_margin_yoy_bps": -93,
+        "fcf_margin_ttm_pct": 2.8,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0001628280-25-038569",
+        "flags": [],
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {
+        "comp_sales_pct": "Total comparable sales growth (decline) | 1.6% | (2.7)% | 0.1% | (2.4)%",
+        "traffic_direction": "We returned to comparable sales growth in North America and achieved strong sales growth internationally, driven by transaction gains as we win more customer visits with a focus on our core pizza business,\" said Todd Penegor, President and CEO.",
+        "ticket_direction": "Though the lower redemption threshold slightly decreased our overall ticket size during the quarter, we are pleased with the response to the lower redemption threshold, which has activated our members at higher rates to help drive transactions and frequency."
+      },
+      "excluded_inputs": {}
+    },
+    {
+      "ticker": "WEN",
+      "company_name": "Wendy's",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-29",
+      "comp_sales_pct": -2.9,
+      "traffic_direction": "down",
+      "ticket_direction": "up",
+      "health": {
+        "revenue_growth_pct": -1.7,
+        "op_margin_yoy_bps": 115,
+        "fcf_margin_ttm_pct": 11.5,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": 3.0,
+        "grade": "Watch",
+        "triggers": [
+          "interest_coverage_ttm 3",
+          "revenue_growth_pct -1.7"
+        ],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquireProductiveAssets",
+          "interest_expense": "InterestExpenseNonoperating",
+          "inventory": "InventoryNet",
+          "debt": "LongTermDebt"
+        },
+        "accession": "0000030697-25-000010",
+        "flags": [],
+        "not_computed": {
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {
+        "comp_sales_pct": "Global same-restaurant sales decreased 2.9%, U.S. same-restaurant sales decreased 3.6% and international same-restaurant sales increased 1.8% compared with the second quarter of 2024.",
+        "traffic_direction": "Franchise same-restaurant sales during the second quarter and the first six months of 2025 decreased due to a decrease in traffic, partially offset by higher average check.",
+        "ticket_direction": "Franchise same-restaurant sales during the second quarter and the first six months of 2025 decreased due to a decrease in traffic, partially offset by higher average check."
+      },
+      "excluded_inputs": {}
+    },
+    {
+      "ticker": "WING",
+      "company_name": "Wingstop",
+      "group": "limited_service",
+      "fiscal_period": "FY2025-Q2",
+      "period_end_date": "2025-06-28",
+      "comp_sales_pct": -1.9,
+      "traffic_direction": null,
+      "ticket_direction": null,
+      "health": {
+        "revenue_growth_pct": 12.0,
+        "op_margin_yoy_bps": -53,
+        "fcf_margin_ttm_pct": 8.3,
+        "inventory_sales_spread_pct": null,
+        "interest_coverage_ttm": null,
+        "grade": "Strong",
+        "triggers": [],
+        "xbrl_tags_used": {
+          "revenue": "Revenues",
+          "operating_income": "OperatingIncomeLoss",
+          "operating_cash_flow": "NetCashProvidedByUsedInOperatingActivities",
+          "capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "debt": "LongTermDebtNoncurrent"
+        },
+        "accession": "0001636222-25-000099",
+        "flags": [],
+        "not_computed": {
+          "interest_coverage_ttm": "interest expense not reported for 4 quarters",
+          "inventory_sales_spread_pct": "restaurants: not used"
+        }
+      },
+      "quotes": {
+        "comp_sales_pct": "Domestic same store sales decreased 1.9%"
+      },
+      "excluded_inputs": {}
+    }
+  ]
 }
