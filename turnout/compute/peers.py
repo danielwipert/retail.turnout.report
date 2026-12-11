@@ -37,6 +37,8 @@ def apply_peer_deltas(histories: list[dict]) -> None:
     labels = {q["calendar_quarter"] for h in histories for q in h["quarters"]}
     by_label = {label: _comp_by_group(histories, label) for label in labels}
     for h in histories:
+        if h.get("tier") != "core":
+            continue  # watch list: no peer comparison (spec 3.2)
         for q in h["quarters"]:
             q["derived"]["peer_share_delta_pct"] = None
             q.pop("peers", None)

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       tickers:
-        description: "Tickers, space-separated (leave blank for the 3 test chains; type ALL for every chain)"
+        description: "Tickers or a group (limited_service, full_service, mass_club_value, home_specialty), space-separated. Blank = the 3 test chains; ALL = every chain"
         required: false
         default: "TXRH WMT FND"
       quarters:

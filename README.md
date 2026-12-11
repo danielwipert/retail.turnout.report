@@ -21,7 +21,7 @@ Every number comes from SEC filings and traces back to its source. The full plan
 | 2 | Extract numbers with an LLM, then verify the quotes | ✅ Built (model: Gemini 2.5 Flash) |
 | 3 | Derived signals, peers, badges, quarter files | ✅ Built (badges hand-checked for 3 test chains) |
 | 4 | Company Health from XBRL | ✅ Built (hand-checked for 3 test chains) |
-| 5 | Full universe and backfill | — |
+| 5 | Full universe and backfill | 🚧 Watch list + universe test report built; backfill next |
 | 6 | Website | — |
 | 7 | Weekly automation | — |
 

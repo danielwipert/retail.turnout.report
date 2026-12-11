@@ -265,3 +265,23 @@ Both models also read TXRH 2026-09-29 store count as **737** (all company restau
 - TXRH stopped tagging an interest expense after 2025 (it reports net interest income) and drew $50M of debt in 2026, so `interest_coverage_ttm` is null rather than `"no_debt"`.
 - FND stopped tagging `InterestExpenseNonoperating` after FY2026-Q1, so coverage is null for the last two quarters.
 - Neither changes a grade (Strong needs revenue, operating margin and FCF only). If coverage matters for the site, a per-ticker override in `data/xbrl_overrides.json` can add a net-interest tag; revisit in Phase 5 across all chains.
+
+---
+
+## Phase 5, step 1: Watch list through compute + universe test report · 2026-12-11
+
+**Delivered**
+- **Watch-list chains** go through compute: `data/history/{TICKER}.json` keeps comp %, traffic and ticket direction (`up` / `down` / `flat`, anything else ignored) with their quotes, plus the full Company Health block. No vitals signals, peer comparison or badge (spec 3.2). Quarter files fill `watch_list` in the spec 8.1 shape. Watch-list comps are not part of the peer medians.
+- **Universe test report**, `data/universe_report.md`, rebuilt on every compute run, with totals in the run summary. Per chain, its last 4 extracted quarters against the inclusion rule. Verdicts: pass / pending review / fail / not enough quarters, with the reason and a quarter-by-quarter grid. It notes when a chain fails only in fiscal Q4, when a failing core chain would pass the watch-list rule, and ○ chains still to confirm. It never moves chains; that's a decision.
+- The `tickers` box in **fetch filings** and **extract numbers** accepts group names (`limited_service`, `full_service`, `mass_club_value`, `home_specialty`), so the backfill can run one group at a time.
+- 12 new tests (114 total).
+
+**Refinements to the spec**
+
+| # | Spec said | Built as | Why |
+|---|---|---|---|
+| B-31 | Core rule: ticket % or price/mix % reported | A ticket worked out as comp − traffic doesn't count toward the rule | The rule is about what the company reports. |
+| B-32 | Watch rule: traffic and/or ticket direction | Either direction stated (in words or numbers) passes that quarter | Matches "and/or". |
+| B-33 | (silent) Promotion test for watch-list chains | Not tested yet: watch-list chains are only asked for comp + directions, so the report can't see a numeric traffic. | Promotion needs the core fields; revisit at the January re-check. |
+
+**First finding (before the full run):** TXRH and FND fail the core rule only because of fiscal Q4. Both report traffic in their **10-Q** tables, and the 10-K shows the full year, not Q4 on its own, so a Q4 traffic number never appears in an SEC filing. WMT reports traffic in its press release, so its Q4 is fine. Likely to affect many chains: decide after the full run (new open item O-9).
