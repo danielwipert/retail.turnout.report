@@ -1,0 +1,46 @@
+{
+  "ticker": "WEN",
+  "tier": "watch",
+  "period_end": "2026-03-29",
+  "periodic_accession": "0000030697-26-000060",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/30697/000003069726000060/wen-20260329.htm",
+  "earnings_8k_accession": "0001193125-26-213270",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/30697/000119312526213270/d70702dex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:44:34+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -6.8,
+      "quote": "Global same-restaurant sales decreased 6.8%, U.S. same-restaurant sales decreased 7.8% and international same-restaurant sales decreased 0.4% compared with the first quarter of 2025;",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Company-operated same-restaurant sales during the first quarter of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "Company-operated same-restaurant sales during the first quarter of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 36392,
+    "completion_tokens": 3104,
+    "cost_usd": 0.011908722,
+    "calls": 2
+  }
+}

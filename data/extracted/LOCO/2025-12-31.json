@@ -1,0 +1,69 @@
+{
+  "ticker": "LOCO",
+  "tier": "core",
+  "period_end": "2025-12-31",
+  "periodic_accession": "0001606366-26-000017",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1606366/000160636626000017/loco-20251231x10k.htm",
+  "earnings_8k_accession": "0001606366-26-000012",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1606366/000160636626000012/loco-20260312xex99d1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:26:35+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.1,
+      "quote": "System-wide comparable restaurant sales (1) increased by 2.1%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -2.1,
+      "quote": "Comparable restaurant sales decreased 2.1% for the fourth quarter of 2024.",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "full_text",
+      "review_issue": 24
+    },
+    "comp_ticket_pct": {
+      "value": 5.4,
+      "quote": "The increase in comparable restaurant sales was driven by a 5.4% increase in average check, partially offset by a 2.7% decrease in transactions.",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "full_text",
+      "review_issue": 25
+    },
+    "ending_units": {
+      "value": 503,
+      "quote": "Restaurants at end of period | 503 | 498 | 495",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 17.5,
+      "quote": "Restaurant contribution was $17.9 million, or 17.5% of company-operated restaurant revenue, compared to $16.0 million, or 16.7% of company-operated restaurant revenue in the fourth quarter of 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 34559,
+    "completion_tokens": 4290,
+    "cost_usd": 0.00640809,
+    "calls": 2
+  }
+}

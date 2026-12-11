@@ -1,0 +1,63 @@
+{
+  "ticker": "BROS",
+  "tier": "core",
+  "period_end": "2024-12-31",
+  "periodic_accession": "0001866581-25-000048",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658125000048/bros-20241231.htm",
+  "earnings_8k_accession": "0001866581-25-000035",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1866581/000186658125000035/a2024-q4_ex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:25:23+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Systemwide same shop sales 3, 4 | 6.9 | % | 5.0 | % | 5.3 | % | 2.8 | %",
+      "source": "press_release",
+      "value": 6.9,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "Transactions | 2.3 | % | (0.4) | % | (0.1) | % | (4.5) | %",
+      "source": "press_release",
+      "value": 2.3,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "Ticket | 4.6 | % | 5.4 | % | 5.4 | % | 7.3 | %",
+      "source": "press_release",
+      "value": 4.6,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 982,
+      "quote": "As of December 31, 2024, we had 982 shops, of which 670 were company-operated and 312 were franchise, across 18 states as shown in the graphic below.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "margin_pct": {
+      "quote": "In the fourth quarter of 2024, company-operated shop contribution margin, which includes 110 bps of pre-opening costs, was 28.9%, a year-over-year increase of 240 bps.",
+      "source": "press_release",
+      "value": 28.9,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35697,
+    "completion_tokens": 6754,
+    "cost_usd": 0.009761958,
+    "calls": 2
+  }
+}

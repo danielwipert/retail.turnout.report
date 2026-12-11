@@ -1,0 +1,47 @@
+{
+  "ticker": "MCD",
+  "tier": "watch",
+  "period_end": "2025-12-31",
+  "periodic_accession": "0000063908-26-000035",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+  "earnings_8k_accession": "0000063908-26-000032",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390826000032/exhibit991-12312025.htm",
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390826000032/exhibit992-12312025.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:41:56+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 5.7,
+      "quote": "Global comparable sales in the fourth quarter increased 5.7%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "up",
+      "quote": "Global comparable sales in the fourth quarter increased 5.7%, with positive global comparable guest counts and strong comparable sales growth across all segments",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 46994,
+    "completion_tokens": 1046,
+    "cost_usd": 0.005623574,
+    "calls": 2
+  }
+}

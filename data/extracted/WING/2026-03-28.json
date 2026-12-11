@@ -1,0 +1,46 @@
+{
+  "ticker": "WING",
+  "tier": "watch",
+  "period_end": "2026-03-28",
+  "periodic_accession": "0001636222-26-000017",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622226000017/wing-20260328.htm",
+  "earnings_8k_accession": "0001636222-26-000015",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1636222/000163622226000015/a991wingearningsrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:56:54+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -8.7,
+      "quote": "Domestic same store sales decreased 8.7% vs. Q1 2025",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Royalty revenue, franchise fees and other increased $8.7 million, of which $12.2 million was due to net new franchise development and $3.4 million related to an increase in vendor rebates, partially offset by a decrease of $5.9 million due to an 8.7% decline in domestic same store sales contributed by lower transaction volumes, reflecting continued pressure on consumer spending.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 34007,
+    "completion_tokens": 1590,
+    "cost_usd": 0.0060406743999999995,
+    "calls": 2
+  }
+}

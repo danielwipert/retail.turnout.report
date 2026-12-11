@@ -1,0 +1,67 @@
+{
+  "ticker": "SHAK",
+  "tier": "core",
+  "period_end": "2025-12-31",
+  "periodic_accession": "0001620533-26-000018",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000018/shak-20251231.htm",
+  "earnings_8k_accession": "0001620533-26-000013",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000013/shak-20260226_exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000013/a4q25shareholderletter.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:28:49+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.1,
+      "quote": "Same-Shack sales up 2.1% versus 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 0.5,
+      "quote": "We delivered 0.5% positive traffic growth and 1.6% price/mix.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "comp_ticket_pct": {
+      "value": 1.6,
+      "quote": "We delivered 0.5% positive traffic growth and 1.6% price/mix.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "ending_units": {
+      "value": 373,
+      "quote": "As of December 31, 2025 we had 373 Company-operated Shacks.",
+      "source": "periodic",
+      "status": "flagged",
+      "reasons": [
+        "count_word_missing"
+      ],
+      "pass": "snippets",
+      "review_issue": 37
+    },
+    "margin_pct": {
+      "value": 22.7,
+      "quote": "Restaurant-level profit(1) of $87.4 million, or 22.7% of Shack sales.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 45372,
+    "completion_tokens": 2930,
+    "cost_usd": 0.006509074399999999,
+    "calls": 2
+  }
+}

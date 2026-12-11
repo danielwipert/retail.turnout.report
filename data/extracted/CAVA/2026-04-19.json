@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2026-04-19",
+  "periodic_accession": "0001628280-26-036625",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828026036625/cava-20260419.htm",
+  "earnings_8k_accession": "0001628280-26-036461",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000162828026036461/earningsrelease2026q1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:35+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Same Restaurant Sales increased 9.7%, including Guest Traffic growth of 6.8%.",
+      "source": "press_release",
+      "value": 9.7,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "Same Restaurant Sales increased 6.8% from Guest Traffic and 2.9% from menu price and product mix.",
+      "source": "press_release",
+      "value": 6.8,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "Same Restaurant Sales increased 6.8% from Guest Traffic and 2.9% from menu price and product mix.",
+      "source": "press_release",
+      "value": 2.9,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "quote": "CAVA Restaurants, end of period | 459 | 439 | 415 | 398 | 382",
+      "source": "press_release",
+      "value": 459,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "quote": "CAVA Restaurant-Level Profit Margin | 25.1 | % | 21.4 | % | 24.6 | % | 26.3 | % | 25.1 | %",
+      "source": "press_release",
+      "value": 25.1,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 8845,
+    "completion_tokens": 1075,
+    "cost_usd": 0.002333732,
+    "calls": 1
+  }
+}

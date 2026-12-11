@@ -1,0 +1,63 @@
+{
+  "ticker": "SG",
+  "tier": "core",
+  "period_end": "2025-03-30",
+  "periodic_accession": "0001628280-25-023817",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025023817/sg-20250330.htm",
+  "earnings_8k_accession": "0001628280-25-023827",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1477815/000162828025023827/q125sweetgreenearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:38:47+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -3.1,
+      "quote": "Same-Store Sales change of (3.1%), versus Same-Store Sales change of 5.0% in the prior year period.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -6.5,
+      "quote": "resulting in a negative Same-Store Sales Change of 3.1%, reflecting a 6.5% decrease in traffic and product mix, partially offset by a 3.4% benefit from menu price increases that were implemented subsequent to the thirteen weeks ended March 31, 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3.4,
+      "quote": "resulting in a negative Same-Store Sales Change of 3.1%, reflecting a 6.5% decrease in traffic and product mix, partially offset by a 3.4% benefit from menu price increases that were implemented subsequent to the thirteen weeks ended March 31, 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 251,
+      "quote": "As of March 30, 2025, the Company owned and operated 251 restaurants in 22 states and Washington, D.C.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 17.9,
+      "quote": "Restaurant-Level Profit Margin | 17.9 | % | 18.1 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9908,
+    "completion_tokens": 2366,
+    "cost_usd": 0.005621676,
+    "calls": 1
+  }
+}

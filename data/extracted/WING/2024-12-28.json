@@ -1,0 +1,46 @@
+{
+  "ticker": "WING",
+  "tier": "watch",
+  "period_end": "2024-12-28",
+  "periodic_accession": "0001636222-25-000008",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622225000008/wing-20241228.htm",
+  "earnings_8k_accession": "0001636222-25-000004",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1636222/000163622225000004/a991wingq42024earningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:58:39+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 10.1,
+      "quote": "Domestic same store sales increased 10.1%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 31517,
+    "completion_tokens": 2085,
+    "cost_usd": 0.001558247,
+    "calls": 2
+  }
+}

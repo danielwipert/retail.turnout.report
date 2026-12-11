@@ -1,0 +1,47 @@
+{
+  "ticker": "MCD",
+  "tier": "watch",
+  "period_end": "2025-03-31",
+  "periodic_accession": "0000063908-25-000025",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000025/mcd-20250331.htm",
+  "earnings_8k_accession": "0000063908-25-000021",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390825000021/exhibit991-33125xq1.htm",
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390825000021/exhibit992-33125xq1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:42:17+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -1.0,
+      "quote": "Global comparable sales decreased 1.0%, impacted by the comparison to Leap Day in the prior year:",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 44737,
+    "completion_tokens": 1039,
+    "cost_usd": 0.005494166,
+    "calls": 2
+  }
+}

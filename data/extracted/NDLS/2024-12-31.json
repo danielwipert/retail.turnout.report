@@ -1,0 +1,46 @@
+{
+  "ticker": "NDLS",
+  "tier": "watch",
+  "period_end": "2024-12-31",
+  "periodic_accession": "0001275158-25-000016",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1275158/000127515825000016/ndls-20241231.htm",
+  "earnings_8k_accession": "0001275158-25-000013",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1275158/000127515825000013/a2024q4ex991earningsrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T23:02:14+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 0.8,
+      "quote": "Comparable restaurant sales increased 0.8% system-wide, including a 0.5% increase for company-owned restaurants and a 1.9% increase for franchise restaurants.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 30687,
+    "completion_tokens": 4190,
+    "cost_usd": 0.008651061,
+    "calls": 2
+  }
+}

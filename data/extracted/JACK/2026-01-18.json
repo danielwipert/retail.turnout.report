@@ -1,0 +1,46 @@
+{
+  "ticker": "JACK",
+  "tier": "watch",
+  "period_end": "2026-01-18",
+  "periodic_accession": "0000807882-26-000042",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000042/jack-20260118.htm",
+  "earnings_8k_accession": "0000807882-26-000039",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/807882/000080788226000039/ex991-q126earningsrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:53:52+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -6.7,
+      "quote": "Jack in the Box same-store sales of (6.7%)",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Sales performance resulted from a decline in transactions and mix, partially offset by an increase in price.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35992,
+    "completion_tokens": 5454,
+    "cost_usd": 0.0035825192000000002,
+    "calls": 2
+  }
+}

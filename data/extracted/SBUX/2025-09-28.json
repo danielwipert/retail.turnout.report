@@ -1,0 +1,62 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2025-09-28",
+  "periodic_accession": "0000829224-25-000114",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/sbux-20250928.htm",
+  "earnings_8k_accession": "0000829224-25-000074",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:18:47+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 0,
+      "quote": "Change in Comparable Store Sales (1) | 0% | (6)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -1,
+      "quote": "Change in Transactions | (1)% | (10)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1,
+      "quote": "Change in Ticket | 1% | 4%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 18311,
+      "quote": "Store Count (2) | 18,311 | 18,424 | (1)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 38690,
+    "completion_tokens": 6304,
+    "cost_usd": 0.0080451744,
+    "calls": 2
+  }
+}

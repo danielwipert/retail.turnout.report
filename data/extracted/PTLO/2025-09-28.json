@@ -1,0 +1,64 @@
+{
+  "ticker": "PTLO",
+  "tier": "core",
+  "period_end": "2025-09-28",
+  "periodic_accession": "0001871509-25-000152",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000152/ptlo-20250928.htm",
+  "earnings_8k_accession": "0001871509-25-000151",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000151/exhibit991earningsrelease9.htm",
+    "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000151/exhibit992ptloq32025earn.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:34:00+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -0.8,
+      "quote": "Same-restaurant sales decreased 0.8%, or $1.2 million in the quarter.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -2.2,
+      "quote": "The same-restaurant sales decline was attributable to a 2.2% decrease in transactions, partially offset by an increase in average check of 1.4%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.4,
+      "quote": "The same-restaurant sales decline was attributable to a 2.2% decrease in transactions, partially offset by an increase in average check of 1.4%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 98,
+      "quote": "Total Restaurants (a) | 98 | 88 | 98 | 88",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 20.2,
+      "quote": "Restaurant-Level Adjusted EBITDA Margin (b) | 20.2 | % | 23.5 | % | 21.6% | 23.4%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "adjusted"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 13114,
+    "completion_tokens": 1094,
+    "cost_usd": 0.000714852,
+    "calls": 1
+  }
+}

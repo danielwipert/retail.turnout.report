@@ -1,0 +1,46 @@
+{
+  "ticker": "DPZ",
+  "tier": "watch",
+  "period_end": "2026-03-22",
+  "periodic_accession": "0001286681-26-000025",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000025/dpz-20260322.htm",
+  "earnings_8k_accession": "0001286681-26-000024",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000024/dpz-ex99_1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:49:43+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 0.9,
+      "quote": "U.S. stores | + 0.9% | (0.5%)",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 37234,
+    "completion_tokens": 3506,
+    "cost_usd": 0.004799876,
+    "calls": 2
+  }
+}

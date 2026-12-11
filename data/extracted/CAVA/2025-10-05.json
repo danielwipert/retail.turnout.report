@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2025-10-05",
+  "periodic_accession": "0001628280-25-049080",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828025049080/cava-20251005.htm",
+  "earnings_8k_accession": "0001628280-25-048864",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000162828025048864/earningsrelease2025q3.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:59+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 1.9,
+      "quote": "CAVA Same Restaurant Sales Growth of 1.9%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 415,
+      "quote": "Net New CAVA Restaurant Openings of 17, bringing total CAVA Restaurants to 415, a 17.9% increase in total CAVA Restaurants year over year.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 24.6,
+      "quote": "CAVA Restaurant-Level Profit Margin was 24.6% compared with 25.6% in the third quarter of fiscal 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 39072,
+    "completion_tokens": 3205,
+    "cost_usd": 0.0072307312,
+    "calls": 2
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "WEN",
+  "tier": "watch",
+  "period_end": "2026-09-27",
+  "periodic_accession": "0000030697-26-000179",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/30697/000003069726000179/wen-20260927.htm",
+  "earnings_8k_accession": "0001193125-26-448548",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/30697/000119312526448548/d129346dex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:42:44+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -5.2,
+      "quote": "Global same-restaurant sales decreased 5.2%, U.S. same-restaurant sales decreased 5.7% and international same-restaurant sales decreased 2.2% compared with the third quarter of 2025;",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Company-operated same-restaurant sales during the third quarter and the first nine months of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "Company-operated same-restaurant sales during the third quarter and the first nine months of 2026 decreased due to a decrease in traffic, partially offset by higher average check.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9071,
+    "completion_tokens": 3783,
+    "cost_usd": 0.00208397,
+    "calls": 1
+  }
+}

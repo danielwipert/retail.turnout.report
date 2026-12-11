@@ -1,0 +1,63 @@
+{
+  "ticker": "SG",
+  "tier": "core",
+  "period_end": "2025-12-28",
+  "periodic_accession": "0001628280-26-012520",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012520/sg-20251228.htm",
+  "earnings_8k_accession": "0001628280-26-012331",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012331/q425sweetgreenearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:37:18+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Same-Store Sales Change of (11.5)%, versus 4.4%.",
+      "source": "press_release",
+      "value": -11.5,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": null,
+      "source": null,
+      "value": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": null,
+      "source": null,
+      "value": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "quote": "We opened 35 and 25 Net New Restaurants in fiscal years 2025 and 2024, respectively, bringing our total count as of December 28, 2025 to 281 restaurants in 24 states and Washington, D.C.",
+      "source": "periodic",
+      "value": 281,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "quote": "Restaurant-Level Profit(2) was $16.2 million and Restaurant-Level Profit Margin(2) was 10.4%, versus $28.0 million and 17.4%.",
+      "source": "press_release",
+      "value": 10.4,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 34396,
+    "completion_tokens": 4972,
+    "cost_usd": 0.002994077,
+    "calls": 2
+  }
+}

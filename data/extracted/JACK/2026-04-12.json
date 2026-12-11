@@ -1,0 +1,47 @@
+{
+  "ticker": "JACK",
+  "tier": "watch",
+  "period_end": "2026-04-12",
+  "periodic_accession": "0000807882-26-000067",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000067/jack-20260412.htm",
+  "earnings_8k_accession": "0000807882-26-000066",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/807882/000080788226000066/ex991-q226earningsrelease.htm",
+    "https://www.sec.gov/Archives/edgar/data/807882/000080788226000066/ex992-pressreleasexceoanno.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:52:46+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -3.8,
+      "quote": "Same-store sales decreased 3.8% in the second quarter, comprised of franchise same-store sales decline of 3.9% and company-owned same-store sales decline of 2.8%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Sales performance resulted primarily from a decline in transactions, partially offset by an increase in price.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "Sales performance resulted primarily from a decline in transactions, partially offset by an increase in price.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 7071,
+    "completion_tokens": 963,
+    "cost_usd": 0.00121997,
+    "calls": 1
+  }
+}

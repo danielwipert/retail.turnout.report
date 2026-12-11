@@ -1,0 +1,63 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2026-06-28",
+  "periodic_accession": "0000829224-26-000130",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000130/sbux-20260628.htm",
+  "earnings_8k_accession": "0000829224-26-000129",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:17:44+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 8.1,
+      "quote": "Change in Comparable Store Sales (1) | 8.1% | (1.9)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 4.5,
+      "quote": "Change in Transactions | 4.5% | (3.3)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3.5,
+      "quote": "Change in Ticket | 3.5% | 1.4%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 18371,
+      "quote": "Store Count | 18,371 | 18,734 | (2)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 13.6,
+      "quote": "Operating Margin | 13.6% | 13.3% | 30 bps",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 45604,
+    "completion_tokens": 4247,
+    "cost_usd": 0.006457344,
+    "calls": 2
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2026-10-04",
+  "periodic_accession": "0001628280-26-070344",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828026070344/cava-20261004.htm",
+  "earnings_8k_accession": "0001628280-26-070159",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000162828026070159/earningsrelease2026q3.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:24+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 3.1,
+      "quote": "Same Restaurant Sales increased 3.1%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 0.1,
+      "quote": "In addition, the increase in CAVA Revenue was driven by an increase in Same Restaurant Sales of 3.1%, which consisted of a 3.0% increase from menu price and product mix and a 0.1% increase from Guest Traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3.0,
+      "quote": "In addition, the increase in CAVA Revenue was driven by an increase in Same Restaurant Sales of 3.1%, which consisted of a 3.0% increase from menu price and product mix and a 0.1% increase from Guest Traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 500,
+      "quote": "CAVA Restaurants, end of period | 500 | 476 | 459 | 439 | 415",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 23.4,
+      "quote": "CAVA Restaurant-Level Profit Margin was 23.4%, a decrease of 120 basis points compared to the third quarter of fiscal 2025.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 10635,
+    "completion_tokens": 987,
+    "cost_usd": 0.00172609,
+    "calls": 1
+  }
+}

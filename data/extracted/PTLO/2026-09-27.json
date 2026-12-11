@@ -1,0 +1,63 @@
+{
+  "ticker": "PTLO",
+  "tier": "core",
+  "period_end": "2026-09-27",
+  "periodic_accession": "0001871509-26-000071",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1871509/000187150926000071/ptlo-20260927.htm",
+  "earnings_8k_accession": "0001871509-26-000070",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1871509/000187150926000070/exhibit991earningsrelease9.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:29:32+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 1.4,
+      "quote": "Same-restaurant sales increased 1.4%, or $2.4 million, in the quarter.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -0.7,
+      "quote": "The same-restaurant sales increase was attributable to an increase in average check of 2.1%, partially offset by a decrease in transactions of 0.7%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 2.1,
+      "quote": "The same-restaurant sales increase was attributable to an increase in average check of 2.1%, partially offset by a decrease in transactions of 0.7%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 109,
+      "quote": "Total Restaurants (a) | 109 | 98 | 109 | 98",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 20.7,
+      "quote": "Restaurant-Level Adjusted EBITDA Margin (b) | 20.7 | % | 20.2 | % | 20.5 | % | 21.6 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "adjusted"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 10075,
+    "completion_tokens": 3515,
+    "cost_usd": 0.00442814,
+    "calls": 1
+  }
+}

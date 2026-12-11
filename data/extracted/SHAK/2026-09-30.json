@@ -1,0 +1,67 @@
+{
+  "ticker": "SHAK",
+  "tier": "core",
+  "period_end": "2026-09-30",
+  "periodic_accession": "0001620533-26-000041",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000041/shak-20260930.htm",
+  "earnings_8k_accession": "0001620533-26-000040",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000040/shak-20261105_exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053326000040/a3q26shareholderletter.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:27:49+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.5,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 30, 2026 increased 2.5% compared to the same period last year, driven by a 1.7% increase in price mix and a 0.8% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 0.8,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 30, 2026 increased 2.5% compared to the same period last year, driven by a 1.7% increase in price mix and a 0.8% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.7,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 30, 2026 increased 2.5% compared to the same period last year, driven by a 1.7% increase in price mix and a 0.8% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 427,
+      "quote": "As of September 30, 2026, there were 738 Shacks in operation system wide, of which 427 were Company-operated Shacks and 311 were licensed Shacks.",
+      "source": "periodic",
+      "status": "flagged",
+      "reasons": [
+        "count_word_missing"
+      ],
+      "pass": "snippets",
+      "review_issue": 40
+    },
+    "margin_pct": {
+      "value": 22.5,
+      "quote": "Restaurant-level profit(1) of $91.7 million, or 22.5% of Shack sales.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 6943,
+    "completion_tokens": 872,
+    "cost_usd": 0.0013034952,
+    "calls": 1
+  }
+}

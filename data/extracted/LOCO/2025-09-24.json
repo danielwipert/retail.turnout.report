@@ -1,0 +1,63 @@
+{
+  "ticker": "LOCO",
+  "tier": "core",
+  "period_end": "2025-09-24",
+  "periodic_accession": "0001606366-25-000050",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1606366/000160636625000050/loco-20250924x10q.htm",
+  "earnings_8k_accession": "0001606366-25-000047",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1606366/000160636625000047/loco-20251030xex99d1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:27:10+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -0.8,
+      "quote": "System-wide comparable restaurant sales (1) decreased by 0.8%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 498,
+      "quote": "Restaurants at end of period | 498 | 498 | 495 | 490",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 18.3,
+      "quote": "Restaurant contribution was $18.5 million, or 18.3% of company-operated restaurant revenue, compared to $16.9 million, or 16.7% of company-operated restaurant revenue in the third quarter of 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 39166,
+    "completion_tokens": 3724,
+    "cost_usd": 0.005332178,
+    "calls": 2
+  }
+}

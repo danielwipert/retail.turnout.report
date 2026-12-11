@@ -1,0 +1,46 @@
+{
+  "ticker": "WEN",
+  "tier": "watch",
+  "period_end": "2025-03-30",
+  "periodic_accession": "0000030697-25-000006",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/30697/000003069725000006/wen-20250330.htm",
+  "earnings_8k_accession": "0001193125-25-110586",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/30697/000119312525110586/d884376dex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:47:48+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -2.1,
+      "quote": "Global same-restaurant sales decreased 2.1%, U.S. same-restaurant sales decreased 2.8% and international same-restaurant sales increased 2.3% compared with the first quarter of 2024.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35310,
+    "completion_tokens": 5175,
+    "cost_usd": 0.0020610769999999997,
+    "calls": 2
+  }
+}

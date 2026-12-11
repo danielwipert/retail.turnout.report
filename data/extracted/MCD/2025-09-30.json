@@ -1,0 +1,47 @@
+{
+  "ticker": "MCD",
+  "tier": "watch",
+  "period_end": "2025-09-30",
+  "periodic_accession": "0000063908-25-000059",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000059/mcd-20250930.htm",
+  "earnings_8k_accession": "0000063908-25-000057",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390825000057/exhibit991-9302025.htm",
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390825000057/exhibit992-9302025.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:42:04+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 3.6,
+      "quote": "Global comparable sales increased 3.6%:",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 49084,
+    "completion_tokens": 1670,
+    "cost_usd": 0.007737274400000001,
+    "calls": 2
+  }
+}

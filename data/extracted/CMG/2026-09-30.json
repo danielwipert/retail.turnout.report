@@ -1,0 +1,63 @@
+{
+  "ticker": "CMG",
+  "tier": "core",
+  "period_end": "2026-09-30",
+  "periodic_accession": "0001058090-26-000104",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000104/cmg-20260930.htm",
+  "earnings_8k_accession": "0001058090-26-000103",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000103/cmg-20261028xex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:39:16+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.1,
+      "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 0.8,
+      "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.3,
+      "quote": "Comparable restaurant sales increased 2.1%, including a 1.3% increase in average check and a 0.8% increase in transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 4146,
+      "quote": "As of September 30, 2026, we owned 4,146 Chipotle restaurants throughout the United States and 121 international Chipotle restaurants.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 23.3,
+      "quote": "Restaurant level operating margin | $ | 768,157 | 23.3 | % | $ | 735,583 | 24.5 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 8104,
+    "completion_tokens": 1285,
+    "cost_usd": 0.0015591744,
+    "calls": 1
+  }
+}

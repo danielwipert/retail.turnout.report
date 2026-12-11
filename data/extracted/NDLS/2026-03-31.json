@@ -1,0 +1,46 @@
+{
+  "ticker": "NDLS",
+  "tier": "watch",
+  "period_end": "2026-03-31",
+  "periodic_accession": "0001275158-26-000037",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1275158/000127515826000037/ndls-20260331.htm",
+  "earnings_8k_accession": "0001275158-26-000036",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1275158/000127515826000036/a2026q1ex991pressrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T23:00:52+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 9.1,
+      "quote": "System-wide comparable restaurant sales increased 9.1% in the first quarter of 2026 compared to the same period of 2025, comprised of a 9.4% increase at company-owned restaurants and an 8.0% increase at franchise-owned restaurants.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "up",
+      "quote": "All of this has translated into a better overall guest experience as evidenced by a sequential improvement in our guest satisfaction scores, sustained traffic growth, increased engagement with new guests and existing guests, and more profitable in-restaurant performance.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "Our first quarter 2026 cost of sales benefited from an increase in menu prices and reduced food waste related to new menu items, which offset the impact of inflation.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9973,
+    "completion_tokens": 3128,
+    "cost_usd": 0.002879699,
+    "calls": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2024-12-29",
+  "periodic_accession": "0001628280-25-007882",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828025007882/cava-20241229.htm",
+  "earnings_8k_accession": "0001628280-25-007750",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000162828025007750/earningsrelease2024q4.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:41:22+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 21.2,
+      "quote": "CAVA Same Restaurant Sales Growth 1 | 21.2 | % | 18.1 | % | 14.4 | % | 2.3 | % | 11.4 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 15.6,
+      "quote": "CAVA Same Restaurant Sales Growth consists of 15.6% from guest traffic and 5.6% from menu price and product mix.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 5.6,
+      "quote": "CAVA Same Restaurant Sales Growth consists of 15.6% from guest traffic and 5.6% from menu price and product mix.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 367,
+      "quote": "CAVA Restaurants, end of period | 367 | 352 | 341 | 323 | 309",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 22.4,
+      "quote": "CAVA Restaurant-Level Profit Margin was 22.4%, an increase of 50 basis points excluding the benefit of the 53rd week in fiscal 2023.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 3508,
+    "cost_usd": 0.0043284528,
+    "calls": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "PZZA",
+  "tier": "watch",
+  "period_end": "2025-06-29",
+  "periodic_accession": "0001628280-25-038569",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/901491/000162828025038569/pzza-20250629.htm",
+  "earnings_8k_accession": "0001628280-25-038567",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/901491/000162828025038567/pzza-62925xpressrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:59:26+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 1.6,
+      "quote": "Total comparable sales growth (decline) | 1.6% | (2.7)% | 0.1% | (2.4)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "up",
+      "quote": "We returned to comparable sales growth in North America and achieved strong sales growth internationally, driven by transaction gains as we win more customer visits with a focus on our core pizza business,\" said Todd Penegor, President and CEO.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": "down",
+      "quote": "Though the lower redemption threshold slightly decreased our overall ticket size during the quarter, we are pleased with the response to the lower redemption threshold, which has activated our members at higher rates to help drive transactions and frequency.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9694,
+    "completion_tokens": 2478,
+    "cost_usd": 0.002868576,
+    "calls": 1
+  }
+}

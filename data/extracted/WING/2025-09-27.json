@@ -1,0 +1,46 @@
+{
+  "ticker": "WING",
+  "tier": "watch",
+  "period_end": "2025-09-27",
+  "periodic_accession": "0001636222-25-000110",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1636222/000163622225000110/wing-20250927.htm",
+  "earnings_8k_accession": "0001636222-25-000107",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1636222/000163622225000107/a991wingq32025earningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:57:27+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Domestic same store sales decreased 5.6%",
+      "source": "press_release",
+      "value": -5.6,
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35511,
+    "completion_tokens": 3680,
+    "cost_usd": 0.00410259,
+    "calls": 2
+  }
+}

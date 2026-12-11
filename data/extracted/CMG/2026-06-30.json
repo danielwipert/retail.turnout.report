@@ -1,0 +1,63 @@
+{
+  "ticker": "CMG",
+  "tier": "core",
+  "period_end": "2026-06-30",
+  "periodic_accession": "0001058090-26-000066",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000066/cmg-20260630.htm",
+  "earnings_8k_accession": "0001058090-26-000063",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000063/cmg-20260729xex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:39:31+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.2,
+      "quote": "Comparable restaurant sales increased 2.2%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 1.0,
+      "quote": "The increase is attributable to a 1.2% increase in average check and a 1.0% increase in transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.2,
+      "quote": "The increase is attributable to a 1.2% increase in average check and a 1.0% increase in transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 25.2,
+      "quote": "Restaurant level operating margin1 was 25.2%, a decrease from 27.4%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35614,
+    "completion_tokens": 4320,
+    "cost_usd": 0.004957002,
+    "calls": 2
+  }
+}

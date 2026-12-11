@@ -1,0 +1,62 @@
+{
+  "ticker": "BROS",
+  "tier": "core",
+  "period_end": "2026-09-30",
+  "periodic_accession": "0001866581-26-000180",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000180/bros-20260930.htm",
+  "earnings_8k_accession": "0001866581-26-000178",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000178/a2026-q3_ex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:20:53+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 4.4,
+      "quote": "Systemwide same shop sales increased 4.4% and systemwide same shop customer visits increased 0.4% relative to the same period in 2025.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 0.4,
+      "quote": "Systemwide same shop sales increased 4.4% and systemwide same shop customer visits increased 0.4% relative to the same period in 2025.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 4.0,
+      "quote": "Ticket | 4.0 | % | 1.0 | % | 3.8 | % | 2.3 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 1273,
+      "quote": "As of September 30, 2026, there were 1,273 shops in operation in 27 U.S. states, of which 960 were company-operated and 313 were franchised.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 37672,
+    "completion_tokens": 3703,
+    "cost_usd": 0.01319914,
+    "calls": 2
+  }
+}

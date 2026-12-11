@@ -1,0 +1,65 @@
+{
+  "ticker": "SG",
+  "tier": "core",
+  "period_end": "2026-06-28",
+  "periodic_accession": "0001628280-26-054522",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026054522/sg-20260628.htm",
+  "earnings_8k_accession": "0001628280-26-054324",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1477815/000162828026054324/q226sweetgreenearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:35:56+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -6.2,
+      "quote": "Same-Store Sales Change of (6.2%), versus (7.6%).",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -2.0,
+      "quote": "The increase in revenue was partially offset by a decrease in Comparable Restaurant Base revenue of $11.2 million, resulting in a negative Same-Store Sales Change of 6.2%, reflecting a 2.0% decrease in traffic and a 4.2% decrease in product mix.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": -4.2,
+      "quote": null,
+      "source": null,
+      "status": "derived",
+      "reasons": [
+        "ticket = comp - traffic"
+      ],
+      "pass": "derived"
+    },
+    "ending_units": {
+      "value": 287,
+      "quote": "As of June 28, 2026, the Company owned and operated 287 restaurants in 24 states and Washington, D.C.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 13.1,
+      "quote": "Restaurant-Level Profit Margin | 13.1 | % | 18.9 | % | 11.7 | % | 18.4 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 38811,
+    "completion_tokens": 4961,
+    "cost_usd": 0.007970162499999999,
+    "calls": 2
+  }
+}

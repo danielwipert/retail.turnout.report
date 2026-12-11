@@ -1,0 +1,46 @@
+{
+  "ticker": "JACK",
+  "tier": "watch",
+  "period_end": "2026-09-27",
+  "periodic_accession": "0000807882-26-000110",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788226000110/jack-20260927.htm",
+  "earnings_8k_accession": "0000807882-26-000109",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/807882/000080788226000109/ex991-q426earningsrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:52:36+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 1.2,
+      "quote": "Same-store sales increased 1.2% in the fourth quarter of 2026, comprised of an increase in company-operated same-store sales of 2.5% and an increase in franchise same-store sales of 1.1%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "Sales performance was driven by an increase in average check, partially offset by decreased transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "Sales performance was driven by an increase in average check, partially offset by decreased transactions.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 8026,
+    "completion_tokens": 615,
+    "cost_usd": 0.0015729,
+    "calls": 1
+  }
+}

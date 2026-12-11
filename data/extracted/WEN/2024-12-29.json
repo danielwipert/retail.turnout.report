@@ -1,0 +1,46 @@
+{
+  "ticker": "WEN",
+  "tier": "watch",
+  "period_end": "2024-12-29",
+  "periodic_accession": "0000030697-25-000003",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/30697/000003069725000003/wen-20241229.htm",
+  "earnings_8k_accession": "0001193125-25-025580",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/30697/000119312525025580/d869937dex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:48:09+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 4.3,
+      "quote": "Wendy\u2019s systemwide sales grew 5.4% in the fourth quarter, reaching $3.7 billion,* including\nsame-restaurant sales growth of 4.3%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 32661,
+    "completion_tokens": 5577,
+    "cost_usd": 0.007998913,
+    "calls": 2
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "NDLS",
+  "tier": "watch",
+  "period_end": "2026-06-30",
+  "periodic_accession": "0001275158-26-000049",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1275158/000127515826000049/ndls-20260630.htm",
+  "earnings_8k_accession": "0001275158-26-000047",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1275158/000127515826000047/a2026q2ex991pressrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T23:00:39+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 10.3,
+      "quote": "Comparable restaurant sales increased 10.3% system-wide, comprised of an 11.4% increase at company-owned restaurants and a 5.5% increase at franchise restaurants.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "up",
+      "quote": "Our second quarter sales continued a trend of seven consecutive fiscal quarters of positive comparable restaurant sales growth as well as strong traffic growth, which have both far exceeded the fast casual Black Box index for the last twelve months.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 38288,
+    "completion_tokens": 4345,
+    "cost_usd": 0.006872388,
+    "calls": 2
+  }
+}

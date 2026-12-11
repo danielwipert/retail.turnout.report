@@ -1,0 +1,65 @@
+{
+  "ticker": "SG",
+  "tier": "core",
+  "period_end": "2026-09-27",
+  "periodic_accession": "0001628280-26-071243",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071243/sg-20260927.htm",
+  "earnings_8k_accession": "0001628280-26-071064",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1477815/000162828026071064/q326sweetgreenearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:35:35+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -6.4,
+      "quote": "Same-Store Sales Change was (6.4)%, reflecting a 4.9% decrease in traffic and a 2.1% decrease in product mix, partially offset by a 0.6% benefit from menu price increases implemented during the current year period.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -4.9,
+      "quote": "Same-Store Sales Change was (6.4)%, reflecting a 4.9% decrease in traffic and a 2.1% decrease in product mix, partially offset by a 0.6% benefit from menu price increases implemented during the current year period.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": -1.5,
+      "quote": null,
+      "source": null,
+      "status": "derived",
+      "reasons": [
+        "ticket = comp - traffic"
+      ],
+      "pass": "derived"
+    },
+    "ending_units": {
+      "value": 290,
+      "quote": "As of September 27, 2026, the Company owned and operated 290 restaurants in 26 states and Washington, D.C.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 10.4,
+      "quote": "Restaurant-Level Profit(2) was $18.3 million and Restaurant-Level Profit Margin(2) was 10.4%, versus $22.5 million and 13.1%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 38700,
+    "completion_tokens": 4131,
+    "cost_usd": 0.004800815,
+    "calls": 2
+  }
+}

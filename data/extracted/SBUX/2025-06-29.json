@@ -1,0 +1,62 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2025-06-29",
+  "periodic_accession": "0000829224-25-000058",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000058/sbux-20250629.htm",
+  "earnings_8k_accession": "0000829224-25-000057",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922425000057/sbux-06292025xexhibit991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:20:07+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -2,
+      "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -3,
+      "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1,
+      "quote": "North America comparable store sales declined 2%, driven by a 3% decline in comparable transactions, partially offset by a 1% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 18734,
+      "quote": "Store Count | 18,734 | 18,198 | 3%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 42144,
+    "completion_tokens": 5559,
+    "cost_usd": 0.002535632,
+    "calls": 2
+  }
+}

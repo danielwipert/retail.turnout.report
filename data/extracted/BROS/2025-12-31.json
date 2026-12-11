@@ -1,0 +1,62 @@
+{
+  "ticker": "BROS",
+  "tier": "core",
+  "period_end": "2025-12-31",
+  "periodic_accession": "0001866581-26-000006",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000006/bros-20251231.htm",
+  "earnings_8k_accession": "0001866581-26-000003",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000003/a2025-q4_ex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:21:45+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 7.7,
+      "quote": "Systemwide same shop sales1 increased 7.7% and systemwide same shop transactions increased 5.4% relative to the same period in 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 5.4,
+      "quote": "Systemwide same shop sales1 increased 7.7% and systemwide same shop transactions increased 5.4% relative to the same period in 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 2.3,
+      "quote": "Ticket | 2.3 | % | 4.6 | % | 2.4 | % | 5.4 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 1136,
+      "quote": "Total shop count | 1,136 | 982 | 1,136 | 982",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "margin_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 34456,
+    "completion_tokens": 4478,
+    "cost_usd": 0.0064660224,
+    "calls": 2
+  }
+}

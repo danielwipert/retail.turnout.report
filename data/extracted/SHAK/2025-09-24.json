@@ -1,0 +1,67 @@
+{
+  "ticker": "SHAK",
+  "tier": "core",
+  "period_end": "2025-09-24",
+  "periodic_accession": "0001620533-25-000075",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000075/shak-20250924.htm",
+  "earnings_8k_accession": "0001620533-25-000072",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000072/shak-20251030_exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000072/a3q25shareholderletter-f.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:28:56+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 4.9,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 24, 2025 increased 4.9% compared to the same period last year, driven by a 3.6% increase in price mix and a 1.3% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": 1.3,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 24, 2025 increased 4.9% compared to the same period last year, driven by a 3.6% increase in price mix and a 1.3% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3.6,
+      "quote": "Same-Shack sales for the thirteen weeks ended September 24, 2025 increased 4.9% compared to the same period last year, driven by a 3.6% increase in price mix and a 1.3% increase in guest traffic.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 359,
+      "quote": "As of September 24, 2025, there were 630 Shacks in operation system wide, of which 359 were Company-operated Shacks and 271 were licensed Shacks.",
+      "source": "periodic",
+      "status": "flagged",
+      "reasons": [
+        "count_word_missing"
+      ],
+      "pass": "snippets",
+      "review_issue": 36
+    },
+    "margin_pct": {
+      "value": 22.8,
+      "quote": "Restaurant-level profit margin (2) | 22.8 | % | 21.0 | % | 22.6 | % | 20.9 | %",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9669,
+    "completion_tokens": 2094,
+    "cost_usd": 0.00335224,
+    "calls": 1
+  }
+}

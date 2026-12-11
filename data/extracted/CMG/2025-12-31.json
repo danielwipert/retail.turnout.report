@@ -1,0 +1,63 @@
+{
+  "ticker": "CMG",
+  "tier": "core",
+  "period_end": "2025-12-31",
+  "periodic_accession": "0001058090-26-000009",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm",
+  "earnings_8k_accession": "0001058090-26-000007",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000007/cmg-20260203xex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:04+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -2.5,
+      "quote": "\u2022Comparable restaurant sales decreased 2.5%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -3.2,
+      "quote": "These increases were partially offset by a 2.5% decrease in comparable restaurant sales due to lower transactions of 3.2%, partially offset by a 0.7% increase in average check.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 0.7,
+      "quote": "These increases were partially offset by a 2.5% decrease in comparable restaurant sales due to lower transactions of 3.2%, partially offset by a 0.7% increase in average check.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 4056,
+      "quote": "As of December 31, 2025, there were a total of 4,056 Chipotle restaurants including 14 international partner-operated restaurants.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 23.4,
+      "quote": "\u2022Restaurant level operating margin1 was 23.4%, a decrease from 24.8%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9823,
+    "completion_tokens": 986,
+    "cost_usd": 0.001970088,
+    "calls": 1
+  }
+}

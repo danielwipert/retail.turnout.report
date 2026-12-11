@@ -1,0 +1,75 @@
+{
+  "ticker": "BROS",
+  "tier": "core",
+  "period_end": "2026-03-31",
+  "periodic_accession": "0001866581-26-000078",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000078/bros-20260331.htm",
+  "earnings_8k_accession": "0001866581-26-000077",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1866581/000186658126000077/a2026-q1_ex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:21:24+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 8.3,
+      "quote": "systemwide sales increased 8.3% to $2.1 billion",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 16
+    },
+    "comp_traffic_pct": {
+      "value": 5.1,
+      "quote": "systemwide comparable sales increased 5.1%",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 17
+    },
+    "comp_ticket_pct": {
+      "value": 3.2,
+      "quote": "Ticket 3.2 %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 1112,
+      "quote": "Total restaurants 1,112",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 18
+    },
+    "margin_pct": {
+      "value": 24.2,
+      "quote": "Restaurant-level margin 24.2 %",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "basis": "gaap",
+      "review_issue": 19
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 5369,
+    "completion_tokens": 2892,
+    "cost_usd": 0.00197875,
+    "calls": 1
+  }
+}

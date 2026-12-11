@@ -1,0 +1,63 @@
+{
+  "ticker": "SG",
+  "tier": "core",
+  "period_end": "2025-09-28",
+  "periodic_accession": "0001628280-25-050385",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025050385/sg-20250928.htm",
+  "earnings_8k_accession": "0001628280-25-050204",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1477815/000162828025050204/q325sweetgreenearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:37:30+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -9.5,
+      "quote": "Same-Store Sales Change of (9.5)%, versus Same-Store Sales Change of 5.6% in the prior year period.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -11.7,
+      "quote": "This decrease was primarily due to a decrease in Comparable Restaurant Base revenue of $16.2 million, resulting in a negative Same-Store Sales Change of 9.5%, reflecting an 11.7% decrease in traffic and product mix, partially offset by a 2.2% benefit from menu price increases that were implemented subsequent to the thirteen weeks ended September 29, 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 2.2,
+      "quote": "This decrease was primarily due to a decrease in Comparable Restaurant Base revenue of $16.2 million, resulting in a negative Same-Store Sales Change of 9.5%, reflecting an 11.7% decrease in traffic and product mix, partially offset by a 2.2% benefit from menu price increases that were implemented subsequent to the thirteen weeks ended September 29, 2024.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 266,
+      "quote": "As of September 28, 2025, the Company owned and operated 266 restaurants in 23 states and Washington, D.C.",
+      "source": "periodic",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 13.1,
+      "quote": "Restaurant-Level Profit(2) was $22.5 million and Restaurant-Level Profit Margin(2) was 13.1%, versus Restaurant-Level Profit of $34.9 million and Restaurant-Level Profit Margin of 20.1% in the prior year period.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 10567,
+    "completion_tokens": 2422,
+    "cost_usd": 0.002789448,
+    "calls": 1
+  }
+}

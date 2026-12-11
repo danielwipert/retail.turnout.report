@@ -1,0 +1,64 @@
+{
+  "ticker": "PTLO",
+  "tier": "core",
+  "period_end": "2025-03-30",
+  "periodic_accession": "0001871509-25-000094",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000094/ptlo-20250330.htm",
+  "earnings_8k_accession": "0001871509-25-000093",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000093/exhibit991earningsrelease3.htm",
+    "https://www.sec.gov/Archives/edgar/data/1871509/000187150925000093/exhibit992ptloearningssu.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:34:07+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Same-restaurant sales increased 1.8% during the quarter ended March 30, 2025, compared to a 1.2% same-restaurant sales decline during the quarter ended March 31, 2024.",
+      "source": "press_release",
+      "value": 1.8,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "The same-restaurant sales increase was attributable to an increase in average check of 4.9%, partially offset by a 3.1% decrease in transactions.",
+      "source": "press_release",
+      "value": -3.1,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "The same-restaurant sales increase was attributable to an increase in average check of 4.9%, partially offset by a 3.1% decrease in transactions.",
+      "source": "press_release",
+      "value": 4.9,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "quote": "Total Restaurants (a) | 94 | 85",
+      "source": "press_release",
+      "value": 94,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "quote": "Restaurant-Level Adjusted EBITDA Margin (b) | 20.8% | 21.9%",
+      "source": "press_release",
+      "value": 20.8,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "adjusted"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9791,
+    "completion_tokens": 723,
+    "cost_usd": 0.000828398,
+    "calls": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2024-12-29",
+  "periodic_accession": "0000829224-25-000014",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000014/sbux-20241229.htm",
+  "earnings_8k_accession": "0000829224-25-000013",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922425000013/sbux-12292024xexhibit991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:20:42+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -4,
+      "quote": "Comparable sales (vs. prior year) (4.0)%",
+      "source": "periodic_filing",
+      "status": "flagged",
+      "reasons": [
+        "bad_source",
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 27
+    },
+    "comp_traffic_pct": {
+      "value": -8,
+      "quote": "Transactions (8.0)%",
+      "source": "periodic_filing",
+      "status": "flagged",
+      "reasons": [
+        "bad_source",
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 28
+    },
+    "comp_ticket_pct": {
+      "value": 8,
+      "quote": "Tickets 8.0%",
+      "source": "periodic_filing",
+      "status": "flagged",
+      "reasons": [
+        "bad_source",
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 29
+    },
+    "ending_units": {
+      "value": 18320,
+      "quote": "Store count 18,320",
+      "source": "periodic_filing",
+      "status": "flagged",
+      "reasons": [
+        "bad_source",
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "review_issue": 30
+    },
+    "margin_pct": {
+      "value": 13.8,
+      "quote": "Store operating margin 13.8%",
+      "source": "periodic_filing",
+      "status": "flagged",
+      "reasons": [
+        "bad_source",
+        "quote_not_in_filing"
+      ],
+      "pass": "snippets",
+      "basis": "gaap",
+      "review_issue": 31
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 5638,
+    "completion_tokens": 2857,
+    "cost_usd": 0.00199154,
+    "calls": 1
+  }
+}

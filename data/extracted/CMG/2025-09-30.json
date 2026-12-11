@@ -1,0 +1,63 @@
+{
+  "ticker": "CMG",
+  "tier": "core",
+  "period_end": "2025-09-30",
+  "periodic_accession": "0001058090-25-000088",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000088/cmg-20250930.htm",
+  "earnings_8k_accession": "0001058090-25-000086",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000086/cmg-20251029xex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:06+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 0.3,
+      "quote": "Comparable restaurant sales increased 0.3%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -0.8,
+      "quote": "The increase in total revenue was driven by new restaurant openings and a 0.3% increase in comparable restaurant sales due to a 1.1% increase in average check, partially offset by lower transactions of 0.8%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.1,
+      "quote": "The increase in total revenue was driven by new restaurant openings and a 0.3% increase in comparable restaurant sales due to a 1.1% increase in average check, partially offset by lower transactions of 0.8%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 3916,
+      "quote": "Company-owned restaurants at end of period | 3,916 | 3,839 | 3,781 | 3,726 | 3,615",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 24.5,
+      "quote": "Restaurant level operating margin | $ | 735,583 | 24.5 | % | $ | 712,181 | 25.5 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 8558,
+    "completion_tokens": 859,
+    "cost_usd": 0.000892208,
+    "calls": 1
+  }
+}

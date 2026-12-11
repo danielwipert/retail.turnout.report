@@ -1,0 +1,46 @@
+{
+  "ticker": "WING",
+  "tier": "watch",
+  "period_end": "2026-09-26",
+  "periodic_accession": "0001628280-26-067883",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067883/wing-20260926.htm",
+  "earnings_8k_accession": "0001628280-26-067723",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1636222/000162828026067723/a991wingearningsreleasedra.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:56:38+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -5.4,
+      "quote": "Domestic same store sales decreased 5.4% vs. Q3 2025",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "contributed by lower transaction volumes, reflecting continued pressure on consumer spending",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 34895,
+    "completion_tokens": 1548,
+    "cost_usd": 0.008306660359999999,
+    "calls": 2
+  }
+}

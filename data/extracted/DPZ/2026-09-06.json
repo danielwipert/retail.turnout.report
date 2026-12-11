@@ -1,0 +1,56 @@
+{
+  "ticker": "DPZ",
+  "tier": "watch",
+  "period_end": "2026-09-06",
+  "periodic_accession": "0001286681-26-000040",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000040/dpz-20260906.htm",
+  "earnings_8k_accession": "0001286681-26-000039",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1286681/000128668126000039/dpz-ex99_1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:48:39+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 3.2,
+      "quote": "U.S. same store sales growth of 3.2%",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "full_text",
+      "review_issue": 21
+    },
+    "traffic_direction": {
+      "value": "down",
+      "quote": "U.S. same store sales growth of 3.2%",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing",
+        "direction_words_mismatch"
+      ],
+      "pass": "full_text",
+      "review_issue": 22
+    },
+    "ticket_direction": {
+      "value": "up",
+      "quote": "U.S. same store sales growth of 3.2%",
+      "source": "press_release",
+      "status": "flagged",
+      "reasons": [
+        "quote_not_in_filing"
+      ],
+      "pass": "full_text",
+      "review_issue": 23
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 40074,
+    "completion_tokens": 5222,
+    "cost_usd": 0.0069870344,
+    "calls": 2
+  }
+}

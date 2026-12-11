@@ -1,0 +1,63 @@
+{
+  "ticker": "CMG",
+  "tier": "core",
+  "period_end": "2025-03-31",
+  "periodic_accession": "0001058090-25-000031",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000031/cmg-20250331.htm",
+  "earnings_8k_accession": "0001058090-25-000028",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1058090/000105809025000028/cmg-20250423xex991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:40:15+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -0.4,
+      "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -2.3,
+      "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 1.9,
+      "quote": "Comparable restaurant sales decreased 0.4% due to lower transactions of 2.3%, partially offset by a 1.9% increase in average check.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 3781,
+      "quote": "Company-owned restaurants at end of period | 3,781 | 3,726 | 3,615 | 3,530 | 3,479",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 26.2,
+      "quote": "Restaurant level operating margin | $ | 753,622 | 26.2 | % | $ | 741,850 | 27.5 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 8221,
+    "completion_tokens": 624,
+    "cost_usd": 0.002268882,
+    "calls": 1
+  }
+}

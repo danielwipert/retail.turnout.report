@@ -1,0 +1,67 @@
+{
+  "ticker": "SHAK",
+  "tier": "core",
+  "period_end": "2024-12-25",
+  "periodic_accession": "0001620533-25-000016",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000016/shak-20241225.htm",
+  "earnings_8k_accession": "0001620533-25-000012",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000012/shak-20250220_exhibit991.htm",
+    "https://www.sec.gov/Archives/edgar/data/1620533/000162053325000012/a4q24shareholderletter.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:29:21+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 4.3,
+      "quote": "Same-Shack sales up 4.3% versus 2023.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "Traffic was down 0.5%.",
+      "source": "press_release",
+      "value": -0.5,
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "comp_ticket_pct": {
+      "quote": "Price / mix grew 4.8%, with our in-Shack pricing up approximately 4.5% and our total price up approximately 6% across all channels, partially offset by planned investments in our mix to drive traffic.",
+      "source": "press_release",
+      "value": 4.8,
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "ending_units": {
+      "value": 329,
+      "quote": "as of December 25, 2024 we had 329 Company-operated Shacks, which is net of the nine Shacks that were closed in fiscal 2024.",
+      "source": "periodic",
+      "status": "flagged",
+      "reasons": [
+        "count_word_missing"
+      ],
+      "pass": "snippets",
+      "review_issue": 33
+    },
+    "margin_pct": {
+      "value": 22.7,
+      "quote": "Restaurant-level profit(1) of $71.9 million, or 22.7% of Shack sales.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 47001,
+    "completion_tokens": 4276,
+    "cost_usd": 0.013578865,
+    "calls": 2
+  }
+}

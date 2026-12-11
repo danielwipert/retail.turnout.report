@@ -1,0 +1,63 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2025-03-30",
+  "periodic_accession": "0000829224-25-000034",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922425000034/sbux-20250330.htm",
+  "earnings_8k_accession": "0000829224-25-000033",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922425000033/sbux-03302025xexhibit991.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:20:26+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -1,
+      "quote": "North America comparable store sales declined 1%, driven by a 4% decline in comparable transactions, partially offset by a 3% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": -4,
+      "quote": "North America comparable store sales declined 1%, driven by a 4% decline in comparable transactions, partially offset by a 3% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": 3,
+      "quote": "North America comparable store sales declined 1%, driven by a 4% decline in comparable transactions, partially offset by a 3% increase in average ticket",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 18627,
+      "quote": "Store Count | 18,627 | 18,065 | 3%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 11.6,
+      "quote": "Operating Margin | 11.6% | 18.0% | (640) bps",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 6668,
+    "completion_tokens": 3498,
+    "cost_usd": 0.0037822,
+    "calls": 1
+  }
+}

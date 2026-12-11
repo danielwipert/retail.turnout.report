@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2025-07-13",
+  "periodic_accession": "0001639438-25-000007",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000163943825000007/cava-20250713.htm",
+  "earnings_8k_accession": "0001639438-25-000006",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000163943825000006/earningsrelease2025q2.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:41:04+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 2.1,
+      "quote": "CAVA Same Restaurant Sales Growth of 2.1%.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "value": 398,
+      "quote": "CAVA Restaurants, end of period | 398 | 382 | 367 | 352 | 341",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "value": 26.3,
+      "quote": "CAVA Restaurant-Level Profit Margin | 26.3 | % | 25.1 | % | 22.4 | % | 25.6 | % | 26.5 | %",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 39267,
+    "completion_tokens": 1088,
+    "cost_usd": 0.003267798,
+    "calls": 2
+  }
+}

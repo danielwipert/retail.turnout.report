@@ -1,0 +1,46 @@
+{
+  "ticker": "PZZA",
+  "tier": "watch",
+  "period_end": "2026-06-28",
+  "periodic_accession": "0001628280-26-053823",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/901491/000162828026053823/pzza-20260628.htm",
+  "earnings_8k_accession": "0001628280-26-053810",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/901491/000162828026053810/pzza-62826xpressrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:58:57+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -5.7,
+      "quote": "Total comparable sales growth (decline) | (5.7)% | 1.6% | (4.9)% | 0.1%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 39967,
+    "completion_tokens": 953,
+    "cost_usd": 0.00815878216,
+    "calls": 2
+  }
+}

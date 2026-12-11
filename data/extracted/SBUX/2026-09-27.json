@@ -1,0 +1,66 @@
+{
+  "ticker": "SBUX",
+  "tier": "core",
+  "period_end": "2026-09-27",
+  "periodic_accession": "0000829224-26-000162",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm",
+  "earnings_8k_accession": "0000829224-26-000154",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/829224/000082922426000154/sbux-09272026xearningsrele.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:17:08+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "Change in Comparable Coffeehouse Sales (1) | 7.9% | 0.0%",
+      "source": "press_release",
+      "value": 7.9,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "Change in Transactions | 2.7% | (0.6)%",
+      "source": "press_release",
+      "value": 2.7,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "Change in Ticket | 5.0% | 0.6%",
+      "source": "press_release",
+      "value": 5.0,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "quote": "Coffeehouse Count (2)(3) | 18,176 | 18,311 | (1)%",
+      "source": "press_release",
+      "value": 18176,
+      "status": "flagged",
+      "reasons": [
+        "count_word_missing"
+      ],
+      "pass": "snippets",
+      "review_issue": 32
+    },
+    "margin_pct": {
+      "quote": "Operating Margin | 12.3% | 4.5% | 780 bps",
+      "source": "press_release",
+      "value": 12.3,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9198,
+    "completion_tokens": 3762,
+    "cost_usd": 0.003451446,
+    "calls": 1
+  }
+}

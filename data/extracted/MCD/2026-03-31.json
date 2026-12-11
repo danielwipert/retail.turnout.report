@@ -1,0 +1,47 @@
+{
+  "ticker": "MCD",
+  "tier": "watch",
+  "period_end": "2026-03-31",
+  "periodic_accession": "0000063908-26-000051",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000051/mcd-20260331.htm",
+  "earnings_8k_accession": "0000063908-26-000048",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390826000048/exhibit991-33126xq1.htm",
+    "https://www.sec.gov/Archives/edgar/data/63908/000006390826000048/exhibit992-33126xq1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:41:49+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": 3.8,
+      "quote": "Global comparable sales increased 3.8% for the quarter, with consistently solid comparable sales growth across all segments",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 44526,
+    "completion_tokens": 1166,
+    "cost_usd": 0.009179795000000001,
+    "calls": 2
+  }
+}

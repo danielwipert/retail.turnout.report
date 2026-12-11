@@ -1,0 +1,63 @@
+{
+  "ticker": "CAVA",
+  "tier": "core",
+  "period_end": "2025-04-20",
+  "periodic_accession": "0001628280-25-026077",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/1639438/000162828025026077/cava-20250420.htm",
+  "earnings_8k_accession": "0001628280-25-025930",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/1639438/000162828025025930/earningsrelease2025q1.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:41:06+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "quote": "CAVA Same Restaurant Sales Growth of 10.8%, including guest traffic growth of 7.5%.",
+      "source": "press_release",
+      "value": 10.8,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_traffic_pct": {
+      "quote": "CAVA Same Restaurant Sales Growth consists of a 7.5% increase from guest traffic and a 3.3% increase from menu price and product mix.",
+      "source": "press_release",
+      "value": 7.5,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "comp_ticket_pct": {
+      "quote": "CAVA Same Restaurant Sales Growth consists of a 7.5% increase from guest traffic and a 3.3% increase from menu price and product mix.",
+      "source": "press_release",
+      "value": 3.3,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ending_units": {
+      "quote": "CAVA Restaurants, end of period | 382 | 367 | 352 | 341 | 323",
+      "source": "press_release",
+      "value": 382,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "margin_pct": {
+      "quote": "CAVA Restaurant-Level Profit Margin was 25.1% compared with 25.2% in the first quarter of fiscal 2024.",
+      "source": "press_release",
+      "value": 25.1,
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets",
+      "basis": "gaap"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 9300,
+    "completion_tokens": 710,
+    "cost_usd": 0.0027315,
+    "calls": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticker": "PZZA",
+  "tier": "watch",
+  "period_end": "2025-03-30",
+  "periodic_accession": "0001628280-25-023439",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/901491/000162828025023439/pzza-20250330.htm",
+  "earnings_8k_accession": "0001628280-25-023438",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/901491/000162828025023438/pzza-33025xpressrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:59:47+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": -1.3,
+      "quote": "Total comparable sales decline | (1.3)% | (2.0)%",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": "up",
+      "quote": "Our strategic investments in marketing and technology are driving early momentum in the business, and customers are responding positively to our strengthened value proposition and enhanced digital and loyalty experiences, as evidenced by sequential improvement in comparable sales and transactions,\u201d said Todd Penegor, President and CEO.",
+      "source": "press_release",
+      "status": "verified",
+      "reasons": [],
+      "pass": "full_text"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35746,
+    "completion_tokens": 4036,
+    "cost_usd": 0.0061640184,
+    "calls": 2
+  }
+}

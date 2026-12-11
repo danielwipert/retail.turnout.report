@@ -1,0 +1,46 @@
+{
+  "ticker": "JACK",
+  "tier": "watch",
+  "period_end": "2025-09-28",
+  "periodic_accession": "0000807882-25-000072",
+  "periodic_url": "https://www.sec.gov/Archives/edgar/data/807882/000080788225000072/jack-20250928.htm",
+  "earnings_8k_accession": "0000807882-25-000070",
+  "press_release_urls": [
+    "https://www.sec.gov/Archives/edgar/data/807882/000080788225000070/ex991-q425earningsrelease.htm"
+  ],
+  "model": "deepseek/deepseek-v4.1-flash",
+  "extracted_at": "2026-12-11T22:54:09+00:00",
+  "fields": {
+    "comp_sales_pct": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "traffic_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    },
+    "ticket_direction": {
+      "value": null,
+      "quote": null,
+      "source": null,
+      "status": "missing",
+      "reasons": [],
+      "pass": "snippets"
+    }
+  },
+  "flags": [],
+  "usage": {
+    "prompt_tokens": 35150,
+    "completion_tokens": 5356,
+    "cost_usd": 0.010497678,
+    "calls": 2
+  }
+}
