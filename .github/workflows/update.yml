@@ -1,0 +1,93 @@
+name: update report
+
+# THE ONE BUTTON. Does everything, in order, for every chain:
+#   1. fetch any new filings (already-saved ones are skipped)
+#   2. extract every quarter not done yet, one group at a time, saving after each group
+#      (a quarter the main model fumbles gets one try with the fallback model;
+#       anything still failing is simply tried again next run)
+#   3. open review issues for numbers that need a human look
+#   4. refresh CPI + SEC company facts and recompute signals, badges, health, quarter files
+# Runs by itself every Tuesday morning, or click Run workflow. No boxes to fill in.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 11 * * 2"   # Tuesdays 11:23 UTC (5:23 am Chicago)
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      PYTHONUNBUFFERED: "1"
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+
+      - name: Check setup
+        run: |
+          for s in SEC_USER_AGENT OPENROUTER_API_KEY R2_ACCOUNT_ID R2_ACCESS_KEY_ID R2_SECRET_ACCESS_KEY R2_BUCKET; do
+            if [ -z "${!s}" ]; then echo "::error::Missing repository secret: $s"; exit 1; fi
+          done
+          git config user.name "turnout-bot"
+          git config user.email "actions@users.noreply.github.com"
+
+      - name: 1. Fetch new filings
+        run: |
+          python -m turnout storage pull
+          python -m turnout fetch --all --quarters 8 | tee fetch.txt
+          python -m turnout storage push
+          git add data/universe.json
+          if ! git diff --cached --quiet; then git commit -q -m "Save CIKs looked up by fetch" && git push -q; fi
+
+      - name: 2-3. Extract new quarters and open review issues (one group at a time)
+        run: |
+          STATUS=0
+          echo "## Extraction" >> "$GITHUB_STEP_SUMMARY"
+          for G in limited_service full_service mass_club_value home_specialty; do
+            echo "### $G" | tee -a "$GITHUB_STEP_SUMMARY"
+            python -m turnout extract --tickers $G > "extract_$G.txt" 2>&1 || STATUS=1
+            cat "extract_$G.txt"
+            { echo '```'; grep -E "ERROR|failed;|tried again|out of line|fallback|Extracting" "extract_$G.txt" || echo "all quarters fine"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+            python -m turnout review open | tee -a "$GITHUB_STEP_SUMMARY"
+            git add data/extracted
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Extraction results ($G)"
+              git pull --rebase -q && git push -q
+            fi
+          done
+          if [ "$STATUS" != "0" ]; then
+            echo "::error::More than 10% of a group's quarters failed. Something may be wrong with the model; see the summary."
+          fi
+          exit $STATUS
+
+      - name: 4. Recompute everything
+        if: always()
+        run: |
+          if [ -n "$FRED_API_KEY" ]; then python -m turnout fetch-cpi; fi
+          python -m turnout fetch-xbrl || echo "::warning::Some company facts couldn't be fetched; health uses the saved copy."
+          python -m turnout compute > compute.md
+          cat compute.md >> "$GITHUB_STEP_SUMMARY"
+          git add data/history data/macro data/quarters data/xbrl data/universe_report.md
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Derived signals"
+            git pull --rebase -q && git push -q
+          fi
