@@ -70,7 +70,9 @@ class OpenRouterExtractor:
         body = {
             "model": self.model,
             "temperature": 0,
-            "max_tokens": 4000,
+            # Some models "think" before answering and that counts toward this limit; at 4000,
+            # DeepSeek v4.1 Flash sometimes ran out and returned a blank or cut-off answer.
+            "max_tokens": 12000,
             "messages": [
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_prompt},
@@ -100,10 +102,15 @@ class OpenRouterExtractor:
                     raise RuntimeError(f"{self.model}: HTTP {resp.status_code}: {resp.text[:500]}")
                 resp.raise_for_status()
                 payload = resp.json()
-                content = payload["choices"][0]["message"].get("content")
+                choice = payload["choices"][0]
+                content = choice["message"].get("content")
+                finish = choice.get("finish_reason") or choice.get("native_finish_reason")
                 if not content:
-                    raise ValueError("model returned an empty answer")
-                data = json.loads(content)
+                    raise ValueError(f"model returned an empty answer (finish_reason={finish})")
+                try:
+                    data = json.loads(content)
+                except json.JSONDecodeError as exc:
+                    raise ValueError(f"answer was not complete JSON (finish_reason={finish}): {exc}") from exc
                 u = payload.get("usage", {}) or {}
                 usage = Usage(
                     prompt_tokens=u.get("prompt_tokens", 0),

@@ -47,24 +47,32 @@ Add these the same way:
 
 ---
 
-## Workflows (the "buttons")
+## How to run it: one button
 
-| Workflow | When it runs | What it does |
-|---|---|---|
-| **tests** | Automatically on every push | Runs the automated tests (sample data, no internet) |
-| **fetch filings** | When you click **Run workflow** | Downloads 10-Q/10-Ks and earnings releases from the SEC, saves them to R2 |
-| **model bake-off** | When you click **Run workflow** | Runs several LLMs on the same quarters and compares them |
-| **extract numbers** | When you click **Run workflow** | Reads comp/traffic/ticket/units/margin, checks every quote, opens a review issue for anything flagged |
-| **apply review** | Automatically when you reply on a review issue | Saves your `/approve`, `/value X` or `/reject` and closes the issue |
-| **compute signals** | Automatically after **extract numbers** or **apply review**, or click **Run workflow** | Puts each quarter on the calendar, refreshes CPI from FRED and company facts from SEC XBRL, works out the signals, peer comparison, badges and Company Health, saves `data/history/{TICKER}.json` and `data/quarters/{YYYY-Qn}.json` |
+**Actions** tab → **update report** → **Run workflow** → green **Run workflow** button. That's it.
 
-**To fetch filings:**
-1. Open the **Actions** tab → **fetch filings** → **Run workflow**.
-2. Leave the boxes as they are for the 3 test chains (Texas Roadhouse, Walmart, Floor & Decor), or type other tickers, or `ALL`.
-3. Click the green **Run workflow** button. A run takes a few minutes, since the SEC asks scripts to go slowly.
-4. Open the finished run. The **Summary** shows every saved quarter, its press-release headline, and any flags.
+It also runs by itself every Tuesday morning. Each run, for every chain:
+1. downloads any new filings (ones already saved are skipped),
+2. reads every quarter not done yet, one group at a time, saving after each group. A quarter the main model fumbles gets one try with the fallback model; anything still failing is simply tried again next run,
+3. opens a review issue for any number that needs a human look,
+4. refreshes inflation and SEC company facts, then recomputes signals, badges, Company Health and the quarter files.
 
-**Reviewing flagged numbers:** each one shows up under **Issues** (labeled `review`), and GitHub emails you. Each issue shows the value, the quote and the filing text nearby. Reply with one line: `/approve`, `/value -2.9` or `/reject`.
+The run only turns red if something is really wrong (e.g. more than 10% of a group's quarters failed). A few stragglers show in the run's **Summary** and get retried next time.
+
+**Your only regular job: review issues.** Each flagged number shows up under **Issues** (labeled `review`), and GitHub emails you. Each issue shows the value, the quote and the filing text nearby. Reply with one line: `/approve`, `/value -2.9` or `/reject`. Saving your answer and recomputing happen automatically.
+
+<details>
+<summary>Other workflows (you normally don't need these)</summary>
+
+| Workflow | What it's for |
+|---|---|
+| **tests** | Runs the automated tests on every push |
+| **apply review** | Saves your review replies (runs automatically) |
+| **compute signals** | Recompute only, after a review reply (runs automatically) |
+| **fetch filings**, **extract numbers** | Run one step by hand for specific tickers (e.g. redo a chain with "Redo quarters already extracted") |
+| **model bake-off** | Compare extraction models (when a model is retired) |
+
+</details>
 
 Saved filings live in Cloudflare R2 and are reused by every run, so nothing is downloaded twice.
 

@@ -285,3 +285,19 @@ Both models also read TXRH 2026-09-29 store count as **737** (all company restau
 | B-33 | (silent) Promotion test for watch-list chains | Not tested yet: watch-list chains are only asked for comp + directions, so the report can't see a numeric traffic. | Promotion needs the core fields; revisit at the January re-check. |
 
 **First finding (before the full run):** TXRH and FND fail the core rule only because of fiscal Q4. Both report traffic in their **10-Q** tables, and the 10-K shows the full year, not Q4 on its own, so a Q4 traffic number never appears in an SEC filing. WMT reports traffic in its press release, so its Q4 is fine. Likely to affect many chains: decide after the full run (new open item O-9).
+
+---
+
+## One-button update (Phase 7 pulled forward) · 2026-12-11
+
+**Why:** running the backfill meant clicking separate workflows in a set order, one group per run, waiting for each, and reading red ticks that meant "a few quarters need another try". Too much plumbing exposed for a weekly job. The pipeline's checks stay the same; only how it's driven changes.
+
+**Delivered**
+- **`update report` workflow** (`.github/workflows/update.yml`): fetch new filings for all chains → extract every quarter not done yet, one group at a time, committing after each group (a stop part-way loses at most one group) → open review issues → refresh CPI + XBRL → compute. No inputs. Runs every Tuesday 11:23 UTC, or by hand.
+- **Fallback model:** `data/settings.json` `fallback_model` = `google/gemini-3.8-flash` (bake-off runner-up, zero false passes). If the main model fails a quarter after its 3 tries, the fallback gets one try. Saved answers from either model are reused, so only new quarters cost anything.
+- **Red means broken:** `extract` exits non-zero only when more than 10% of the quarters it tried failed. Fewer failures are listed in the summary and retried next run.
+- **Blank / cut-off answers:** the first `limited_service` batch lost 14 of 120 quarters to DeepSeek returning empty or truncated JSON. `max_tokens` raised from 4,000 to 12,000 (models that "think" first spend part of it before answering), and the error now records the `finish_reason`.
+- README rewritten around the one button; the other workflows are tucked under "you normally don't need these".
+- 4 new tests (118 total).
+
+Phase 7's remaining piece (detect new filings between weekly runs) is not needed while the weekly run picks them up.

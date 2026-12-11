@@ -126,17 +126,25 @@ def _targets(args: argparse.Namespace) -> list:
 
 
 def _run_model(model: str, targets: list, out_dir: Path | None, force: bool,
-               max_quarters: int | None = None) -> list[dict]:
+               max_quarters: int | None = None, fallback: str | None = None) -> list[dict]:
+    """Extract every quarter of every target chain with `model`.
+
+    A saved answer from `model` (or from `fallback`) is reused and re-checked, so only
+    new quarters cost anything. If `model` fails a quarter after its retries, `fallback`
+    gets one try at it.
+    """
     from turnout.extract.llm import OpenRouterExtractor
     from turnout.extract.run import extract_quarter, quarter_dirs, result_path, reverify
 
     extractor = OpenRouterExtractor(model)
+    backup = OpenRouterExtractor(fallback) if fallback and fallback != model else None
+    reusable = {model} | ({fallback} if backup else set())
     results = []
     for chain in targets:
         for qdir in quarter_dirs(chain.ticker)[:max_quarters]:
             print(f"  {chain.ticker} {qdir.name} ...", flush=True)
             path = result_path(chain.ticker, qdir.name, out_dir) if out_dir else result_path(chain.ticker, qdir.name)
-            if not force and path.exists() and json.loads(path.read_text()).get("model") == model:
+            if not force and path.exists() and json.loads(path.read_text()).get("model") in reusable:
                 saved = reverify(json.loads(path.read_text()), chain, qdir)
                 path.write_text(json.dumps(saved, indent=2) + "\n")
                 results.append(saved)
@@ -145,9 +153,17 @@ def _run_model(model: str, targets: list, out_dir: Path | None, force: bool,
             try:
                 result = extract_quarter(chain, qdir, extractor)
             except Exception as exc:  # keep going
-                print(f"  {chain.ticker} {qdir.name}  ERROR: {exc}")
-                results.append({"ticker": chain.ticker, "period_end": qdir.name, "error": str(exc)})
-                continue
+                if backup is None:
+                    print(f"  {chain.ticker} {qdir.name}  ERROR: {exc}")
+                    results.append({"ticker": chain.ticker, "period_end": qdir.name, "error": str(exc)})
+                    continue
+                print(f"  {chain.ticker} {qdir.name}  {model} failed ({str(exc)[:120]}); trying {fallback}")
+                try:
+                    result = extract_quarter(chain, qdir, backup)
+                except Exception as exc2:
+                    print(f"  {chain.ticker} {qdir.name}  ERROR: both models failed: {exc2}")
+                    results.append({"ticker": chain.ticker, "period_end": qdir.name, "error": str(exc2)})
+                    continue
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(result, indent=2) + "\n")
             counts = {}
@@ -159,6 +175,9 @@ def _run_model(model: str, targets: list, out_dir: Path | None, force: bool,
     return results
 
 
+MAX_FAILED_SHARE = 0.10
+
+
 def cmd_extract(args: argparse.Namespace) -> int:
     model = args.model or _settings().get("extraction_model")
     if not model:
@@ -167,8 +186,9 @@ def cmd_extract(args: argparse.Namespace) -> int:
         return 2
     from turnout.extract.run import check_series, result_path
 
-    print(f"Extracting with {model}")
-    results = _run_model(model, _targets(args), None, args.force, args.quarters)
+    fallback = None if args.model else _settings().get("fallback_model")
+    print(f"Extracting with {model}" + (f" (fallback: {fallback})" if fallback else ""))
+    results = _run_model(model, _targets(args), None, args.force, args.quarters, fallback)
     by_ticker: dict[str, list[dict]] = {}
     for r in results:
         by_ticker.setdefault(r["ticker"], []).append(r)
@@ -179,7 +199,12 @@ def cmd_extract(args: argparse.Namespace) -> int:
         for r in rs:
             if "fields" in r:
                 result_path(ticker, r["period_end"]).write_text(json.dumps(r, indent=2) + "\n")
-    return 1 if any("error" in r for r in results) else 0
+    failed = [r for r in results if "error" in r]
+    if failed:
+        print(f"\n{len(failed)} of {len(results)} quarters failed; they'll be tried again on the next run: "
+              + ", ".join(f"{r['ticker']} {r['period_end']}" for r in failed))
+    # Red only when something is really wrong (e.g. a retired model), not for a few stragglers.
+    return 1 if results and len(failed) > MAX_FAILED_SHARE * len(results) else 0
 
 
 def cmd_bakeoff(args: argparse.Namespace) -> int:
