@@ -1,7 +1,7 @@
 """Build data/quarters/{YYYY-Qn}.json (spec 8.1) from the per-chain history files.
 
 Fields that later phases fill are present but empty:
-  watch_list (Phase 5), sector_context_yoy (open item O-3).
+  sector_context_yoy (open item O-3).
 fiscal_period and health come from SEC XBRL (Phase 4); null until data/xbrl/ has the chain.
 """
 
@@ -61,10 +61,31 @@ def _core_entry(h: dict, q: dict) -> dict:
     }
 
 
+def _watch_entry(h: dict, q: dict) -> dict:
+    """Spec 8.1 watch_list row: comp + direction arrows + health grade, with the quotes."""
+    m, prov = q["metrics"], q["provenance"]
+    return {
+        "ticker": h["ticker"],
+        "company_name": h["company_name"],
+        "group": h["group"],
+        "fiscal_period": q.get("fiscal_period"),
+        "period_end_date": q["period_end_date"],
+        "comp_sales_pct": m.get("comp_sales_pct"),
+        "traffic_direction": m.get("traffic_direction"),
+        "ticket_direction": m.get("ticket_direction"),
+        "health": _health(q.get("health")),
+        "quotes": {k: v.get("quote") for k, v in prov.items()},
+        "excluded_inputs": q["excluded_inputs"],
+    }
+
+
 def build_quarter(histories: list[dict], calendar_quarter: str, cpi: dict | None) -> dict:
-    core, not_yet = [], []
+    core, not_yet, watch = [], [], []
     for h in sorted(histories, key=lambda h: (h["group"], h["ticker"])):
         if h.get("tier") != "core":
+            match = [q for q in h["quarters"] if q["calendar_quarter"] == calendar_quarter]
+            if match:
+                watch.append(_watch_entry(h, match[0]))
             continue
         match = [q for q in h["quarters"] if q["calendar_quarter"] == calendar_quarter]
         if match:
@@ -85,5 +106,5 @@ def build_quarter(histories: list[dict], calendar_quarter: str, cpi: dict | None
         "peer_medians": group_medians(histories, calendar_quarter),
         "core": core,
         "not_yet_reported": not_yet,
-        "watch_list": [],
+        "watch_list": watch,
     }

@@ -78,7 +78,7 @@ def test_cannibalization_and_derived_ticket_tags():
 def test_watch_list_chains_get_no_badge():
     h = _h("JACK", "limited_service", [_q()], tier="watch")
     apply_badges([h])
-    assert h["quarters"][0]["derived"]["badge"] is None
+    assert "badge" not in h["quarters"][0]["derived"]
 
 
 # ---------- peers ----------

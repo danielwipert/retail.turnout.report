@@ -54,9 +54,16 @@ def resolve_ciks(chains: list[Chain], fetcher: Fetcher) -> list[str]:
 
 
 def select(chains: list[Chain], tickers: list[str] | None) -> list[Chain]:
+    """Tickers, or group names (e.g. "limited_service") that stand for every chain in the group."""
     if not tickers:
         return chains
-    wanted = {t.upper() for t in tickers}
+    groups = {c.group.lower() for c in chains}
+    wanted = set()
+    for t in tickers:
+        if t.lower() in groups:
+            wanted |= {c.ticker.upper() for c in chains if c.group.lower() == t.lower()}
+        else:
+            wanted.add(t.upper())
     chosen = [c for c in chains if c.ticker.upper() in wanted]
     unknown = wanted - {c.ticker.upper() for c in chosen}
     if unknown:

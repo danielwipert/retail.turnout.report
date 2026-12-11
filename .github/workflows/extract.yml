@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       tickers:
-        description: "Tickers (blank = TXRH WMT FND; ALL = every chain)"
+        description: "Tickers or a group (limited_service, full_service, mass_club_value, home_specialty). Blank = TXRH WMT FND; ALL = every chain"
         required: false
         default: ""
       model:

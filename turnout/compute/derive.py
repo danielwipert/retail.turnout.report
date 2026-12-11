@@ -101,11 +101,71 @@ def _yoy(now: dict, then: dict | None) -> tuple[dict, dict, list[str]]:
     return values, reasons, notes
 
 
+WATCH_INPUTS = ["comp_sales_pct", "traffic_direction", "ticket_direction"]
+DIRECTIONS = {"up", "down", "flat"}
+
+
+def _watch_metrics(result: dict) -> tuple[dict, dict, dict]:
+    fields = result.get("fields", {})
+    metrics, provenance, excluded = {}, {}, {}
+    for name in WATCH_INPUTS:
+        f = fields.get(name) or {}
+        value = usable_value(f)
+        if name != "comp_sales_pct" and value not in DIRECTIONS:
+            value = None
+        metrics[name] = value
+        status = f.get("status", "missing")
+        if f.get("value") is not None and status not in USABLE:
+            excluded[name] = {"value": f.get("value"), "status": status, "review_issue": f.get("review_issue")}
+        if value is not None:
+            source = f.get("source")
+            provenance[name] = {
+                "value": f["value"], "quote": f.get("quote"), "source": source,
+                "accession": (result.get("earnings_8k_accession") if source == "press_release"
+                              else result.get("periodic_accession")),
+                "status": status,
+            }
+    return metrics, provenance, excluded
+
+
+def build_watch_history(chain: Chain, results: list[dict]) -> dict:
+    """Watch-list chain (spec 3.2): comp % plus direction arrows. No vitals signals or badge;
+    Company Health is added later like any chain."""
+    results = [r for r in results if "fields" in r and r.get("period_end")]
+    by_end = {date.fromisoformat(r["period_end"]): r for r in results}
+    cal = align(list(by_end))
+    quarters = []
+    for end in sorted(by_end):
+        info = cal[end]
+        metrics, provenance, excluded = _watch_metrics(by_end[end])
+        quarters.append({
+            "calendar_quarter": info["calendar_quarter"],
+            "period_end_date": end.isoformat(),
+            "period_start_date": info["period_start"],
+            "start_basis": info["start_basis"],
+            "days": info["days"],
+            "metrics": metrics,
+            "derived": {},
+            "not_computed": {},
+            "notes": [],
+            "flags": ["start_date_assumed"] if info["start_basis"] == "assumed_13_weeks" else [],
+            "excluded_inputs": excluded,
+            "provenance": provenance,
+        })
+    return {
+        "ticker": chain.ticker, "company_name": chain.name, "cik": chain.cik,
+        "group": chain.group, "segment": chain.segment, "tier": chain.tier, "quarters": quarters,
+    }
+
+
 def build_history(chain: Chain, results: list[dict], cpi: dict | None = None) -> dict:
     """All quarters for one chain, oldest first, with calendar labels and derived signals.
 
     `cpi` is {series_id: {"YYYY-MM": index level}} from data/macro/cpi.json (None = not loaded).
+    Watch-list chains get build_watch_history instead.
     """
+    if chain.tier != "core":
+        return build_watch_history(chain, results)
     results = [r for r in results if "fields" in r and r.get("period_end")]
     by_end = {date.fromisoformat(r["period_end"]): r for r in results}
     cal = align(list(by_end))

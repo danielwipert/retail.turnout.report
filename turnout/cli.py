@@ -400,11 +400,13 @@ def cmd_compute(args: argparse.Namespace) -> int:
 
     # 1. One history per chain (calendar labels + per-chain signals)
     histories = []
+    results_by_ticker: dict[str, list[dict]] = {}
     for ticker in have:
         if ticker not in chains:
             print(f"{ticker}: not in data/universe.json, skipping")
             continue
         results = [json.loads(p.read_text()) for p in sorted((extracted / ticker).glob("*.json"))]
+        results_by_ticker[ticker] = results
         if results:
             histories.append(build_history(chains[ticker], results, cpi))
 
@@ -441,13 +443,27 @@ def cmd_compute(args: argparse.Namespace) -> int:
     labels = sorted({q["calendar_quarter"] for h in histories for q in h["quarters"]})
     changed = [label for label in labels if _write_quarter(build_quarter(histories, label, cpi))]
 
-    # 4. Run summary
+    # 4. Universe test report (spec 3.1/3.2): every chain in the universe, with or without data
+    from turnout.compute import universe_report
+
+    q4_by_ticker = {h["ticker"]: {q["period_end_date"]: (q.get("fiscal_period") or "").endswith("Q4")
+                                  for q in h["quarters"]} for h in histories}
+    evaluations = [universe_report.evaluate(c, results_by_ticker.get(t, []), q4_by_ticker.get(t))
+                   for t, c in chains.items()]
+    (DATA_DIR / "universe_report.md").write_text(universe_report.report_markdown(evaluations) + "\n")
+    tally: dict[str, int] = {}
+    for e in evaluations:
+        tally[f"{e['tier']} {e['verdict']}"] = tally.get(f"{e['tier']} {e['verdict']}", 0) + 1
+
+    # 5. Run summary
     lines = ["## Derived signals", ""]
+    lines += ["**Universe test** (`data/universe_report.md`): "
+              + ", ".join(f"{k}: {v}" for k, v in sorted(tally.items())), ""]
     if cpi is None:
         lines += ["CPI not loaded yet, so real ticket growth is blank. Add the FRED_API_KEY secret.", ""]
     lines += [f"Quarter files: {len(labels)} built, {len(changed)} changed"
               + (f" ({', '.join(changed)})" if changed else "") + ".", ""]
-    for history in histories:
+    for history in [h for h in histories if h.get("tier") == "core"]:
         lines += [f"### {history['ticker']} ({history['company_name']})", "",
                   "| Calendar qtr | Period end | Comp | Traffic | Ticket | Stores | Store growth "
                   "| Margin | Margin YoY | Price-masking spread | CPI | Real ticket | Vs peers "
@@ -480,6 +496,23 @@ def cmd_compute(args: argparse.Namespace) -> int:
                 f"| {d['badge'] or '–'} | {', '.join(d['tags'])} "
                 + health_cells +
                 f"| {'; '.join(notes)} |".replace("| –% |", "| – |"))
+        lines.append("")
+    for history in [h for h in histories if h.get("tier") != "core"]:
+        lines += [f"### {history['ticker']} ({history['company_name']}), watch list", "",
+                  "| Calendar qtr | Period end | Fiscal | Comp | Traffic | Ticket | Rev growth "
+                  "| FCF margin TTM | Health | Notes |",
+                  "|---|---|---|---|---|---|---|---|---|---|"]
+        for q in reversed(history["quarters"]):
+            m, hb = q["metrics"], q.get("health") or {}
+            notes = q["flags"] + [f"{k} not used ({v['status']})" for k, v in q["excluded_inputs"].items()] \
+                + hb.get("flags", [])
+            lines.append(
+                f"| {q['calendar_quarter']} | {q['period_end_date']} | {q.get('fiscal_period') or '–'} "
+                f"| {_fmt(m['comp_sales_pct'], '%')} | {m['traffic_direction'] or '–'} "
+                f"| {m['ticket_direction'] or '–'} | {_fmt(hb.get('revenue_growth_pct'), '%')} "
+                f"| {_fmt(hb.get('fcf_margin_ttm_pct'), '%')} "
+                f"| {hb.get('grade', '–')}{(': ' + '; '.join(hb['triggers'])) if hb.get('triggers') else ''} "
+                f"| {'; '.join(notes)} |")
         lines.append("")
     lines.append("`–` = not computed (an input is missing, flagged, or there's no year-ago quarter yet).")
     print("\n".join(lines))

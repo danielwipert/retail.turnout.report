@@ -55,8 +55,7 @@ def apply_badges(histories: list[dict]) -> None:
     for h in histories:
         for q in h["quarters"]:
             if h.get("tier") != "core":
-                q["derived"]["badge"], q["derived"]["tags"] = None, []
-                continue
+                continue  # watch list: never a vitals badge (spec 3.2)
             result = classify(q)
             q["derived"]["badge"] = result["badge"]
             q["derived"]["tags"] = result["tags"]
